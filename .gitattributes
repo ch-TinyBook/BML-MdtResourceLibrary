@@ -1,0 +1,2 @@
+# 统一用 LF：脚本在 Linux runner 上生成 JSON，Windows 检出时不要变成 CRLF
+* text=auto eol=lf
