@@ -4,7 +4,7 @@
 
 - **`mdtCore/`** —— 下载页三个下载源的 release 元数据，由 Cloudflare Worker 每 **10 分钟**触发同步（见下表）。
 - **`mdtMods/`** —— mods 首页的 mod 索引（官方 registry 前 500），每天同步一次。
-- 两层 **`index.json`** 给启动器走 raw 直链 + SHA-256 校验，**全程不碰 GitHub API**。
+- 每层统一格式的 **`index.json`** 给启动器走 raw 直链 + SHA-256 递归校验，**全程不碰 GitHub API**。
 
 有变化才自动提交并推送到 `ch-TinyBook` 账号下的本仓库。
 
@@ -90,14 +90,16 @@
 
 ## 索引（启动器用）
 
-启动器不能依赖 GitHub API（限流 / 网络），所以仓库里维护两层 `index.json`，全部走
-`raw.githubusercontent.com` 直链 + SHA-256：
+启动器不能依赖 GitHub API（限流 / 网络），所以仓库里维护 `index.json`，全部走
+`raw.githubusercontent.com` 直链 + SHA-256。
+
+**每一层都是同一个 schema**，启动器用同一段递归代码就能走完：
 
 ```text
 /
-├── index.json          # 本层：每个子文件夹 index.json 的直链 + sha256
+├── index.json          # entries: mdtCore / mdtMods …   (type=folder)
 ├── mdtCore/
-│   ├── index.json      # 本层：每个数据文件的直链 + sha256 + 大小
+│   ├── index.json      # entries: origin.json …         (type=file)
 │   ├── origin.json
 │   ├── mindustryx.json
 │   └── mindustryarc.json
@@ -111,14 +113,18 @@
 ```json
 {
   "version": 1,
-  "folders": {
+  "entries": {
     "mdtCore": {
-      "index_url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/index.json",
-      "sha256": "f82875a02ed5dec1f85cc019a1071f0d748791d2a05ea56a48822eb5350d29e8"
+      "type": "folder",
+      "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/index.json",
+      "sha256": "65ba25fdc2b9381e11130ce4f26eb224fcaa9f11813647e235e3db3b79a8c42d",
+      "size": 852
     },
     "mdtMods": {
-      "index_url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtMods/index.json",
-      "sha256": "8b8a1bff6e6c936037a28e721f6d2d925722fe8c670b71187280a12b7f6bb6cd"
+      "type": "folder",
+      "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtMods/index.json",
+      "sha256": "756ce9c732dc067bbf896b27adcba76d50d2898094ca4118926112b3e2fe807d",
+      "size": 299
     }
   }
 }
@@ -129,8 +135,9 @@
 ```json
 {
   "version": 1,
-  "files": {
+  "entries": {
     "origin.json": {
+      "type": "file",
       "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/origin.json",
       "sha256": "51483d2bac6e71342179d31aeff6bfb0c5423aea1b557f5ac2c9c56713c3c68f",
       "size": 297603
@@ -139,14 +146,22 @@
 }
 ```
 
-启动器流程：
+启动器流程（同一段代码递归处理每一层）：
 
-1. `GET /index.json` → 拿到 `mdtCore/index.json` 的直链和 sha256，下载后校验。
-2. `GET mdtCore/index.json` → 拿到三个数据文件的直链、sha256、大小。
-3. 按需下载数据文件并校验 sha256。
+```text
+walk(index_url):
+    data  = GET index_url; 校验 sha256
+    index = parse(data)
+    for name, entry in index["entries"]:
+        if entry["type"] == "folder":
+            walk(entry["url"])
+        else:
+            body = GET entry["url"]; 校验 sha256 与 size
+```
 
-索引是**确定性**的（只有 `url` / `sha256` / `size`，没有时间戳），数据不变就不会产生新提交。
-哈希算法统一为 SHA-256（小写十六进制）。
+- `type` 只有 `folder` / `file` 两种，`url` / `sha256` / `size` 在每一层含义完全一致。
+- 索引是**确定性**的（没有时间戳），数据不变就不会产生新提交。
+- 哈希算法统一为 SHA-256（小写十六进制）。
 
 > raw.githubusercontent.com 有几分钟 CDN 缓存；如果刚提交就拿索引，可能拿到上一版。
 > 校验 sha256 不一致时重试即可。
@@ -160,9 +175,9 @@
 | [update-mdtcore.yml](.github/workflows/update-mdtcore.yml) | 每 10 分钟 | 三个下载源的 releases → `mdtCore/` |
 | [update-mods.yml](.github/workflows/update-mods.yml) | 每天 20:00 UTC | mod 索引前 500 → `mdtMods/` |
 
-两者都会顺带重建两层 `index.json`。触发来源：
+两者都会顺带重建所有 `index.json`。触发来源：
 
-- **Cloudflare Worker 的 Cron Triggers**（当前使用，见 [cloudflare/](cloudflare/README.md)）：
+- **Cloudflare Worker 的 Cron Triggers**（部署在 Cloudflare 账号下，不在本仓库）：
   `*/10 * * * *` 触发 mdtCore，`0 20 * * *` 触发 mods。
 - Actions 页面的 **Run workflow**（手动）。
 - 推送 `main` 且改动到脚本/工作流本身时也会跑一次。
@@ -177,10 +192,9 @@
 > 为什么不用 GitHub 自带的 `schedule`：新仓库/新账号的 cron 可能迟迟不触发（本仓库实测两小时 0 次），
 > 所以改用外部 Worker 触发。想切回的话，把 `on.schedule` 加回去即可。
 
-### 没有 Cloudflare 账号时的其它触发方式
+### 换一个定时触发源
 
-- **Netlify Scheduled Functions**：[netlify/README.md](netlify/README.md)（免费档支持，跑在 Netlify 服务器）
-- **任意定时服务**：POST 下面这个地址即可
+任何能定时发 HTTP 的服务都可以，只要每 10 分钟 POST 一次：
 
 ```http
 POST https://api.github.com/repos/ch-TinyBook/BML-MdtResourceLibrary/actions/workflows/update-mdtcore.yml/dispatches
@@ -203,7 +217,7 @@ python scripts/fetch_releases.py --dry-run  # 只抓取，不落盘
 python scripts/fetch_releases.py --source origin
 python scripts/fetch_mods.py                # 全量同步 mdtMods
 python scripts/fetch_mods.py --limit 50 --dry-run
-python scripts/build_index.py               # 重建两层 index.json
+python scripts/build_index.py               # 重建所有 index.json
 python scripts/build_index.py --dry-run     # 只打印根索引
 python -m unittest discover -s tests -v     # 离线单元测试
 ```

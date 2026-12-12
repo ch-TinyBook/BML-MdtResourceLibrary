@@ -1,7 +1,7 @@
 name: Update mdtCore
 
 # 由 Cloudflare Worker 的 Cron Triggers 每 10 分钟调 workflow_dispatch 触发。
-# （GitHub 自带 schedule 对新仓库不触发，已移除；Worker 代码见 cloudflare/）
+# （GitHub 自带 schedule 对新仓库不触发，已移除；Worker 部署在 Cloudflare 账号下）
 
 on:
   workflow_dispatch:

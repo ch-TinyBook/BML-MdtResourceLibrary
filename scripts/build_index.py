@@ -1,23 +1,42 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""生成两层 index.json，给启动器用 raw 直链 + SHA-256 逐层校验。
+"""生成统一格式的 index.json，给启动器用 raw 直链 + SHA-256 逐层校验。
 
 为什么要有这层：启动器不能依赖 GitHub API（限流、被墙、匿名 60 次/小时），
-只能直接 GET raw 地址。于是把「有哪些文件、各自 hash 是多少」预先写成索引：
+只能直接 GET raw 地址。于是把「有哪些东西、各自 hash 是多少」预先写成索引。
+
+每一层都是同一个 schema，所以启动器用同一段递归代码就能走完：
+
+    {
+      "version": 1,
+      "entries": {
+        "<名字>": {
+          "type": "folder" | "file",
+          "url": "<raw 直链>",
+          "sha256": "<内容的 SHA-256>",
+          "size": <字节数>
+        }
+      }
+    }
 
     仓库根 /
-    ├── index.json          # 本层：每个子文件夹的 index.json 直链 + hash
-    └── mdtCore/
-        ├── index.json      # 本层：本目录每个数据文件的直链 + hash + 大小
-        ├── origin.json
-        ├── mindustryx.json
-        └── mindustryarc.json
+    ├── index.json          # entries: mdtCore / mdtMods …（type=folder，url 指向下一层 index.json）
+    ├── mdtCore/
+    │   ├── index.json      # entries: origin.json / mindustryx.json / …（type=file）
+    │   └── *.json
+    └── mdtMods/
+        ├── index.json
+        └── mods.json
 
-启动器流程：拉 /index.json → 拿到 mdtCore/index.json 的直链与 hash →
-拉 mdtCore/index.json 校验 → 拿到三个数据文件的直链与 hash →
-按需下载并校验。全程只用 raw.githubusercontent.com，不碰 api.github.com。
+启动器流程（可递归复用）：
+    index = GET 某个 index_url
+    校验 sha256
+    for name, entry in index.entries:
+        data = 按需 GET entry.url，校验 sha256
+        if entry.type == "folder": 把 data 当成新的 index 继续递归
+        else: 这就是数据文件
 
-索引是确定性的（只有 url / sha256 / size），内容不变就不产生 diff。
+索引是确定性的（只有 type / url / sha256 / size），内容不变就不产生 diff。
 """
 
 from __future__ import annotations
@@ -68,18 +87,19 @@ def is_data_file(path: Path) -> bool:
 
 
 def build_folder_index(folder, base_url: str) -> dict:
-    """一个文件夹的 index.json：目录内每个数据文件的直链、hash、大小。"""
+    """一个文件夹的 index.json：目录内每个数据文件一个 entry。"""
     folder = Path(folder)
-    files = {}
+    entries = {}
     for p in sorted(folder.iterdir(), key=lambda x: x.name):
         if not is_data_file(p):
             continue
-        files[p.name] = {
+        entries[p.name] = {
+            "type": "file",
             "url": f"{base_url}/{quote(p.name)}",
             "sha256": sha256_file(p),
             "size": p.stat().st_size,
         }
-    return {"version": VERSION, "files": files}
+    return {"version": VERSION, "entries": entries}
 
 
 def data_folders(root: Path) -> list[Path]:
@@ -99,14 +119,17 @@ def json_bytes(data: dict) -> bytes:
 
 
 def build_root_index(folders: list[Path], base_url: str, folder_indexes: dict) -> dict:
-    """根 index.json：每个子文件夹 index.json 的直链与 hash。"""
-    out = {}
+    """根 index.json：每个子文件夹一个 entry，指向它在下一层的 index.json。"""
+    entries = {}
     for d in folders:
-        out[d.name] = {
-            "index_url": f"{base_url}/{quote(d.name)}/index.json",
-            "sha256": hashlib.sha256(json_bytes(folder_indexes[d.name])).hexdigest(),
+        data = json_bytes(folder_indexes[d.name])
+        entries[d.name] = {
+            "type": "folder",
+            "url": f"{base_url}/{quote(d.name)}/index.json",
+            "sha256": hashlib.sha256(data).hexdigest(),
+            "size": len(data),
         }
-    return {"version": VERSION, "folders": out}
+    return {"version": VERSION, "entries": entries}
 
 
 def write_json(path: Path, data: dict) -> None:
@@ -130,12 +153,12 @@ def build(root: Path, base_url: str, dry_run: bool = False) -> tuple[dict, dict]
         folder_indexes[d.name] = idx
         if not dry_run:
             write_json(d / "index.json", idx)
-        print(f"[{d.name}] {len(idx['files'])} 个文件 -> {d / 'index.json'}", flush=True)
+        print(f"[{d.name}] {len(idx['entries'])} 个文件 -> {d / 'index.json'}", flush=True)
 
     root_index = build_root_index(folders, base_url, folder_indexes)
     if not dry_run:
         write_json(root / "index.json", root_index)
-    print(f"[root] {len(root_index['folders'])} 个文件夹 -> {root / 'index.json'}", flush=True)
+    print(f"[root] {len(root_index['entries'])} 个文件夹 -> {root / 'index.json'}", flush=True)
     return root_index, folder_indexes
 
 

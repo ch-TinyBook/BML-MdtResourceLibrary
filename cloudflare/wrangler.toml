@@ -1,9 +1,0 @@
-name = "bml-mdt-resource-trigger"
-main = "worker.js"
-compatibility_date = "2026-12-01"
-
-# 两个定时（UTC）：
-#   */10 * * * *  每 10 分钟触发 update-mdtcore.yml
-#   0 20 * * *    每天 20:00 UTC 触发 update-mods.yml
-[triggers]
-crons = ["*/10 * * * *", "0 20 * * *"]

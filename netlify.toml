@@ -1,4 +1,0 @@
-# Netlify 只用它的定时函数，不构建前端
-[build]
-  publish = "netlify/public"
-  functions = "netlify/functions"
