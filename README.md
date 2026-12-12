@@ -164,13 +164,30 @@
 
 `update-mdtcore.yml`：
 
-- `schedule: "*/10 * * * *"` —— 每 10 分钟（GitHub cron 最小粒度 5 分钟，10 分钟受支持；高峰期可能延迟几分钟，新建仓库的首次定时运行有时会延迟到一小时内）。
+- `schedule: "*/10 * * * *"` —— 每 10 分钟（GitHub cron 最小粒度 5 分钟，10 分钟受支持）。注意 GitHub 的定时任务是 best-effort：高峰期会延迟；**新仓库/新账号的 cron 注册可能要 1~2 小时，个别情况下会迟迟不触发**（见下文兜底）。
 - `workflow_dispatch` —— 也可以在 Actions 页面手动触发。
 - 推送 `main` 分支且改动到脚本/工作流本身时也会跑一次。
 - `permissions: contents: write`，用仓库自带的 `GITHUB_TOKEN` 提交，**不需要额外配置 Secret**。
 - `concurrency` 保证同一时刻只有一个同步任务。
 - 只有 `mdtCore/` 真的变了才提交；`mdtCore/.keepalive` 每 30 天更新一次，防止公开仓库因 60 天无活动被 GitHub 停用定时任务。
 - 某个源抓取失败时：**不覆盖该源的旧文件**，其余源照常提交，任务标红提醒。
+
+### schedule 迟迟不触发时
+
+这是 GitHub 调度器对新仓库的已知问题，不是 workflow 写错了。表现：手动 `workflow_dispatch` 正常，但 Actions 里始终没有 `event=schedule` 的运行记录。
+
+兜底方案：用任意支持自定义请求的外部定时服务（cron-job.org、Cloudflare Worker 等）每 10 分钟 POST 一次：
+
+```http
+POST https://api.github.com/repos/ch-TinyBook/BML-MdtResourceLibrary/actions/workflows/update-mdtcore.yml/dispatches
+Authorization: Bearer <fine-grained PAT>
+Accept: application/vnd.github+json
+Content-Type: application/json
+
+{"ref":"main"}
+```
+
+建议用 fine-grained token，只勾选本仓库的 `Actions: Read and write`——即使泄露也改不了代码。
 
 ## 本地运行
 
