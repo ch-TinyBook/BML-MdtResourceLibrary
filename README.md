@@ -44,6 +44,44 @@ GitHub Actions 每 **10 分钟**跑一次，把下面三个仓库的 releases �
 - 分类内、分类间都按 `time` 倒序，输出是**确定性**的：上游没变化时文件不会变，也就不会产生空提交。
 - 本库会保存 MindustryX 的 **beta**（BML 本地缓存为了省空间只存 alpha）；这正是镜像库的意义。
 
+## mods 索引（mdtMods/）
+
+给启动器 mods 首页用。数据源是 [Anuken/MindustryMods](https://github.com/Anuken/MindustryMods)
+—— 游戏内 mod 浏览器同款的官方自动索引（已筛过「有 `mod.hjson` / 有 `mindustry-mod` topic / 有 release」，
+每 2 小时更新一次）。
+
+取 **star 前 500**（50 × 10），每天刷新一次，写入 `mdtMods/mods.json`：
+
+```json
+{
+  "version": 1,
+  "mods": [
+    {
+      "name": "CLaJ",
+      "repo": "https://github.com/xpdustry/claj",
+      "readme": "https://raw.githubusercontent.com/xpdustry/claj/master/README.md",
+      "version": "2.4.5",
+      "stars": 46,
+      "MdtModID": "claj"
+    }
+  ]
+}
+```
+
+| 字段 | 含义 |
+| --- | --- |
+| `name` | 显示名称 |
+| `repo` | 仓库地址（完整 URL） |
+| `readme` | README 的 raw 直链；没有 README 时为 `null` |
+| `version` | 最新版本（取自官方索引的 `version`） |
+| `stars` | star 数 |
+| `MdtModID` | 模组内部 ID，即 `mod.hjson` 里的 `name`（Claj 就是 `claj`） |
+
+- 顺序按 `-stars, repo` 排列，结果确定性，内容不变不产生提交。
+- README 直链通过 `GET /repos/{repo}/readme` 解析（自动处理 `README.md` / `README` / 默认分支）；
+  已经拿到过的直接复用，日常只查新增 mod。
+- `MdtModID` 取官方索引的 `internalName`；缺失时退回仓库名小写。
+
 ## 索引（启动器用）
 
 启动器不能依赖 GitHub API（限流 / 网络），所以仓库里维护两层 `index.json`，全部走
@@ -52,11 +90,14 @@ GitHub Actions 每 **10 分钟**跑一次，把下面三个仓库的 releases �
 ```text
 /
 ├── index.json          # 本层：每个子文件夹 index.json 的直链 + sha256
-└── mdtCore/
-    ├── index.json      # 本层：每个数据文件的直链 + sha256 + 大小
-    ├── origin.json
-    ├── mindustryx.json
-    └── mindustryarc.json
+├── mdtCore/
+│   ├── index.json      # 本层：每个数据文件的直链 + sha256 + 大小
+│   ├── origin.json
+│   ├── mindustryx.json
+│   └── mindustryarc.json
+└── mdtMods/
+    ├── index.json
+    └── mods.json
 ```
 
 `/index.json`：
@@ -102,7 +143,16 @@ GitHub Actions 每 **10 分钟**跑一次，把下面三个仓库的 releases �
 
 ## 工作流
 
-`.github/workflows/update-mdtcore.yml`
+两个工作流分开跑，互不影响：
+
+| 工作流 | 频率 | 内容 |
+| --- | --- | --- |
+| [update-mdtcore.yml](.github/workflows/update-mdtcore.yml) | 每 10 分钟 | 三个下载源的 releases → `mdtCore/` |
+| [update-mods.yml](.github/workflows/update-mods.yml) | 每天 20:00 UTC | mod 索引前 500 → `mdtMods/` |
+
+两者都会顺带重建两层 `index.json`。
+
+`update-mdtcore.yml`：
 
 - `schedule: "*/10 * * * *"` —— 每 10 分钟（GitHub cron 最小粒度 5 分钟，10 分钟受支持；高峰期可能延迟几分钟，新建仓库的首次定时运行有时会延迟到一小时内）。
 - `workflow_dispatch` —— 也可以在 Actions 页面手动触发。
@@ -117,9 +167,11 @@ GitHub Actions 每 **10 分钟**跑一次，把下面三个仓库的 releases �
 只依赖 Python 标准库（3.9+）：
 
 ```bash
-python scripts/fetch_releases.py            # 全量同步
+python scripts/fetch_releases.py            # 全量同步 mdtCore
 python scripts/fetch_releases.py --dry-run  # 只抓取，不落盘
 python scripts/fetch_releases.py --source origin
+python scripts/fetch_mods.py                # 全量同步 mdtMods
+python scripts/fetch_mods.py --limit 50 --dry-run
 python scripts/build_index.py               # 重建两层 index.json
 python scripts/build_index.py --dry-run     # 只打印根索引
 python -m unittest discover -s tests -v     # 离线单元测试
@@ -134,6 +186,8 @@ python -m unittest discover -s tests -v     # 离线单元测试
 | `MDTCORE_REPO` | 索引里 raw 直链的仓库，默认 `ch-TinyBook/BML-MdtResourceLibrary` |
 | `MDTCORE_BRANCH` | 索引里 raw 直链的分支，默认 `main` |
 | `MDTCORE_RAW_BASE` | 直接覆盖 raw 根地址（优先于上面两个） |
+| `MDTMODS_REGISTRY` | 替换 mod 官方索引地址（也可指向本地文件），默认 Anuken/MindustryMods |
+| `MDTMODS_LIMIT` | 取多少个 mod，默认 `500` |
 
 ## 实现说明
 

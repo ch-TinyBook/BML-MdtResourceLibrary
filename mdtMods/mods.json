@@ -1,0 +1,4005 @@
+{
+  "version": 1,
+  "mods": [
+    {
+      "name": "New Horizon",
+      "repo": "https://github.com/yuria-shikibe/newhorizonmod",
+      "readme": "https://raw.githubusercontent.com/Yuria-Shikibe/NewHorizonMod/main/README.md",
+      "version": "1.2 beta",
+      "stars": 657,
+      "MdtModID": "new-horizon"
+    },
+    {
+      "name": "Exogenesis Old",
+      "repo": "https://github.com/aureusstratus/exogenesis",
+      "readme": "https://raw.githubusercontent.com/AureusStratus/ExoGenesis/main/README.md",
+      "version": "[blue]1.9.1",
+      "stars": 470,
+      "MdtModID": "exogenesisold"
+    },
+    {
+      "name": "BetaMindy",
+      "repo": "https://github.com/sk7725/betamindy",
+      "readme": "https://raw.githubusercontent.com/sk7725/BetaMindy/v8-beta/README.md",
+      "version": "2.0-159",
+      "stars": 378,
+      "MdtModID": "betamindy"
+    },
+    {
+      "name": "Asthosus",
+      "repo": "https://github.com/catana791/asthosus",
+      "readme": "https://raw.githubusercontent.com/Catana791/Asthosus/main/README.md",
+      "version": "1.7.5",
+      "stars": 282,
+      "MdtModID": "asthosus"
+    },
+    {
+      "name": "Mindustry Tool",
+      "repo": "https://github.com/mindustrytool/mindustrytoolmod",
+      "readme": "https://raw.githubusercontent.com/MindustryTool/MindustryToolMod/main/README.md",
+      "version": "v5.5.32-v8",
+      "stars": 264,
+      "MdtModID": "mindustry-tool"
+    },
+    {
+      "name": "FactoryDustry - TexturePack",
+      "repo": "https://github.com/xeloboyo/factoriodustry",
+      "readme": "https://raw.githubusercontent.com/Xeloboyo/Factoriodustry/master/README.md",
+      "version": "0.4.1",
+      "stars": 257,
+      "MdtModID": "xelos-pixel-texturepack"
+    },
+    {
+      "name": "Time Control",
+      "repo": "https://github.com/sk7725/timecontrol",
+      "readme": "https://raw.githubusercontent.com/sk7725/TimeControl/main/README.md",
+      "version": "0.2",
+      "stars": 191,
+      "MdtModID": "time-control"
+    },
+    {
+      "name": "Saturation Firepower Mod",
+      "repo": "https://github.com/ra2exe/saturation-firepower",
+      "readme": "https://raw.githubusercontent.com/RA2EXE/Saturation-Firepower/main/README.md",
+      "version": "4.0.6.3",
+      "stars": 162,
+      "MdtModID": "sfire-mod"
+    },
+    {
+      "name": "reVision",
+      "repo": "https://github.com/slava0135/revision",
+      "readme": "https://raw.githubusercontent.com/Slava0135/reVision/master/README.md",
+      "version": "14.1",
+      "stars": 153,
+      "MdtModID": "revision"
+    },
+    {
+      "name": "Sapphirium",
+      "repo": "https://github.com/3snake3/sapphirium",
+      "readme": "https://raw.githubusercontent.com/3Snake3/Sapphirium/master/README.md",
+      "version": "18.4",
+      "stars": 148,
+      "MdtModID": "sapphirium"
+    },
+    {
+      "name": "MI2-Utilities Java",
+      "repo": "https://github.com/blackdeluxecat/mi2-utilities-java",
+      "readme": "https://raw.githubusercontent.com/BlackDeluxeCat/MI2-Utilities-Java/master/README.md",
+      "version": "1.16.2",
+      "stars": 147,
+      "MdtModID": "mi2-utilities-java"
+    },
+    {
+      "name": "Omaloon",
+      "repo": "https://github.com/stabu-dev/omaloon",
+      "readme": "https://raw.githubusercontent.com/stabu-dev/Omaloon/master/README.md",
+      "version": "0.1.2A Indev 9",
+      "stars": 142,
+      "MdtModID": "omaloon"
+    },
+    {
+      "name": "Aquarion",
+      "repo": "https://github.com/twcash/aquarion",
+      "readme": "https://raw.githubusercontent.com/Twcash/Aquarion/main/README.md",
+      "version": "4.5.1",
+      "stars": 136,
+      "MdtModID": "aquarion"
+    },
+    {
+      "name": "Fading Revelations",
+      "repo": "https://github.com/catana791/fading-revelations",
+      "readme": "https://raw.githubusercontent.com/Catana791/Fading-Revelations/master/README.md",
+      "version": "2.3",
+      "stars": 128,
+      "MdtModID": "me"
+    },
+    {
+      "name": "DeepSpace",
+      "repo": "https://github.com/icexuegao/deepspace",
+      "readme": "https://raw.githubusercontent.com/Icexuegao/DeepSpace/master/README.md",
+      "version": "Alpha-7787",
+      "stars": 104,
+      "MdtModID": "ice"
+    },
+    {
+      "name": "Informatis",
+      "repo": "https://github.com/sharlottes/informatis",
+      "readme": "https://raw.githubusercontent.com/Sharlottes/Informatis/master/README.md",
+      "version": "1.9.3",
+      "stars": 99,
+      "MdtModID": "informatis"
+    },
+    {
+      "name": "Frozen Farlands",
+      "repo": "https://github.com/zielonytrojkat/frozen-farlands",
+      "readme": "https://raw.githubusercontent.com/ZielonyTrojkat/Frozen-Farlands/main/README.md",
+      "version": "1.3",
+      "stars": 94,
+      "MdtModID": "moon mod"
+    },
+    {
+      "name": "(v8) Invincible Cheat 无敌作弊",
+      "repo": "https://github.com/abomb4/super-cheat",
+      "readme": "https://raw.githubusercontent.com/abomb4/super-cheat/master/README.md",
+      "version": "4.1.0",
+      "stars": 92,
+      "MdtModID": "invincible cheat mod v8"
+    },
+    {
+      "name": "Meepscellaneous Concepts",
+      "repo": "https://github.com/meepoffaith/prog-mats-java",
+      "readme": "https://raw.githubusercontent.com/MEEPofFaith/prog-mats-java/erekir/README.md",
+      "version": "30.6",
+      "stars": 91,
+      "MdtModID": "prog-mats-java"
+    },
+    {
+      "name": "Project: Restoration",
+      "repo": "https://github.com/vvseangtvv/project-restoration",
+      "readme": "https://raw.githubusercontent.com/VvSeanGTvV/Project-Restoration/master/README.md",
+      "version": "0.5.0 Beta",
+      "stars": 80,
+      "MdtModID": "restored-mind"
+    },
+    {
+      "name": "Too Many Items",
+      "repo": "https://github.com/eb-wilson/toomanyitems",
+      "readme": "https://raw.githubusercontent.com/EB-wilson/TooManyItems/master/README.md",
+      "version": "3.3",
+      "stars": 79,
+      "MdtModID": "tmi"
+    },
+    {
+      "name": "AutoDrill",
+      "repo": "https://github.com/pointifix/autodrill",
+      "readme": "https://raw.githubusercontent.com/Pointifix/AutoDrill/master/README.md",
+      "version": "1.0",
+      "stars": 77,
+      "MdtModID": "auto-drill"
+    },
+    {
+      "name": "UI Lib",
+      "repo": "https://github.com/deltanedas/ui-lib",
+      "readme": null,
+      "version": "4.18.0",
+      "stars": 76,
+      "MdtModID": "ui_lib"
+    },
+    {
+      "name": "Exoprosopa",
+      "repo": "https://github.com/tnmspiroct/exoprosopa",
+      "readme": "https://raw.githubusercontent.com/TnmSpiroct/Exoprosopa/main/README.md",
+      "version": "0.96",
+      "stars": 76,
+      "MdtModID": "exoprosopa"
+    },
+    {
+      "name": "Helium",
+      "repo": "https://github.com/eb-wilson/helium",
+      "readme": "https://raw.githubusercontent.com/EB-wilson/Helium/master/README.md",
+      "version": "beta-1.7",
+      "stars": 63,
+      "MdtModID": "he"
+    },
+    {
+      "name": "Testing Utilities",
+      "repo": "https://github.com/meepoffaith/testing-utilities-java",
+      "readme": "https://raw.githubusercontent.com/MEEPofFaith/testing-utilities-java/erekir/README.md",
+      "version": "69.1",
+      "stars": 63,
+      "MdtModID": "test-utils"
+    },
+    {
+      "name": "Foo's Client Installer",
+      "repo": "https://github.com/mindustry-antigrief/installer",
+      "readme": "https://raw.githubusercontent.com/mindustry-antigrief/installer/master/README.md",
+      "version": "1.2.5",
+      "stars": 60,
+      "MdtModID": "fooinstaller"
+    },
+    {
+      "name": "AZIMUTH",
+      "repo": "https://github.com/deercarbonate/azimuth",
+      "readme": "https://raw.githubusercontent.com/DeerCarbonate/Azimuth/main/README.md",
+      "version": "0.52",
+      "stars": 58,
+      "MdtModID": "azimut"
+    },
+    {
+      "name": "MineDusty",
+      "repo": "https://github.com/itskirby69/minedusty",
+      "readme": "https://raw.githubusercontent.com/ItsKirby69/MineDusty/master/README.md",
+      "version": "1.2.24",
+      "stars": 57,
+      "MdtModID": "minedusty"
+    },
+    {
+      "name": "Psammos Mod",
+      "repo": "https://github.com/andromeda-galaxy29/psammos-mod",
+      "readme": "https://raw.githubusercontent.com/Andromeda-Galaxy29/Psammos-Mod/main/README.md",
+      "version": "5.0.4",
+      "stars": 56,
+      "MdtModID": "psammos"
+    },
+    {
+      "name": "Carpe Diem",
+      "repo": "https://github.com/nullotte/carpe-diem",
+      "readme": "https://raw.githubusercontent.com/nullotte/Carpe-Diem/main/README.md",
+      "version": "(Beta) Build 15",
+      "stars": 54,
+      "MdtModID": "carpe-diem"
+    },
+    {
+      "name": "Vanilla Expansion",
+      "repo": "https://github.com/martian238/vanilla-expansion-mod",
+      "readme": "https://raw.githubusercontent.com/Martian238/Vanilla-Expansion-Mod/main/README.md",
+      "version": "2.1.3.3",
+      "stars": 53,
+      "MdtModID": "ve"
+    },
+    {
+      "name": "Steam Works",
+      "repo": "https://github.com/uujuju1/steam-works",
+      "readme": "https://raw.githubusercontent.com/uujuju1/Steam-Works/master/README.md",
+      "version": "7",
+      "stars": 51,
+      "MdtModID": "sw"
+    },
+    {
+      "name": "Scheme Size Port",
+      "repo": "https://github.com/00sunray00/scheme-size-port",
+      "readme": null,
+      "version": "2.3.0",
+      "stars": 49,
+      "MdtModID": "scheme-size"
+    },
+    {
+      "name": "Meld",
+      "repo": "https://github.com/sh1penfire/meld",
+      "readme": "https://raw.githubusercontent.com/Sh1penfire/Meld/main/README.md",
+      "version": "hjson (finalised:tm:)",
+      "stars": 48,
+      "MdtModID": "meld"
+    },
+    {
+      "name": "Fire",
+      "repo": "https://github.com/uenhe/fire",
+      "readme": "https://raw.githubusercontent.com/Uenhe/Fire/main/README.md",
+      "version": "1.5.10",
+      "stars": 48,
+      "MdtModID": "fire"
+    },
+    {
+      "name": "CLaJ",
+      "repo": "https://github.com/xpdustry/claj",
+      "readme": "https://raw.githubusercontent.com/xpdustry/claj/main/README.md",
+      "version": "2.4.5",
+      "stars": 46,
+      "MdtModID": "claj"
+    },
+    {
+      "name": "Azaria",
+      "repo": "https://github.com/azaria-team/azaria",
+      "readme": "https://raw.githubusercontent.com/Azaria-Team/Azaria/main/README.md",
+      "version": "0.2.3.1A",
+      "stars": 45,
+      "MdtModID": "azaria"
+    },
+    {
+      "name": "Cheat Codes Mod",
+      "repo": "https://github.com/electricgun/cheat-codes-mod",
+      "readme": "https://raw.githubusercontent.com/ElectricGun/cheat-codes-mod/main/README.md",
+      "version": "v1.7.4",
+      "stars": 44,
+      "MdtModID": "cheat-codes"
+    },
+    {
+      "name": "extended UI",
+      "repo": "https://github.com/ferlern/extended-ui-v7",
+      "readme": "https://raw.githubusercontent.com/Ferlern/extended-UI-v7/master/README.md",
+      "version": "0.84",
+      "stars": 43,
+      "MdtModID": "extended-ui"
+    },
+    {
+      "name": "mod-tools",
+      "repo": "https://github.com/i-hope1/mod-tools",
+      "readme": "https://raw.githubusercontent.com/I-hope1/mod-tools/main/README.md",
+      "version": "1.7.0",
+      "stars": 43,
+      "MdtModID": "mod-tools"
+    },
+    {
+      "name": "Mindustry Overhaul",
+      "repo": "https://github.com/koctolom/mindustry-overhaul",
+      "readme": "https://raw.githubusercontent.com/KOCTOLOM/Mindustry-overhaul/main/README.md",
+      "version": "v1.4.93",
+      "stars": 43,
+      "MdtModID": "mov"
+    },
+    {
+      "name": "CheatMod",
+      "repo": "https://github.com/oleglysukhin/cheat",
+      "readme": "https://raw.githubusercontent.com/oleglysukhin/Cheat/master/README.md",
+      "version": "2.7",
+      "stars": 43,
+      "MdtModID": "cheat"
+    },
+    {
+      "name": "Technologium",
+      "repo": "https://github.com/retodera/technologium",
+      "readme": "https://raw.githubusercontent.com/retodera/technologium/main/README.md",
+      "version": "v0.5.1",
+      "stars": 43,
+      "MdtModID": "t"
+    },
+    {
+      "name": "MoreDefences",
+      "repo": "https://github.com/coaldeficit/moredefences",
+      "readme": "https://raw.githubusercontent.com/coaldeficit/MoreDefences/master/README.md",
+      "version": "3.2.10",
+      "stars": 41,
+      "MdtModID": "md3"
+    },
+    {
+      "name": "Gier: Revitalized",
+      "repo": "https://github.com/fat-bird-owner/gier-revitalized",
+      "readme": "https://raw.githubusercontent.com/Fat-Bird-Owner/gier-revitalized/main/README.md",
+      "version": "v5 - Gier",
+      "stars": 40,
+      "MdtModID": "gr"
+    },
+    {
+      "name": "Virtual Scheme Pack",
+      "repo": "https://github.com/rogeh4/virtual-scheme-pack-",
+      "readme": null,
+      "version": "1.0.0",
+      "stars": 37,
+      "MdtModID": "v-scheme-pack"
+    },
+    {
+      "name": "MindustryCalamity",
+      "repo": "https://github.com/undaria/mindustrycalamity",
+      "readme": "https://raw.githubusercontent.com/Undaria/MindustryCalamity/main/README.md",
+      "version": "v1.1.5",
+      "stars": 37,
+      "MdtModID": "calamity"
+    },
+    {
+      "name": "Neon / 氖",
+      "repo": "https://github.com/determination-wind/neon",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Neon/main/README.md",
+      "version": "200000",
+      "stars": 36,
+      "MdtModID": "neon"
+    },
+    {
+      "name": "Corpuscles",
+      "repo": "https://github.com/typicaldeveloper123/biotic-zlo",
+      "readme": "https://raw.githubusercontent.com/TypicalDeveloper123/biotic-zlo/main/README.md",
+      "version": "v1.4",
+      "stars": 35,
+      "MdtModID": "corpuscles"
+    },
+    {
+      "name": "anime units display",
+      "repo": "https://github.com/aazamitsu/anime-units-display",
+      "readme": "https://raw.githubusercontent.com/aazamitsu/anime-units-display/main/README.md",
+      "version": "1.2",
+      "stars": 34,
+      "MdtModID": "anime-units-display"
+    },
+    {
+      "name": "Echo Fleet",
+      "repo": "https://github.com/bsp-2/echo-fleet",
+      "readme": "https://raw.githubusercontent.com/BSp-2/Echo-fleet/main/README.md",
+      "version": "Aetheria",
+      "stars": 34,
+      "MdtModID": "echo-fleet"
+    },
+    {
+      "name": "Erekir Liquefied",
+      "repo": "https://github.com/haznobrain/erekir-liquefied",
+      "readme": "https://raw.githubusercontent.com/Haznobrain/Erekir-liquefied/main/README.md",
+      "version": "0.2",
+      "stars": 34,
+      "MdtModID": "erekirliquefied"
+    },
+    {
+      "name": "Betterustry Mod",
+      "repo": "https://github.com/dong-wo-long/betterdustrymod",
+      "readme": "https://raw.githubusercontent.com/Dong-Wo-Long/BetterDuStryMod/main/README.md",
+      "version": "v1.1.24 beta",
+      "stars": 33,
+      "MdtModID": "bsm"
+    },
+    {
+      "name": "Asterion",
+      "repo": "https://github.com/asterion-team/asterion",
+      "readme": "https://raw.githubusercontent.com/Asterion-Team/Asterion/main/README.md",
+      "version": "Alpha 0.1.4",
+      "stars": 30,
+      "MdtModID": "as"
+    },
+    {
+      "name": "Expanded Industries",
+      "repo": "https://github.com/wmf-industries/expandedindustries",
+      "readme": "https://raw.githubusercontent.com/WMF-Industries/ExpandedIndustries/Mods/README.md",
+      "version": "1.8.9",
+      "stars": 30,
+      "MdtModID": "ei"
+    },
+    {
+      "name": "PatchEditor",
+      "repo": "https://github.com/dustdustry/patcheditor",
+      "readme": "https://raw.githubusercontent.com/Dustdustry/PatchEditor/master/README.md",
+      "version": "1.19",
+      "stars": 29,
+      "MdtModID": "patch-editor"
+    },
+    {
+      "name": "ItemBridgeX",
+      "repo": "https://github.com/dustdustry/itembridgex",
+      "readme": "https://raw.githubusercontent.com/Dustdustry/ItemBridgeX/master/README.md",
+      "version": "2.6.1",
+      "stars": 28,
+      "MdtModID": "item-bridge-x"
+    },
+    {
+      "name": "Warbound Industries",
+      "repo": "https://github.com/rednzba990/warboundindustriesmod",
+      "readme": "https://raw.githubusercontent.com/RednzBA990/WarboundIndustriesMod/main/README.md",
+      "version": "2.1-global-release",
+      "stars": 28,
+      "MdtModID": "wi"
+    },
+    {
+      "name": "Erekir Extended",
+      "repo": "https://github.com/routerxdd/erekir-extended",
+      "readme": null,
+      "version": "0.3",
+      "stars": 28,
+      "MdtModID": "erek"
+    },
+    {
+      "name": " Mapping Utilities ",
+      "repo": "https://github.com/apszoldat/mindustrymappingutilities",
+      "readme": "https://raw.githubusercontent.com/ApsZoldat/MindustryMappingUtilities/main/README.md",
+      "version": "1.9",
+      "stars": 27,
+      "MdtModID": "mapping-utilities"
+    },
+    {
+      "name": "hjson++",
+      "repo": "https://github.com/itzcraft/hjsonpp",
+      "readme": "https://raw.githubusercontent.com/ItzCraft/hjsonpp/master/README.md",
+      "version": "1.3",
+      "stars": 27,
+      "MdtModID": "hjsonpp"
+    },
+    {
+      "name": "Schematic Browser",
+      "repo": "https://github.com/mindustrydesignit/schematic-browser-mod",
+      "readme": "https://raw.githubusercontent.com/MindustryDesignIt/schematic-browser-mod/master/README.md",
+      "version": "1.2",
+      "stars": 27,
+      "MdtModID": "schematic-browser"
+    },
+    {
+      "name": "Spore Biomechs",
+      "repo": "https://github.com/unionofsovietsocialistrepublics/spore-biomechs",
+      "readme": "https://raw.githubusercontent.com/UnionofSovietSocialistRepublics/Spore-Biomechs/main/README.md",
+      "version": "1.6",
+      "stars": 27,
+      "MdtModID": "sporepod"
+    },
+    {
+      "name": "VanillaExtended",
+      "repo": "https://github.com/ballgamer56/vanillaextended",
+      "readme": null,
+      "version": "1.84",
+      "stars": 26,
+      "MdtModID": "vanilla extended"
+    },
+    {
+      "name": "Project Viscott",
+      "repo": "https://github.com/teamviscott/modprojectviscott",
+      "readme": "https://raw.githubusercontent.com/TeamViscott/ModProjectViscott/master/README.md",
+      "version": "0.1.9.7",
+      "stars": 26,
+      "MdtModID": "project-viscott"
+    },
+    {
+      "name": "wind3",
+      "repo": "https://github.com/anuken/wind3",
+      "readme": null,
+      "version": "1.0.0",
+      "stars": 25,
+      "MdtModID": "wind3"
+    },
+    {
+      "name": "Dynamic Shadows",
+      "repo": "https://github.com/arktcode/dynamic-shadows",
+      "readme": "https://raw.githubusercontent.com/Arktcode/dynamic-shadows/main/README.md",
+      "version": "1.6.2.160.5",
+      "stars": 25,
+      "MdtModID": "dynamic-shadows"
+    },
+    {
+      "name": "Project Reindustrialization",
+      "repo": "https://github.com/huanxefh/project-reindustrialization",
+      "readme": "https://raw.githubusercontent.com/HuanXefh/Project-Reindustrialization/main/README.md",
+      "version": "101.5.26121101",
+      "stars": 25,
+      "MdtModID": "projreind"
+    },
+    {
+      "name": "MultiCrafter",
+      "repo": "https://github.com/jojofr1/multicrafter",
+      "readme": "https://raw.githubusercontent.com/JojoFR1/MultiCrafter/main/README.md",
+      "version": "1.5.4",
+      "stars": 25,
+      "MdtModID": "multicrafter"
+    },
+    {
+      "name": "Cataclysm",
+      "repo": "https://github.com/jjthecold/cataclysm-mod",
+      "readme": "https://raw.githubusercontent.com/JJTheCold/Cataclysm-Mod/main/README.md",
+      "version": "0",
+      "stars": 24,
+      "MdtModID": "cataclysm"
+    },
+    {
+      "name": "「Rospule」",
+      "repo": "https://github.com/sunkenmelody/rospule",
+      "readme": "https://raw.githubusercontent.com/SunkenMelody/Rospule/main/README.md",
+      "version": "v0.7",
+      "stars": 24,
+      "MdtModID": "rospule"
+    },
+    {
+      "name": "Logic Sugar",
+      "repo": "https://github.com/determination-wind/logicsugar",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
+      "version": "6.3.1",
+      "stars": 23,
+      "MdtModID": "logicsugar"
+    },
+    {
+      "name": "Nyfalis (Olupis)",
+      "repo": "https://github.com/jirocab/nyfalis",
+      "readme": "https://raw.githubusercontent.com/JiroCab/Nyfalis/main/README.md",
+      "version": "2.0.1",
+      "stars": 23,
+      "MdtModID": "olupis"
+    },
+    {
+      "name": "Test",
+      "repo": "https://github.com/lehanchic25/testplanetmindustry",
+      "readme": "https://raw.githubusercontent.com/Lehanchic25/TestPlanetMindustry/main/README.md",
+      "version": "1",
+      "stars": 23,
+      "MdtModID": "test"
+    },
+    {
+      "name": "Black Holes Library",
+      "repo": "https://github.com/meepoffaith/black-holes-library",
+      "readme": "https://raw.githubusercontent.com/MEEPofFaith/black-holes-library/master/README.md",
+      "version": "19",
+      "stars": 23,
+      "MdtModID": "black-hole-renderer"
+    },
+    {
+      "name": "原版瘤液拓展",
+      "repo": "https://github.com/430230562/vanilla-neoplasm-extend",
+      "readme": "https://raw.githubusercontent.com/430230562/vanilla-neoplasm-extend/main/README.md",
+      "version": "0.51",
+      "stars": 22,
+      "MdtModID": "vne"
+    },
+    {
+      "name": "Enhancement Units",
+      "repo": "https://github.com/dong-wo-long/enhancementunits",
+      "readme": "https://raw.githubusercontent.com/Dong-Wo-Long/EnhancementUnits/main/README.md",
+      "version": "v1.5.21 demo",
+      "stars": 22,
+      "MdtModID": "enhancement-units"
+    },
+    {
+      "name": "Smeshariki-Music-Pack",
+      "repo": "https://github.com/falkowitz/smeshariki-music-pack",
+      "readme": "https://raw.githubusercontent.com/Falkowitz/Smeshariki-Music-Pack/main/README.md",
+      "version": "1.1",
+      "stars": 22,
+      "MdtModID": "smp"
+    },
+    {
+      "name": "Gloomistry - New Mission",
+      "repo": "https://github.com/fun7game/gloomistrymod",
+      "readme": "https://raw.githubusercontent.com/Fun7Game/Gloomistrymod/main/README.md",
+      "version": "0.7.2",
+      "stars": 22,
+      "MdtModID": "gloomustry"
+    },
+    {
+      "name": "Esocatalyst",
+      "repo": "https://github.com/hungrycloud4913/esocatalyst",
+      "readme": "https://raw.githubusercontent.com/HungryCloud4913/Esocatalyst/main/README.md",
+      "version": "Lost Track?",
+      "stars": 22,
+      "MdtModID": "esocatalyst"
+    },
+    {
+      "name": "Bundles",
+      "repo": "https://github.com/smolkeys/bundles",
+      "readme": "https://raw.githubusercontent.com/SMOLKEYS/bundles/master/README.md",
+      "version": "four dabloons",
+      "stars": 22,
+      "MdtModID": "bundles"
+    },
+    {
+      "name": "NeXus Mod",
+      "repo": "https://github.com/alphajred1/nexus-mod",
+      "readme": "https://raw.githubusercontent.com/AlphaJRed1/NeXus-Mod/main/README.md",
+      "version": "1.1",
+      "stars": 21,
+      "MdtModID": "nexus mod"
+    },
+    {
+      "name": "Flesh Mod",
+      "repo": "https://github.com/atoposatrax/flesh-mod",
+      "readme": "https://raw.githubusercontent.com/AtoposAtrax/flesh-mod/master/README.md",
+      "version": "1.70",
+      "stars": 21,
+      "MdtModID": "flesh-mod"
+    },
+    {
+      "name": "Simplistic - TexturePack",
+      "repo": "https://github.com/echovespy/simplistic",
+      "readme": "https://raw.githubusercontent.com/EchoVespy/Simplistic/main/README.md",
+      "version": "0.12.0",
+      "stars": 21,
+      "MdtModID": "simplistic"
+    },
+    {
+      "name": "Xanthia",
+      "repo": "https://github.com/itzcraft/xanthia",
+      "readme": "https://raw.githubusercontent.com/ItzCraft/Xanthia/master/README.md",
+      "version": "V0.5",
+      "stars": 21,
+      "MdtModID": "xanthia-3"
+    },
+    {
+      "name": "Definitely Balanced Conveyors",
+      "repo": "https://github.com/melomelodeon/mindy-conveyor",
+      "readme": "https://raw.githubusercontent.com/Melomelodeon/Mindy-conveyor/main/README.md",
+      "version": "1.0.5",
+      "stars": 21,
+      "MdtModID": "fstrcnvyrs"
+    },
+    {
+      "name": "Upgraded Tiers",
+      "repo": "https://github.com/sputnuc/upgrated-tiers",
+      "readme": null,
+      "version": "2.33",
+      "stars": 21,
+      "MdtModID": "tiered"
+    },
+    {
+      "name": "Zeridmuth: A New Beginning",
+      "repo": "https://github.com/xtarsagency/zeridmuth",
+      "readme": "https://raw.githubusercontent.com/XtarsAgency/Zeridmuth/main/README.md",
+      "version": "v1.806ZA",
+      "stars": 21,
+      "MdtModID": "zeridmuth"
+    },
+    {
+      "name": "WarHammer",
+      "repo": "https://github.com/laomoze/warhammer",
+      "readme": "https://raw.githubusercontent.com/laomoze/WarHammer/master/README.md",
+      "version": "beta.3.81",
+      "stars": 20,
+      "MdtModID": "wh"
+    },
+    {
+      "name": "Virtuality",
+      "repo": "https://github.com/bttodi/virtuality",
+      "readme": null,
+      "version": "v8-misanthrope-fix-2",
+      "stars": 19,
+      "MdtModID": "virtuality"
+    },
+    {
+      "name": "DuoEnhanced",
+      "repo": "https://github.com/gwapowo/duoenhanced",
+      "readme": "https://raw.githubusercontent.com/Gwapowo/DuoEnhanced/master/README.md",
+      "version": "0.10",
+      "stars": 19,
+      "MdtModID": "duoenhanced"
+    },
+    {
+      "name": "OVX Project Mod",
+      "repo": "https://github.com/ovx-modder/project-ovx-mod",
+      "readme": "https://raw.githubusercontent.com/OVX-modder/Project-OVX-MOD/main/README.md",
+      "version": "0.9",
+      "stars": 19,
+      "MdtModID": "ovx project mod"
+    },
+    {
+      "name": "OP Things",
+      "repo": "https://github.com/abezinn/op-mod",
+      "readme": "https://raw.githubusercontent.com/Abezinn/OP-Mod/1.x/README.md",
+      "version": "1.2.8",
+      "stars": 17,
+      "MdtModID": "op-things"
+    },
+    {
+      "name": "More Custom Settings",
+      "repo": "https://github.com/lu69159/morecustomsettings",
+      "readme": "https://raw.githubusercontent.com/lu69159/MoreCustomSettings/main/README.md",
+      "version": "1.13.5",
+      "stars": 17,
+      "MdtModID": "mcs"
+    },
+    {
+      "name": "Axthrix",
+      "repo": "https://github.com/otamamori917/axthrix-modded-java",
+      "readme": "https://raw.githubusercontent.com/Otamamori917/Axthrix-Modded-Java/master/README.md",
+      "version": "2.2",
+      "stars": 17,
+      "MdtModID": "aj"
+    },
+    {
+      "name": "CAPITAL PROGRESS",
+      "repo": "https://github.com/topyrit/capital_progress",
+      "readme": null,
+      "version": "0.1",
+      "stars": 17,
+      "MdtModID": "capital progress"
+    },
+    {
+      "name": "QoL Control",
+      "repo": "https://github.com/tyt-xexebe/qol-control",
+      "readme": "https://raw.githubusercontent.com/TyT-xexebe/QoL-control/main/README.md",
+      "version": "7.12",
+      "stars": 17,
+      "MdtModID": "qol-control"
+    },
+    {
+      "name": "Hooligan",
+      "repo": "https://github.com/jennii94900-tech/mod",
+      "readme": "https://raw.githubusercontent.com/jennii94900-tech/Mod/main/README.md",
+      "version": "2.2",
+      "stars": 16,
+      "MdtModID": "ochpoch-mob"
+    },
+    {
+      "name": "A:RG",
+      "repo": "https://github.com/namakayo/astheriveregenesis",
+      "readme": "https://raw.githubusercontent.com/namakayo/AstheriveReGenesis/main/README.md",
+      "version": "0.33",
+      "stars": 16,
+      "MdtModID": "arg"
+    },
+    {
+      "name": "Quantum Realm Mod",
+      "repo": "https://github.com/gmugxd/qr-mod",
+      "readme": "https://raw.githubusercontent.com/GMugXD/qr-mod/main/README.md",
+      "version": "7.1.2",
+      "stars": 15,
+      "MdtModID": "camod"
+    },
+    {
+      "name": "Hallucinogen",
+      "repo": "https://github.com/meepoffaith/hallucinogen",
+      "readme": "https://raw.githubusercontent.com/MEEPofFaith/hallucinogen/master/README.md",
+      "version": "10",
+      "stars": 15,
+      "MdtModID": "hallucinogen"
+    },
+    {
+      "name": "KRATHA",
+      "repo": "https://github.com/namakayo/kratha",
+      "readme": "https://raw.githubusercontent.com/namakayo/kratha/master/README.md",
+      "version": "0.3",
+      "stars": 15,
+      "MdtModID": "kratha"
+    },
+    {
+      "name": "创世神2-起源独立版",
+      "repo": "https://github.com/no9527dada/ct-origin",
+      "readme": "https://raw.githubusercontent.com/no9527dada/CT-origin/main/README.md",
+      "version": "2.70.1",
+      "stars": 15,
+      "MdtModID": "creators"
+    },
+    {
+      "name": "Buried in Ice",
+      "repo": "https://github.com/routerxdd/icicle-world",
+      "readme": "https://raw.githubusercontent.com/RouterXdd/Icicle-World/master/README.md",
+      "version": "0.9.6",
+      "stars": 15,
+      "MdtModID": "icicle-world"
+    },
+    {
+      "name": "Team Oct's Erekir Music",
+      "repo": "https://github.com/teamoct/erekir-music",
+      "readme": "https://raw.githubusercontent.com/TeamOct/Erekir-Music/master/README.md",
+      "version": "1.4",
+      "stars": 15,
+      "MdtModID": "erekir-music"
+    },
+    {
+      "name": "Telegram schemepack",
+      "repo": "https://github.com/topyrit/telegram-scheme-pack",
+      "readme": "https://raw.githubusercontent.com/Topyrit/Telegram-scheme-pack/main/README.md",
+      "version": "1.0",
+      "stars": 15,
+      "MdtModID": "@mindustry_schematica"
+    },
+    {
+      "name": "Serpulo+",
+      "repo": "https://github.com/traincrisis/serpuloplus",
+      "readme": "https://raw.githubusercontent.com/traincrisis/SerpuloPlus/main/README.md",
+      "version": "PR0.4.1",
+      "stars": 15,
+      "MdtModID": "serpuloplus"
+    },
+    {
+      "name": "Pyra Erekir",
+      "repo": "https://github.com/valigaming15/pyra-erekir",
+      "readme": "https://raw.githubusercontent.com/valigaming15/pyra-erekir/main/README.md",
+      "version": "1.4.1",
+      "stars": 15,
+      "MdtModID": "pyra"
+    },
+    {
+      "name": "The Best Texture Pack",
+      "repo": "https://github.com/antlrr/best-texture-pack",
+      "readme": "https://raw.githubusercontent.com/Antlrr/best-texture-pack/main/README.md",
+      "version": "0.3",
+      "stars": 14,
+      "MdtModID": "the best texture pack"
+    },
+    {
+      "name": "MindusTrinity",
+      "repo": "https://github.com/arth0x/mindustrinity",
+      "readme": "https://raw.githubusercontent.com/Arth0x/Mindustrinity/master/README.md",
+      "version": "0.8.76",
+      "stars": 14,
+      "MdtModID": "mindustrinity"
+    },
+    {
+      "name": "High-level Divisions",
+      "repo": "https://github.com/dong-wo-long/high-leveldivisions",
+      "readme": "https://raw.githubusercontent.com/Dong-Wo-Long/High-levelDivisions/main/README.md",
+      "version": "v0.8.2",
+      "stars": 14,
+      "MdtModID": "hld"
+    },
+    {
+      "name": "[ Better Vanilla ]",
+      "repo": "https://github.com/hao-1337/mindustry-better-vanilla",
+      "readme": "https://raw.githubusercontent.com/Hao-1337/mindustry-better-vanilla/master/README.md",
+      "version": "1.10.2",
+      "stars": 14,
+      "MdtModID": "hao1337-mod"
+    },
+    {
+      "name": "Etigei Exile",
+      "repo": "https://github.com/reversteams/etigei-exile",
+      "readme": "https://raw.githubusercontent.com/ReversTeams/etigei-exile/main/README.md",
+      "version": "2.1.7-2",
+      "stars": 14,
+      "MdtModID": "etigeox"
+    },
+    {
+      "name": "Meld: Sand and Sunder",
+      "repo": "https://github.com/sh1penfire/meld-java",
+      "readme": "https://raw.githubusercontent.com/Sh1penfire/meld-java/master/README.md",
+      "version": "gameplay test 6",
+      "stars": 14,
+      "MdtModID": "meld2"
+    },
+    {
+      "name": "Schematic Parse",
+      "repo": "https://github.com/blackdeluxecat/schematicparse",
+      "readme": "https://raw.githubusercontent.com/BlackDeluxeCat/SchematicParse/master/README.md",
+      "version": "4.6.0",
+      "stars": 13,
+      "MdtModID": "schematicparse"
+    },
+    {
+      "name": "Visual+",
+      "repo": "https://github.com/bloodmoddingocean-coder/visual_plus",
+      "readme": "https://raw.githubusercontent.com/bloodmoddingocean-coder/Visual_Plus/main/README.md",
+      "version": "1.60.2",
+      "stars": 13,
+      "MdtModID": "vplus"
+    },
+    {
+      "name": "CMD Scheme Pack",
+      "repo": "https://github.com/foxitos/cmd-pack",
+      "readme": null,
+      "version": "2.1",
+      "stars": 13,
+      "MdtModID": "cmd-scheme-pack"
+    },
+    {
+      "name": "Lovecraftian Library",
+      "repo": "https://github.com/huanxefh/lovecraftian-library-java",
+      "readme": "https://raw.githubusercontent.com/HuanXefh/Lovecraftian-Library-Java/master/README.md",
+      "version": "101.5",
+      "stars": 13,
+      "MdtModID": "lovec"
+    },
+    {
+      "name": "Jababarium",
+      "repo": "https://github.com/jababadev/jababarium",
+      "readme": "https://raw.githubusercontent.com/JababaDev/Jababarium/main/README.md",
+      "version": "1.0",
+      "stars": 13,
+      "MdtModID": "jababarium"
+    },
+    {
+      "name": "Unit Arsenal",
+      "repo": "https://github.com/laohuajiofficial/unitarsenal",
+      "readme": "https://raw.githubusercontent.com/LaoHuaJiOfficial/UnitArsenal/master/README.md",
+      "version": "1.16.3",
+      "stars": 13,
+      "MdtModID": "unit-arsenal"
+    },
+    {
+      "name": "Wastebound",
+      "repo": "https://github.com/notquite-mytempo/wastebound",
+      "readme": "https://raw.githubusercontent.com/notquite-mytempo/wastebound/main/README.md",
+      "version": "v.0.11",
+      "stars": 13,
+      "MdtModID": "wastebound"
+    },
+    {
+      "name": "Meridium",
+      "repo": "https://github.com/novanox4/meridium",
+      "readme": "https://raw.githubusercontent.com/Novanox4/Meridium/main/README.md",
+      "version": "0.1",
+      "stars": 13,
+      "MdtModID": "meridium"
+    },
+    {
+      "name": "New Console Hardline",
+      "repo": "https://github.com/smolkeys/new-console-hardline",
+      "readme": "https://raw.githubusercontent.com/SMOLKEYS/new-console-hardline/master/README.md",
+      "version": "2.31",
+      "stars": 13,
+      "MdtModID": "newconsole-hardline"
+    },
+    {
+      "name": "Project: Deep Sea",
+      "repo": "https://github.com/sputnuc/deepsea",
+      "readme": "https://raw.githubusercontent.com/Sputnuc/DeepSea/master/README.md",
+      "version": "0.4 (indev)",
+      "stars": 13,
+      "MdtModID": "deepsea"
+    },
+    {
+      "name": "Tinport Serpulo Resprites",
+      "repo": "https://github.com/tinport/tinport-serpulo-resprites",
+      "readme": "https://raw.githubusercontent.com/Tinport/tinport-serpulo-resprites/main/README.md",
+      "version": "v1.2",
+      "stars": 13,
+      "MdtModID": "tinport-fancy-resprites"
+    },
+    {
+      "name": "Cursed Bundles",
+      "repo": "https://github.com/wantechfan/mindustry-cursed-bundles",
+      "readme": "https://raw.githubusercontent.com/Wantechfan/mindustry-cursed-bundles/main/README.md",
+      "version": "1.13",
+      "stars": 13,
+      "MdtModID": "cursed-bundles"
+    },
+    {
+      "name": "Kill Reward Mod",
+      "repo": "https://github.com/wytniks/kill-reward-mod-25frame",
+      "readme": "https://raw.githubusercontent.com/Wytniks/kill-reward-mod-25frame/main/README.md",
+      "version": "[blue]1.4.4",
+      "stars": 13,
+      "MdtModID": "kill-reward-mod-25frame"
+    },
+    {
+      "name": "Carbon-Vanilla",
+      "repo": "https://github.com/acookieg/carbon-vanilla",
+      "readme": "https://raw.githubusercontent.com/AcookieG/Carbon-Vanilla/Old/README.md",
+      "version": "3.16",
+      "stars": 12,
+      "MdtModID": "carbon vanilla"
+    },
+    {
+      "name": "Liminal Protocol",
+      "repo": "https://github.com/aevorlum/liminal-protocol",
+      "readme": "https://raw.githubusercontent.com/AEvoRlum/Liminal-Protocol/main/README.md",
+      "version": "V.test.0.0.38.3-1-26.07.10",
+      "stars": 12,
+      "MdtModID": "lp"
+    },
+    {
+      "name": "Agzam's Mod",
+      "repo": "https://github.com/agzam4/mindustry-mod-v8",
+      "readme": "https://raw.githubusercontent.com/Agzam4/Mindustry-mod-v8/main/README.md",
+      "version": "160.7.a",
+      "stars": 12,
+      "MdtModID": "agzam4mod"
+    },
+    {
+      "name": "Astherive",
+      "repo": "https://github.com/alnyled/astherive",
+      "readme": "https://raw.githubusercontent.com/alnyled/Astherive/main/README.md",
+      "version": "v1.0",
+      "stars": 12,
+      "MdtModID": "astherive"
+    },
+    {
+      "name": "Endfield Industry",
+      "repo": "https://github.com/m1cxzfw3q/endfield_industries",
+      "readme": "https://raw.githubusercontent.com/m1cxzfw3q/Endfield_Industries/master/README.md",
+      "version": "0.1",
+      "stars": 12,
+      "MdtModID": "endfield-industry"
+    },
+    {
+      "name": "Military Technic Mod",
+      "repo": "https://github.com/racti2037/real-military-techic-mod",
+      "readme": "https://raw.githubusercontent.com/racti2037/Real-Military-Techic-mod/main/README.md",
+      "version": "0.3.1",
+      "stars": 12,
+      "MdtModID": "military-techic-mod"
+    },
+    {
+      "name": "Shop System",
+      "repo": "https://github.com/samielxd/shopsystemmod",
+      "readme": "https://raw.githubusercontent.com/SamielXD/ShopSystemMod/main/README.md",
+      "version": "1.4",
+      "stars": 12,
+      "MdtModID": "shopsystem"
+    },
+    {
+      "name": "Greektech",
+      "repo": "https://github.com/spore-biometh-team/sandmod",
+      "readme": "https://raw.githubusercontent.com/Spore-Biometh-team/SandMod/main/README.md",
+      "version": "1.0.2",
+      "stars": 12,
+      "MdtModID": "sand"
+    },
+    {
+      "name": "Xilion",
+      "repo": "https://github.com/tlb1/xilion",
+      "readme": "https://raw.githubusercontent.com/TLB1/Xilion/main/README.md",
+      "version": "pre-alpha build 31 hotfix",
+      "stars": 12,
+      "MdtModID": "xilion"
+    },
+    {
+      "name": "Community Musics",
+      "repo": "https://github.com/wantechfan/mindustry-cool-musics",
+      "readme": "https://raw.githubusercontent.com/Wantechfan/mindustry-community-musics/main/README.md",
+      "version": "1.6",
+      "stars": 12,
+      "MdtModID": "comunity-musics"
+    },
+    {
+      "name": "PicToTri",
+      "repo": "https://github.com/7003mars/pic2tri",
+      "readme": "https://raw.githubusercontent.com/7003Mars/pic2tri/master/README.md",
+      "version": "REPLACEME",
+      "stars": 11,
+      "MdtModID": "triangles"
+    },
+    {
+      "name": "Ceruisairm",
+      "repo": "https://github.com/aerodynamic-lawyer/ceruisairm",
+      "readme": "https://raw.githubusercontent.com/Aerodynamic-Lawyer/Ceruisairm/main/README.md",
+      "version": "0.0.1",
+      "stars": 11,
+      "MdtModID": "ceruisaim"
+    },
+    {
+      "name": "Thorium Thorium Walls",
+      "repo": "https://github.com/antlrr/thorium-thorium-walls",
+      "readme": "https://raw.githubusercontent.com/Antlrr/thorium-thorium-walls/main/README.md",
+      "version": "1.0",
+      "stars": 11,
+      "MdtModID": "thoriumthoriumwalls"
+    },
+    {
+      "name": "Your custom battleship",
+      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
+      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
+      "version": "8.4.8",
+      "stars": 11,
+      "MdtModID": "your custom battleship"
+    },
+    {
+      "name": "Tower Defense: Molten",
+      "repo": "https://github.com/haznobrain/tower-defense-molten",
+      "readme": null,
+      "version": "0.1",
+      "stars": 11,
+      "MdtModID": "towerdefensemolten"
+    },
+    {
+      "name": "Lovecraftian Laboratory",
+      "repo": "https://github.com/huanxefh/lovecraftian-laboratory",
+      "readme": "https://raw.githubusercontent.com/HuanXefh/Lovecraftian-Laboratory/main/README.md",
+      "version": "101.5.26121101",
+      "stars": 11,
+      "MdtModID": "loveclab"
+    },
+    {
+      "name": "Advanced Difficulties",
+      "repo": "https://github.com/justtheblazinggear/advanceddifficulties",
+      "readme": "https://raw.githubusercontent.com/JustTheBlazingGear/AdvancedDifficulties/main/README.md",
+      "version": "1.0.1",
+      "stars": 11,
+      "MdtModID": "advdiff"
+    },
+    {
+      "name": "Additional Logistics",
+      "repo": "https://github.com/meepoffaith/additional-logistics",
+      "readme": "https://raw.githubusercontent.com/MEEPofFaith/additional-logistics/master/README.md",
+      "version": "v8.3",
+      "stars": 11,
+      "MdtModID": "tranqol"
+    },
+    {
+      "name": "Combat Dustry",
+      "repo": "https://github.com/new-guys5634/mechy-chaos",
+      "readme": "https://raw.githubusercontent.com/New-guys5634/Mechy-chaos/main/README.md",
+      "version": "0.8",
+      "stars": 11,
+      "MdtModID": "mech"
+    },
+    {
+      "name": "Beyond Serpulo",
+      "repo": "https://github.com/oscaremoran/beyondserpulo-mod",
+      "readme": "https://raw.githubusercontent.com/oscaremoran/BeyondSerpulo-Mod/main/README.md",
+      "version": "1.6",
+      "stars": 11,
+      "MdtModID": "xorinal"
+    },
+    {
+      "name": "ECLIPSE",
+      "repo": "https://github.com/palle00/eclipse-build",
+      "readme": "https://raw.githubusercontent.com/palle00/ECLIPSE-build/main/README.md",
+      "version": "1.1.1",
+      "stars": 11,
+      "MdtModID": "eclipse"
+    },
+    {
+      "name": "钢铁工业",
+      "repo": "https://github.com/qsbich/stell-product",
+      "readme": "https://raw.githubusercontent.com/QSBICH/Stell-Product/main/README.md",
+      "version": "beta2.5v5",
+      "stars": 11,
+      "MdtModID": "原版拓展"
+    },
+    {
+      "name": "Operation: Aziris",
+      "repo": "https://github.com/slashkig/astranium-mod",
+      "readme": "https://raw.githubusercontent.com/slashkig/Astranium-Mod/main/README.md",
+      "version": "0.4.1",
+      "stars": 11,
+      "MdtModID": "astramod"
+    },
+    {
+      "name": "Extra Editor",
+      "repo": "https://github.com/thegodshand777/extra-editor",
+      "readme": null,
+      "version": "1.0",
+      "stars": 11,
+      "MdtModID": "extra-editor"
+    },
+    {
+      "name": "NeonNights 2 - TexturePack",
+      "repo": "https://github.com/wmf-industries/neonnights2",
+      "readme": "https://raw.githubusercontent.com/WMF-Industries/NeonNights2/Mods/README.md",
+      "version": "2.5.2",
+      "stars": 11,
+      "MdtModID": "neonnights2"
+    },
+    {
+      "name": "Scheme Size Port (Charo)",
+      "repo": "https://github.com/zaxerf1234/scheme-size-port-charo",
+      "readme": "https://raw.githubusercontent.com/Zaxerf1234/scheme-size-port-charo/main/README.md",
+      "version": "2.1.4",
+      "stars": 11,
+      "MdtModID": "scheme-size-charo"
+    },
+    {
+      "name": "Major",
+      "repo": "https://github.com/zoggers-cc/major",
+      "readme": "https://raw.githubusercontent.com/ZoGGerS-cc/Major/main/README.md",
+      "version": "1.1.0",
+      "stars": 11,
+      "MdtModID": "major"
+    },
+    {
+      "name": "Eventide",
+      "repo": "https://github.com/ayla669/eventide",
+      "readme": "https://raw.githubusercontent.com/Ayla669/Eventide/0.4/README.md",
+      "version": "[cyan] 0.4",
+      "stars": 10,
+      "MdtModID": "eventide"
+    },
+    {
+      "name": "Arikoth",
+      "repo": "https://github.com/cirrusisakey/arikoth",
+      "readme": "https://raw.githubusercontent.com/CirrusIsAkey/Arikoth/main/README.md",
+      "version": "0.0.1",
+      "stars": 10,
+      "MdtModID": "arikoth"
+    },
+    {
+      "name": "Enhancement Turrets",
+      "repo": "https://github.com/dong-wo-long/enhancementturrets",
+      "readme": "https://raw.githubusercontent.com/Dong-Wo-Long/EnhancementTurrets/main/README.md",
+      "version": "v1.0.33 beta",
+      "stars": 10,
+      "MdtModID": "ets"
+    },
+    {
+      "name": "SaveMaster",
+      "repo": "https://github.com/dsfdsfwxp/savemaster",
+      "readme": "https://raw.githubusercontent.com/DSFdsfWxp/savemaster/main/readme.md",
+      "version": "1.5.4",
+      "stars": 10,
+      "MdtModID": "savemaster"
+    },
+    {
+      "name": "Toggle Editor Mode",
+      "repo": "https://github.com/electricgun/toggle-editor-mode",
+      "readme": "https://raw.githubusercontent.com/ElectricGun/Toggle-Editor-Mode/main/README.md",
+      "version": "3.0",
+      "stars": 10,
+      "MdtModID": "toggle-editor-mode"
+    },
+    {
+      "name": "OCTOPUS DEFENCE: The Roleplay Update",
+      "repo": "https://github.com/hamsterhat/oct-def",
+      "readme": "https://raw.githubusercontent.com/HamsterHat/Oct-Def/main/README.md",
+      "version": "Alpha 0.7.9.6",
+      "stars": 10,
+      "MdtModID": "mod"
+    },
+    {
+      "name": "Modularis",
+      "repo": "https://github.com/ion7274/modularis",
+      "readme": "https://raw.githubusercontent.com/ion7274/Modularis/master/README.md",
+      "version": "0.6.2",
+      "stars": 10,
+      "MdtModID": "modularis"
+    },
+    {
+      "name": "Minedustry",
+      "repo": "https://github.com/m4x1ghg/minedustry",
+      "readme": "https://raw.githubusercontent.com/M4x1GHG/Minedustry/main/README.md",
+      "version": "0.3",
+      "stars": 10,
+      "MdtModID": "minedustry"
+    },
+    {
+      "name": "UrMod",
+      "repo": "https://github.com/misterfirer/urmod-mindustry-v7-",
+      "readme": "https://raw.githubusercontent.com/misterfirer/UrMod-mindustry-v7-/main/README.md",
+      "version": "1.0.0",
+      "stars": 10,
+      "MdtModID": "urmod"
+    },
+    {
+      "name": "光辉",
+      "repo": "https://github.com/mohuqwq/brilliance",
+      "readme": "https://raw.githubusercontent.com/MoHuQwQ/Brilliance/main/README.md",
+      "version": "1.0.2-D1",
+      "stars": 10,
+      "MdtModID": "brilliance"
+    },
+    {
+      "name": "apolon",
+      "repo": "https://github.com/nannerbz/apolon",
+      "readme": "https://raw.githubusercontent.com/nannerbz/apolon/main/README.md",
+      "version": "1.1",
+      "stars": 10,
+      "MdtModID": "apolon"
+    },
+    {
+      "name": "Forgotten Depths",
+      "repo": "https://github.com/routerxdd/forgotten-depths",
+      "readme": "https://raw.githubusercontent.com/RouterXdd/Forgotten-Depths/main/README.md",
+      "version": "0.1A",
+      "stars": 10,
+      "MdtModID": "fd"
+    },
+    {
+      "name": "Mobile Console",
+      "repo": "https://github.com/samielxd/mobileconsole",
+      "readme": "https://raw.githubusercontent.com/SamielXD/MobileConsole/main/README.md",
+      "version": "1.0",
+      "stars": 10,
+      "MdtModID": "mobileconsole"
+    },
+    {
+      "name": "Spore biomethane",
+      "repo": "https://github.com/unionofsovietsocialistrepublics/sporebiomethane",
+      "readme": "https://raw.githubusercontent.com/UnionofSovietSocialistRepublics/Sporebiomethane/master/README.md",
+      "version": "0.6.6",
+      "stars": 10,
+      "MdtModID": "jp"
+    },
+    {
+      "name": "Tantros",
+      "repo": "https://github.com/alecthe2nd/tantros",
+      "readme": "https://raw.githubusercontent.com/alecthe2nd/tantros/main/README.md",
+      "version": "1.2.2",
+      "stars": 9,
+      "MdtModID": "tantros"
+    },
+    {
+      "name": "FloodCompat",
+      "repo": "https://github.com/coriummindustry/floodcompat",
+      "readme": "https://raw.githubusercontent.com/CoriumMindustry/FloodCompat/Mods/README.md",
+      "version": "2.9.4",
+      "stars": 9,
+      "MdtModID": "floodcompat"
+    },
+    {
+      "name": "Shared Research",
+      "repo": "https://github.com/darkblackcat-dotcom/sbc-shared-research",
+      "readme": "https://raw.githubusercontent.com/darkblackcat-dotcom/sbc-shared-research/main/README.md",
+      "version": "1.22",
+      "stars": 9,
+      "MdtModID": "sbc-shared-research"
+    },
+    {
+      "name": "Farborne: Industries",
+      "repo": "https://github.com/daxillion48/farborne-industries",
+      "readme": "https://raw.githubusercontent.com/Daxillion48/Farborne-Industries/main/README.md",
+      "version": "0.8",
+      "stars": 9,
+      "MdtModID": "farborne-industries"
+    },
+    {
+      "name": "电网小地图 / Power Grid Minimap",
+      "repo": "https://github.com/determination-wind/power-grid-minimap-",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Power-Grid-Minimap-/main/README.md",
+      "version": "1.19.2",
+      "stars": 9,
+      "MdtModID": "powergrid-minimap"
+    },
+    {
+      "name": "圆盘快捷建造 / Radial Build Menu",
+      "repo": "https://github.com/determination-wind/radial-build-menu-hud-",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Radial-Build-Menu-hud-/main/README.md",
+      "version": "5.7.2",
+      "stars": 9,
+      "MdtModID": "radial-build-menu"
+    },
+    {
+      "name": "sand-storm-mindustry",
+      "repo": "https://github.com/dimon112/sand-storm-mindustry",
+      "readme": "https://raw.githubusercontent.com/dimon112/sand-storm-mindustry/main/README.md",
+      "version": "0.34-alpha",
+      "stars": 9,
+      "MdtModID": "sand stormv2"
+    },
+    {
+      "name": "Frozen Farlands 3.0",
+      "repo": "https://github.com/haznobrain/frozen-farlands-3.0-old",
+      "readme": "https://raw.githubusercontent.com/Haznobrain/Frozen-Farlands-3.0-old/main/README.md",
+      "version": "0.1",
+      "stars": 9,
+      "MdtModID": "frozen farlands"
+    },
+    {
+      "name": "MapGenerator",
+      "repo": "https://github.com/mnchetra/mapgenerator",
+      "readme": "https://raw.githubusercontent.com/mnchetra/MapGenerator/main/README.md",
+      "version": "1.2",
+      "stars": 9,
+      "MdtModID": "mapgenerator"
+    },
+    {
+      "name": "New Crescent",
+      "repo": "https://github.com/newcrs/new-crescent",
+      "readme": "https://raw.githubusercontent.com/NewCrS/New-Crescent/main/README.md",
+      "version": "1",
+      "stars": 9,
+      "MdtModID": "new-crescent"
+    },
+    {
+      "name": "Signature W",
+      "repo": "https://github.com/nikitos-f/signaturew",
+      "readme": "https://raw.githubusercontent.com/Nikitos-F/SignatureW/main/README.md",
+      "version": "X.1.1.A",
+      "stars": 9,
+      "MdtModID": "signaturew"
+    },
+    {
+      "name": "Oil Extended",
+      "repo": "https://github.com/nikonf20/oil-extended",
+      "readme": "https://raw.githubusercontent.com/nikonf20/Oil-Extended/main/README.md",
+      "version": "0.2",
+      "stars": 9,
+      "MdtModID": "oe"
+    },
+    {
+      "name": "AdminTool",
+      "repo": "https://github.com/oleglysukhin/admintool",
+      "readme": "https://raw.githubusercontent.com/oleglysukhin/AdminTool/master/README.md",
+      "version": "1.2",
+      "stars": 9,
+      "MdtModID": "admintool"
+    },
+    {
+      "name": "Tharris world",
+      "repo": "https://github.com/saightyofficial/tharris-world-old",
+      "readme": null,
+      "version": "1.0.0",
+      "stars": 9,
+      "MdtModID": "tharrismod"
+    },
+    {
+      "name": "New Horizon schematics pack",
+      "repo": "https://github.com/silinveredno/newhorizonmod-schematics",
+      "readme": "https://raw.githubusercontent.com/SilinVeredno/NewHorizonMod-Schematics/main/README.md",
+      "version": "2.1.0",
+      "stars": 9,
+      "MdtModID": "nh-scheme-pack"
+    },
+    {
+      "name": "Multi Dimensional",
+      "repo": "https://github.com/undefined-1026/mindustry_multidimensionalmod",
+      "readme": "https://raw.githubusercontent.com/undefined-1026/Mindustry_MultiDimensionalMod/main/README.md",
+      "version": "0.2.1",
+      "stars": 9,
+      "MdtModID": "mdimension"
+    },
+    {
+      "name": "Bridging assistant",
+      "repo": "https://github.com/7003mars/bridges",
+      "readme": "https://raw.githubusercontent.com/7003Mars/bridges/master/README.md",
+      "version": "REPLACEME",
+      "stars": 8,
+      "MdtModID": "bridging"
+    },
+    {
+      "name": "Extended Erekir Campaign",
+      "repo": "https://github.com/a-r-k-n-e-t/extended-erekir-campaign",
+      "readme": "https://raw.githubusercontent.com/A-R-K-N-E-T/Extended-Erekir-Campaign/master/README.md",
+      "version": "[red]1.2 beta",
+      "stars": 8,
+      "MdtModID": "eec"
+    },
+    {
+      "name": "Stealth Path / 偷袭小道",
+      "repo": "https://github.com/determination-wind/stealthpath",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/StealthPath/main/README.md",
+      "version": "5.3.2",
+      "stars": 8,
+      "MdtModID": "stealth-path"
+    },
+    {
+      "name": "Mindustry Lighting",
+      "repo": "https://github.com/emanuelg-gaming/mindustry-raycaster",
+      "readme": "https://raw.githubusercontent.com/EmanuelG-Gaming/mindustry-raycaster/main/README.md",
+      "version": "0.3 Pre-Alpha",
+      "stars": 8,
+      "MdtModID": "lighting"
+    },
+    {
+      "name": "The Infestation",
+      "repo": "https://github.com/fat-bird-owner/the-infestations",
+      "readme": "https://raw.githubusercontent.com/Fat-Bird-Owner/The-Infestations/main/README.md",
+      "version": "\n[lightgrey[]]v2-Infestation\n[grey[]]- Act 2.25\n- 6 Sectors\n- C2236\n",
+      "stars": 8,
+      "MdtModID": "infestation"
+    },
+    {
+      "name": "Rebelion 1.7 out now!",
+      "repo": "https://github.com/fghjk455rg/rebelion",
+      "readme": "https://raw.githubusercontent.com/fghjk455rg/Rebelion/main/README.md",
+      "version": "1.7.0b",
+      "stars": 8,
+      "MdtModID": "ens-mod"
+    },
+    {
+      "name": "Cobatstry",
+      "repo": "https://github.com/frilofril19/cobatstry",
+      "readme": "https://raw.githubusercontent.com/Frilofril/Cobatstry/main/README.md",
+      "version": "V0.9",
+      "stars": 8,
+      "MdtModID": "cobatstry"
+    },
+    {
+      "name": "Browser Windows (MinduCEF)",
+      "repo": "https://github.com/ion7274/browser-windows",
+      "readme": "https://raw.githubusercontent.com/ion7274/browser-windows/main/README.md",
+      "version": "1.2",
+      "stars": 8,
+      "MdtModID": "browser-windows"
+    },
+    {
+      "name": "Frozen Farlands Resprite",
+      "repo": "https://github.com/lefalcon352/frozen-farlands-resprite",
+      "readme": "https://raw.githubusercontent.com/LeFalcon352/Frozen-Farlands-Resprite/main/README.md",
+      "version": "1.3",
+      "stars": 8,
+      "MdtModID": "moon mod"
+    },
+    {
+      "name": "VE Addon: Schematics",
+      "repo": "https://github.com/momiji142857/ve-addon-schematics",
+      "readme": "https://raw.githubusercontent.com/Momiji142857/ve-addon-schematics/master/README.md",
+      "version": "v4.2.0",
+      "stars": 8,
+      "MdtModID": "ve-addon-schematics"
+    },
+    {
+      "name": "Item Liquid Teleport",
+      "repo": "https://github.com/namds666/item-liquid-teleport",
+      "readme": "https://raw.githubusercontent.com/namds666/item-liquid-teleport/main/README.md",
+      "version": "1.4.35",
+      "stars": 8,
+      "MdtModID": "item-liquid-teleport"
+    },
+    {
+      "name": "Caverns Rebirth",
+      "repo": "https://github.com/new-guys5634/lava-rebirth",
+      "readme": "https://raw.githubusercontent.com/New-guys5634/lava-rebirth/main/README.md",
+      "version": "0.8",
+      "stars": 8,
+      "MdtModID": "b"
+    },
+    {
+      "name": "Snowydustry",
+      "repo": "https://github.com/p101q/snowdustry",
+      "readme": "https://raw.githubusercontent.com/p101q/Snowdustry/main/README.md",
+      "version": "2.0",
+      "stars": 8,
+      "MdtModID": "snow"
+    },
+    {
+      "name": "Random Planet v0.4.9.b4",
+      "repo": "https://github.com/piggychu620/mindustryrandomplanet",
+      "readme": "https://raw.githubusercontent.com/PiggyChu620/MindustryRandomPlanet/main/README.md",
+      "version": "0.2.4",
+      "stars": 8,
+      "MdtModID": "ec620"
+    },
+    {
+      "name": "DarkLife",
+      "repo": "https://github.com/ramazanduruev/darklife.",
+      "readme": "https://raw.githubusercontent.com/ramazanduruev/DARKLIFE./main/README.md",
+      "version": "0.9.3",
+      "stars": 8,
+      "MdtModID": "mo"
+    },
+    {
+      "name": "Mindustry³ / FPV",
+      "repo": "https://github.com/rostisllave/mindustry3d",
+      "readme": "https://raw.githubusercontent.com/RostiSllAVE/Mindustry3D/main/README.md",
+      "version": "0.19.0",
+      "stars": 8,
+      "MdtModID": "mindustry-fpv"
+    },
+    {
+      "name": "Powered by Nature",
+      "repo": "https://github.com/sakuralilly/powered-by-nature",
+      "readme": null,
+      "version": "3.0",
+      "stars": 8,
+      "MdtModID": "powered by nature"
+    },
+    {
+      "name": "MlogWatcher",
+      "repo": "https://github.com/sharlottes/mlogwatcher",
+      "readme": "https://raw.githubusercontent.com/Sharlottes/MlogWatcher/master/README.md",
+      "version": "0.6v",
+      "stars": 8,
+      "MdtModID": "mlogwatcher"
+    },
+    {
+      "name": "Nolea Siege",
+      "repo": "https://github.com/spacetwoo/nolea-siege",
+      "readme": "https://raw.githubusercontent.com/SpaceTwoo/nolea-siege/main/README.md",
+      "version": "1.2.2",
+      "stars": 8,
+      "MdtModID": "nul"
+    },
+    {
+      "name": "Seam",
+      "repo": "https://github.com/stabu-dev/seam",
+      "readme": "https://raw.githubusercontent.com/stabu-dev/Seam/master/README.md",
+      "version": "1.0-beta",
+      "stars": 8,
+      "MdtModID": "seam"
+    },
+    {
+      "name": "FICO Lib (Font Icons)",
+      "repo": "https://github.com/sublemon-team/fonticonslib",
+      "readme": "https://raw.githubusercontent.com/Sublemon-Team/FontIconsLib/master/README.md",
+      "version": "1.5",
+      "stars": 8,
+      "MdtModID": "font-icon-lib"
+    },
+    {
+      "name": "Tekton",
+      "repo": "https://github.com/thepi14/tekton",
+      "readme": "https://raw.githubusercontent.com/Thepi14/Tekton/main/README.md",
+      "version": "v0.4.43",
+      "stars": 8,
+      "MdtModID": "tekton"
+    },
+    {
+      "name": "Kannadustry",
+      "repo": "https://github.com/toriwake/kannadustry",
+      "readme": null,
+      "version": "1.0",
+      "stars": 8,
+      "MdtModID": "kannadustry"
+    },
+    {
+      "name": "Void Shield",
+      "repo": "https://github.com/zenthxsin/voidshield",
+      "readme": "https://raw.githubusercontent.com/ZenthXSin/VoidShield/master/README.md",
+      "version": "alpha-01",
+      "stars": 8,
+      "MdtModID": "voidshield"
+    },
+    {
+      "name": "Cat Ears",
+      "repo": "https://github.com/aceofspade213/cat-ears-mod",
+      "readme": null,
+      "version": "1.0",
+      "stars": 7,
+      "MdtModID": "cat-ears-mod"
+    },
+    {
+      "name": "Vanilla Expansion",
+      "repo": "https://github.com/alexbruh7/vanilla-expansion",
+      "readme": "https://raw.githubusercontent.com/AlexBruh7/Vanilla-Expansion/main/README.md",
+      "version": "[red]0.7",
+      "stars": 7,
+      "MdtModID": "vanilla-expansion"
+    },
+    {
+      "name": "cookmod",
+      "repo": "https://github.com/arc0480/cookmod",
+      "readme": "https://raw.githubusercontent.com/arc0480/CookMod/main/README.md",
+      "version": "v1.0",
+      "stars": 7,
+      "MdtModID": "cookmod"
+    },
+    {
+      "name": "JunkTech Industry(WIP)",
+      "repo": "https://github.com/atoposatrax/mechanical-factions",
+      "readme": "https://raw.githubusercontent.com/AtoposAtrax/mechanical-factions/main/README.md",
+      "version": "[cyan]0.6.71",
+      "stars": 7,
+      "MdtModID": "mechanical-factions"
+    },
+    {
+      "name": "The Factory Must Grow",
+      "repo": "https://github.com/bsp-2/factory-simulator",
+      "readme": "https://raw.githubusercontent.com/BSp-2/Factory-Simulator/main/README.md",
+      "version": "v4.0",
+      "stars": 7,
+      "MdtModID": "factory-sim"
+    },
+    {
+      "name": "Resource Rate Monitor",
+      "repo": "https://github.com/derekshaheen/mindustry-resource-rate-monitor",
+      "readme": "https://raw.githubusercontent.com/derekShaheen/Mindustry-Resource-Rate-Monitor/main/README.md",
+      "version": "0.3",
+      "stars": 7,
+      "MdtModID": "resource-rate-monitor"
+    },
+    {
+      "name": "Axoxium",
+      "repo": "https://github.com/fivedextor/axoxium",
+      "readme": "https://raw.githubusercontent.com/FiveDextor/Axoxium/main/README.md",
+      "version": "0.3.1",
+      "stars": 7,
+      "MdtModID": "axoxium"
+    },
+    {
+      "name": "Revengeance",
+      "repo": "https://github.com/frizermoon/revengeance-mod",
+      "readme": "https://raw.githubusercontent.com/FrizerMoon/Revengeance-mod/main/README.md",
+      "version": "0.1",
+      "stars": 7,
+      "MdtModID": "revengeance"
+    },
+    {
+      "name": "Endfield Industry Lib终末地工业Lib",
+      "repo": "https://github.com/hollow-yk/endfield_industry_lib",
+      "readme": "https://raw.githubusercontent.com/Hollow-YK/Endfield_Industry_Lib/master/README.md",
+      "version": "0.0.9-Beta",
+      "stars": 7,
+      "MdtModID": "endfield-industry-lib"
+    },
+    {
+      "name": "Admin Button 2",
+      "repo": "https://github.com/i-drink-gasoline/admin-button-2",
+      "readme": null,
+      "version": "34",
+      "stars": 7,
+      "MdtModID": "admin-button-2"
+    },
+    {
+      "name": "Vanilla Cosmic",
+      "repo": "https://github.com/ivinluan/vanilla-cosmic",
+      "readme": "https://raw.githubusercontent.com/ivinluan/vanilla-cosmic/master/README.md",
+      "version": "3.11.16",
+      "stars": 7,
+      "MdtModID": "vanilla-cosmic"
+    },
+    {
+      "name": "Mars Mod",
+      "repo": "https://github.com/lossasikos/mars",
+      "readme": "https://raw.githubusercontent.com/LosSasikos/Mars/main/README.md",
+      "version": "0.0.1",
+      "stars": 7,
+      "MdtModID": "los-sasikos-mars"
+    },
+    {
+      "name": "Extra Sand in the Sandbox - Redux",
+      "repo": "https://github.com/meepoffaith/extra-sand-redux",
+      "readme": "https://raw.githubusercontent.com/MEEPofFaith/extra-sand-redux/master/README.md",
+      "version": "3.6",
+      "stars": 7,
+      "MdtModID": "extra-sand-redux"
+    },
+    {
+      "name": "OvulamTools",
+      "repo": "https://github.com/ovulam5480/ovulamtools",
+      "readme": "https://raw.githubusercontent.com/Ovulam5480/OvulamTools/main/README.md",
+      "version": "0.10.0",
+      "stars": 7,
+      "MdtModID": "ovulamtools"
+    },
+    {
+      "name": "[TransfiniteTechnology:Strife]超限工艺:纷争",
+      "repo": "https://github.com/purters/ttmod",
+      "readme": "https://raw.githubusercontent.com/PurTers/TTmod/master/README.md",
+      "version": "0.4.3433",
+      "stars": 7,
+      "MdtModID": "超限工艺"
+    },
+    {
+      "name": "Unit Namer",
+      "repo": "https://github.com/samielxd/unitnamermod",
+      "readme": "https://raw.githubusercontent.com/SamielXD/UnitNamerMod/main/README.md",
+      "version": "1.1",
+      "stars": 7,
+      "MdtModID": "unit-namer"
+    },
+    {
+      "name": "Evide",
+      "repo": "https://github.com/skypetr/evide-mod",
+      "readme": "https://raw.githubusercontent.com/SKYPETR/Evide-Mod/main/README.md",
+      "version": "0.0.4",
+      "stars": 7,
+      "MdtModID": "evide"
+    },
+    {
+      "name": "Hemera",
+      "repo": "https://github.com/someoneelse42/mindustryhemera",
+      "readme": "https://raw.githubusercontent.com/SomeoneElse42/MindustryHemera/master/README.md",
+      "version": "0.22",
+      "stars": 7,
+      "MdtModID": "hemera"
+    },
+    {
+      "name": "Chocolate - TexturePack",
+      "repo": "https://github.com/antlrr/chocolate",
+      "readme": null,
+      "version": "0.1",
+      "stars": 6,
+      "MdtModID": "chocolate"
+    },
+    {
+      "name": "Auto Sync",
+      "repo": "https://github.com/ascpial/mindustryautosync",
+      "readme": "https://raw.githubusercontent.com/ascpial/MindustryAutoSync/main/README.md",
+      "version": "0.1",
+      "stars": 6,
+      "MdtModID": "mas"
+    },
+    {
+      "name": "asteroidgen",
+      "repo": "https://github.com/chinhonnang0000/asteroidgen",
+      "readme": "https://raw.githubusercontent.com/chinhonnang0000/asteroidgen/main/README.md",
+      "version": "build 0",
+      "stars": 6,
+      "MdtModID": "asteroidgen"
+    },
+    {
+      "name": "Moderndustry",
+      "repo": "https://github.com/chrono-heritage/moderndustry",
+      "readme": "https://raw.githubusercontent.com/Chrono-Heritage/Moderndustry/master/README.md",
+      "version": "v0.01",
+      "stars": 6,
+      "MdtModID": "chrono-moderndustry"
+    },
+    {
+      "name": "HostGuard",
+      "repo": "https://github.com/darkblackcat-dotcom/sbc-host-guard",
+      "readme": "https://raw.githubusercontent.com/darkblackcat-dotcom/sbc-host-guard/main/README.md",
+      "version": "1.0",
+      "stars": 6,
+      "MdtModID": "sbc-host-guard"
+    },
+    {
+      "name": "Erekir Reworked",
+      "repo": "https://github.com/gh-doot/erekir-reworked",
+      "readme": "https://raw.githubusercontent.com/gh-doot/erekir-reworked/main/README.md",
+      "version": "1.0",
+      "stars": 6,
+      "MdtModID": "erekir-reworked"
+    },
+    {
+      "name": "Viridium",
+      "repo": "https://github.com/kyokonagaro/viridium",
+      "readme": "https://raw.githubusercontent.com/KyokoNagaro/Viridium/main/README.md",
+      "version": "1.4",
+      "stars": 6,
+      "MdtModID": "viridium"
+    },
+    {
+      "name": "Cosmic Out",
+      "repo": "https://github.com/laohuajiofficial/mindustrycosmicout",
+      "readme": "https://raw.githubusercontent.com/LaoHuaJiOfficial/MindustryCosmicOut/master/README.md",
+      "version": "1.0.0",
+      "stars": 6,
+      "MdtModID": "cosmic-out"
+    },
+    {
+      "name": "Show All Secrets",
+      "repo": "https://github.com/leyn-pl/showallsecrets",
+      "readme": null,
+      "version": "1.2",
+      "stars": 6,
+      "MdtModID": "showsecrets"
+    },
+    {
+      "name": "FrireDragon's Json Lib",
+      "repo": "https://github.com/nannerbz/frires-json-library",
+      "readme": "https://raw.githubusercontent.com/nannerbz/frires-json-library/main/README.md",
+      "version": "1.0",
+      "stars": 6,
+      "MdtModID": "frires-json-lib"
+    },
+    {
+      "name": "Rusted Dunes",
+      "repo": "https://github.com/new-guys5634/rusted-dunes",
+      "readme": "https://raw.githubusercontent.com/New-guys5634/rusted-dunes/main/README.md",
+      "version": "official 1.0",
+      "stars": 6,
+      "MdtModID": "rusted-dunes"
+    },
+    {
+      "name": "NeoWex v1.0.37 T",
+      "repo": "https://github.com/newxaky/neowex",
+      "readme": "https://raw.githubusercontent.com/NewXaky/NeoWex/main/README.md",
+      "version": "v1.0.28",
+      "stars": 6,
+      "MdtModID": "newex"
+    },
+    {
+      "name": "Cosmic Industries",
+      "repo": "https://github.com/nezerit6/cosmic-industries",
+      "readme": "https://raw.githubusercontent.com/Nezerit6/Cosmic-Industries/master/README.md",
+      "version": "0.1",
+      "stars": 6,
+      "MdtModID": "ci"
+    },
+    {
+      "name": "Container Chaining",
+      "repo": "https://github.com/ostost2/snek-mod",
+      "readme": "https://raw.githubusercontent.com/ostost2/snek-mod/master/README.md",
+      "version": "1.1",
+      "stars": 6,
+      "MdtModID": "snek-mod"
+    },
+    {
+      "name": "Ukrainian translation",
+      "repo": "https://github.com/prosta4okua/ukrajinisator",
+      "readme": "https://raw.githubusercontent.com/Prosta4okua/Ukrajinisator/main/README.md",
+      "version": "7.0.1",
+      "stars": 6,
+      "MdtModID": "ukrainian-translation-mod"
+    },
+    {
+      "name": "逻辑汉化补丁v1.3.2",
+      "repo": "https://github.com/redloong9527/logic-chinese-localization",
+      "readme": "https://raw.githubusercontent.com/redloong9527/Logic-Chinese-localization/main/README.md",
+      "version": "157.4.1",
+      "stars": 6,
+      "MdtModID": "logicchineselocalization"
+    },
+    {
+      "name": "Color Spectrum",
+      "repo": "https://github.com/redonomo-team/colorspectrum",
+      "readme": "https://raw.githubusercontent.com/Redonomo-team/ColorSpectrum/main/README.md",
+      "version": "0.12a",
+      "stars": 6,
+      "MdtModID": "colorspec"
+    },
+    {
+      "name": "Better Vanilla+",
+      "repo": "https://github.com/roman859/mindustry-better-vanilla",
+      "readme": "https://raw.githubusercontent.com/roman859/Mindustry-Better-Vanilla/main/README.md",
+      "version": "0.4.7",
+      "stars": 6,
+      "MdtModID": "bettervanilla"
+    },
+    {
+      "name": "compression",
+      "repo": "https://github.com/sova444/compressing-mod",
+      "readme": null,
+      "version": "1",
+      "stars": 6,
+      "MdtModID": "compression"
+    },
+    {
+      "name": "Mobile-Controls",
+      "repo": "https://github.com/stonesteel27/mobile-controls",
+      "readme": "https://raw.githubusercontent.com/StoneSteel27/Mobile-Controls/main/README.md",
+      "version": "3.0.0",
+      "stars": 6,
+      "MdtModID": "mobile_controls"
+    },
+    {
+      "name": "Anomalies",
+      "repo": "https://github.com/wetsmind/anomalies",
+      "readme": null,
+      "version": "1.3.0",
+      "stars": 6,
+      "MdtModID": "anomalies"
+    },
+    {
+      "name": "Interstellar Spaceline",
+      "repo": "https://github.com/xavierisdeadasheck15/interstellar-spaceline",
+      "readme": "https://raw.githubusercontent.com/xavierisdeadasheck15/Interstellar-Spaceline/main/README.md",
+      "version": "[blue]0.0.9[]",
+      "stars": 6,
+      "MdtModID": "interstellar-spaceline"
+    },
+    {
+      "name": "Safe Time Control",
+      "repo": "https://github.com/50275/safetimecontrol",
+      "readme": "https://raw.githubusercontent.com/50275/SafeTimeControl/main/README.md",
+      "version": "0.3",
+      "stars": 5,
+      "MdtModID": "safe-time-control"
+    },
+    {
+      "name": "breaking bad",
+      "repo": "https://github.com/ace1020spawn/breaking-bad",
+      "readme": "https://raw.githubusercontent.com/ACE1020spawn/breaking-bad/main/README.md",
+      "version": "something",
+      "stars": 5,
+      "MdtModID": "randommod"
+    },
+    {
+      "name": "Inferior",
+      "repo": "https://github.com/antisocialraven/inferior",
+      "readme": null,
+      "version": "3.0.0",
+      "stars": 5,
+      "MdtModID": "inf"
+    },
+    {
+      "name": "Uranium Global Survival Mod.",
+      "repo": "https://github.com/ax-nikita/uranium-mod",
+      "readme": "https://raw.githubusercontent.com/ax-nikita/uranium-mod/main/README.md",
+      "version": "4.14.0",
+      "stars": 5,
+      "MdtModID": "uranium-mod"
+    },
+    {
+      "name": "PHIGHTING! SWORD DEITIES",
+      "repo": "https://github.com/bluedoves3821/phighting-sword-deities",
+      "readme": "https://raw.githubusercontent.com/BlueDoves3821/phighting-sword-deities/main/README.md",
+      "version": "2.17",
+      "stars": 5,
+      "MdtModID": "sword-deities-mod"
+    },
+    {
+      "name": "Floatydustry",
+      "repo": "https://github.com/catana791/floatydustry",
+      "readme": "https://raw.githubusercontent.com/Catana791/Floatydustry/main/README.md",
+      "version": "1",
+      "stars": 5,
+      "MdtModID": "ftd"
+    },
+    {
+      "name": "Планета Iron",
+      "repo": "https://github.com/cersat/iron",
+      "readme": null,
+      "version": "Alpha 0.70",
+      "stars": 5,
+      "MdtModID": "iron"
+    },
+    {
+      "name": "More-details更多描述",
+      "repo": "https://github.com/determination-wind/more-details",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/More-details/main/README.md",
+      "version": "1.0",
+      "stars": 5,
+      "MdtModID": "[more-details]更多描述"
+    },
+    {
+      "name": "AI Player",
+      "repo": "https://github.com/donatodiaz/mindustry-ai-player",
+      "readme": "https://raw.githubusercontent.com/DonatoDiaz/mindustry-ai-player/main/README.md",
+      "version": "0.9.6",
+      "stars": 5,
+      "MdtModID": "ai-player"
+    },
+    {
+      "name": "Items Reforged",
+      "repo": "https://github.com/fghjk455rg/items-reforged-by-captain-doshik",
+      "readme": "https://raw.githubusercontent.com/fghjk455rg/Items-Reforged-by-Captain-Doshik/main/README.md",
+      "version": "1.0",
+      "stars": 5,
+      "MdtModID": "kap-dosh-ir"
+    },
+    {
+      "name": "Unified Drills",
+      "repo": "https://github.com/foxelling/unified-drills",
+      "readme": "https://raw.githubusercontent.com/Foxelling/unified-drills/main/README.md",
+      "version": "1.2",
+      "stars": 5,
+      "MdtModID": "unified-drills"
+    },
+    {
+      "name": "FactoryScope",
+      "repo": "https://github.com/jovinull/factoryscope",
+      "readme": "https://raw.githubusercontent.com/Jovinull/FactoryScope/main/README.md",
+      "version": "1.3.0",
+      "stars": 5,
+      "MdtModID": "factory-scope"
+    },
+    {
+      "name": "NTM - Nuclear tech mod",
+      "repo": "https://github.com/koctz34/minduntm",
+      "readme": null,
+      "version": "3.4",
+      "stars": 5,
+      "MdtModID": "ntm"
+    },
+    {
+      "name": "ERA.Dark",
+      "repo": "https://github.com/llliiilii/era.dark",
+      "readme": "https://raw.githubusercontent.com/lllIIIlII/ERA.Dark/main/README.md",
+      "version": "1.1.4.0",
+      "stars": 5,
+      "MdtModID": "ed"
+    },
+    {
+      "name": "Liquid Industry",
+      "repo": "https://github.com/lu69159/liquidindustry",
+      "readme": "https://raw.githubusercontent.com/lu69159/LiquidIndustry/main/README.md",
+      "version": "0.26",
+      "stars": 5,
+      "MdtModID": "液体工艺"
+    },
+    {
+      "name": "Erekir To Serpulo",
+      "repo": "https://github.com/lunatrixen/erekir-to-serpulo",
+      "readme": "https://raw.githubusercontent.com/Lunatrixen/Erekir-to-Serpulo/main/README.md",
+      "version": "1",
+      "stars": 5,
+      "MdtModID": "erekir-to-serpulo"
+    },
+    {
+      "name": "PlanWar-Integrate",
+      "repo": "https://github.com/middleegg/planwar",
+      "readme": "https://raw.githubusercontent.com/middleegg/PlanWar/main/README.md",
+      "version": "0.0.1",
+      "stars": 5,
+      "MdtModID": "planwar"
+    },
+    {
+      "name": "Logic Assist",
+      "repo": "https://github.com/nosbhghggg/logic-assist",
+      "readme": "https://raw.githubusercontent.com/nosbhghggg/logic-assist/main/README.md",
+      "version": "1.2.1",
+      "stars": 5,
+      "MdtModID": "logic-assist"
+    },
+    {
+      "name": "space exploration",
+      "repo": "https://github.com/oleksiy1409liut/afactorio-space-exploration",
+      "readme": "https://raw.githubusercontent.com/oleksiy1409liut/afactorio-space-exploration/main/README.md",
+      "version": "alpha v0.05",
+      "stars": 5,
+      "MdtModID": "factorio"
+    },
+    {
+      "name": "Shared Campaign Research",
+      "repo": "https://github.com/osp54/shared-campaign-research",
+      "readme": "https://raw.githubusercontent.com/osp54/shared-campaign-research/main/README.md",
+      "version": "0.2.5-alpha.2",
+      "stars": 5,
+      "MdtModID": "shared-campaign-research"
+    },
+    {
+      "name": "Erekir: Unknown Signal",
+      "repo": "https://github.com/pil1234567890987654321-prog/erekir-unknown-signal",
+      "readme": "https://raw.githubusercontent.com/pil1234567890987654321-prog/Erekir-Unknown-Signal/main/README.md",
+      "version": "v1.1",
+      "stars": 5,
+      "MdtModID": "erekir-lost-sectors"
+    },
+    {
+      "name": "Serpulo cargo drone",
+      "repo": "https://github.com/pirojok3000/erekir-cargo-drone-for-serpulo",
+      "readme": "https://raw.githubusercontent.com/Pirojok3000/Erekir-cargo-drone-for-serpulo/main/README.md",
+      "version": "1.0",
+      "stars": 5,
+      "MdtModID": "serpulo-payload-drone-alternative"
+    },
+    {
+      "name": "[Br]eaking Mind[U]stry",
+      "repo": "https://github.com/plsubfarm61/breaking-mindustry",
+      "readme": "https://raw.githubusercontent.com/PLsubfarm61/Breaking-Mindustry/main/README.md",
+      "version": "0",
+      "stars": 5,
+      "MdtModID": "funipowdermod"
+    },
+    {
+      "name": "More buildings",
+      "repo": "https://github.com/pseudocoffee/more-conveyors",
+      "readme": "https://raw.githubusercontent.com/PseudoCoffee/More-conveyors/main/README.md",
+      "version": "0.2.18",
+      "stars": 5,
+      "MdtModID": "fast"
+    },
+    {
+      "name": "luntun",
+      "repo": "https://github.com/ramazanduruev/luntunworld",
+      "readme": "https://raw.githubusercontent.com/ramazanduruev/luntunWorld/main/README.md",
+      "version": "3.3",
+      "stars": 5,
+      "MdtModID": "ln"
+    },
+    {
+      "name": "Mindustry Shaders",
+      "repo": "https://github.com/redeagle0705/shinny-dustry",
+      "readme": "https://raw.githubusercontent.com/redeagle0705/Shinny-Dustry/main/README.md",
+      "version": "0.2.10",
+      "stars": 5,
+      "MdtModID": "mshaders"
+    },
+    {
+      "name": "Rodrigonia",
+      "repo": "https://github.com/rodrigoasfr24022003/rodrigonia-mod",
+      "readme": "https://raw.githubusercontent.com/rodrigoasfr24022003/rodrigonia-mod/main/README.md",
+      "version": "1.2.4",
+      "stars": 5,
+      "MdtModID": "rodrigonia"
+    },
+    {
+      "name": "Extended UI+",
+      "repo": "https://github.com/salivion/extended-ui",
+      "readme": "https://raw.githubusercontent.com/Salivion/Extended-UI/main/README.md",
+      "version": "1.0.0",
+      "stars": 5,
+      "MdtModID": "extended-ui"
+    },
+    {
+      "name": "Water Battleship",
+      "repo": "https://github.com/sambuyya/waterbattleship",
+      "readme": "https://raw.githubusercontent.com/SAMBUYYA/WaterBattleship/main/README.md",
+      "version": "0.14",
+      "stars": 5,
+      "MdtModID": "water-battleship"
+    },
+    {
+      "name": "Anser serpulo",
+      "repo": "https://github.com/sarakaunciv/anserserpulocheatopsimple",
+      "readme": "https://raw.githubusercontent.com/Sarakaunciv/AnserSerpuloCheatOPSimple/main/README.md",
+      "version": "2.28",
+      "stars": 5,
+      "MdtModID": "anser serpulo"
+    },
+    {
+      "name": "Mass-Driver Logic",
+      "repo": "https://github.com/shatteredskies/mindustry-mass-driver-logic",
+      "readme": "https://raw.githubusercontent.com/ShatteredSkies/mindustry-mass-driver-logic/main/README.md",
+      "version": "1.0",
+      "stars": 5,
+      "MdtModID": "mass-driver-logic"
+    },
+    {
+      "name": "Silicon",
+      "repo": "https://github.com/siliconmod/silicon",
+      "readme": "https://raw.githubusercontent.com/SiliconMod/Silicon/test/README.md",
+      "version": "a0.13.0.0",
+      "stars": 5,
+      "MdtModID": "silicon"
+    },
+    {
+      "name": "Sounds like Argus",
+      "repo": "https://github.com/thechronodonut1337/silent-orchestra",
+      "readme": "https://raw.githubusercontent.com/theChronodonut1337/silent-orchestra/main/README.md",
+      "version": "T.01.31",
+      "stars": 5,
+      "MdtModID": "silent-orchestra"
+    },
+    {
+      "name": "Rate Calculate (WIP)",
+      "repo": "https://github.com/theredi/ratecalculate",
+      "readme": "https://raw.githubusercontent.com/TheReDi/RateCalculate/main/README.md",
+      "version": "0.32",
+      "stars": 5,
+      "MdtModID": "rate-calculate"
+    },
+    {
+      "name": "swedish fish crawler",
+      "repo": "https://github.com/tinport/crawler-swedish-fish",
+      "readme": null,
+      "version": "1.0",
+      "stars": 5,
+      "MdtModID": "crawler-swedish-fish"
+    },
+    {
+      "name": "Uranium",
+      "repo": "https://github.com/tirpis/uranium",
+      "readme": null,
+      "version": "0.7",
+      "stars": 5,
+      "MdtModID": "uranium"
+    },
+    {
+      "name": " Napelus.",
+      "repo": "https://github.com/titanite-1574/napelus",
+      "readme": "https://raw.githubusercontent.com/titanite-1574/Napelus/main/README.md",
+      "version": "1.0",
+      "stars": 5,
+      "MdtModID": "nap"
+    },
+    {
+      "name": "Mod Engine",
+      "repo": "https://github.com/tomahawkarc/mindustry-v8-engine",
+      "readme": "https://raw.githubusercontent.com/Tomahawkarc/Mindustry-V8-Engine/main/README.md",
+      "version": "1.9.1",
+      "stars": 5,
+      "MdtModID": "mod-engine"
+    },
+    {
+      "name": "Newhorizn Texture Pack",
+      "repo": "https://github.com/undaria/newhorizntexturepack",
+      "readme": "https://raw.githubusercontent.com/Undaria/NewhoriznTexturePack/main/README.md",
+      "version": "v1.0",
+      "stars": 5,
+      "MdtModID": "cnh"
+    },
+    {
+      "name": "Hide-Units",
+      "repo": "https://github.com/vini230909/hide-units",
+      "readme": "https://raw.githubusercontent.com/Vini230909/Hide-Units/main/README.md",
+      "version": "1.0",
+      "stars": 5,
+      "MdtModID": "hide-units"
+    },
+    {
+      "name": "floralia",
+      "repo": "https://github.com/vss0520/floralia",
+      "readme": null,
+      "version": "3.1",
+      "stars": 5,
+      "MdtModID": "floralia"
+    },
+    {
+      "name": "Terios",
+      "repo": "https://github.com/wmf-industries/terios",
+      "readme": "https://raw.githubusercontent.com/WMF-Industries/Terios/Mods/README.md",
+      "version": "v1.1",
+      "stars": 5,
+      "MdtModID": "terios"
+    },
+    {
+      "name": "幻境/magical",
+      "repo": "https://github.com/youming66681/magic",
+      "readme": "https://raw.githubusercontent.com/youming66681/magic/master/README.md",
+      "version": "0.21",
+      "stars": 5,
+      "MdtModID": "magic"
+    },
+    {
+      "name": "痕迹日",
+      "repo": "https://github.com/2936832655luoyu/mindustry.trace-day",
+      "readme": "https://raw.githubusercontent.com/2936832655luoyu/Mindustry.Trace-day/main/README.md",
+      "version": "1.0.17",
+      "stars": 4,
+      "MdtModID": "痕迹日"
+    },
+    {
+      "name": "Legacy Launch Pads",
+      "repo": "https://github.com/50275/legacy-launch-pads",
+      "readme": "https://raw.githubusercontent.com/50275/legacy-launch-pads/main/README.md",
+      "version": "2025-08-17",
+      "stars": 4,
+      "MdtModID": "legacy-launch-pads"
+    },
+    {
+      "name": "Colored Bridges",
+      "repo": "https://github.com/5gamemaker/mindustrycoloredbridges",
+      "readme": "https://raw.githubusercontent.com/5GameMaker/MindustryColoredBridges/master/README.md",
+      "version": "0.3",
+      "stars": 4,
+      "MdtModID": "colored-bridges"
+    },
+    {
+      "name": "Bocchi shield",
+      "repo": "https://github.com/7003mars/bocchi-the-shield",
+      "readme": "https://raw.githubusercontent.com/7003Mars/bocchi-the-shield/master/README.md",
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "bocchi"
+    },
+    {
+      "name": "Pause Enemy",
+      "repo": "https://github.com/abdullah-ajeebi/pause-enemy",
+      "readme": "https://raw.githubusercontent.com/Abdullah-Ajeebi/pause-enemy/main/README.md",
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "pause-enemy"
+    },
+    {
+      "name": "Flying Bases",
+      "repo": "https://github.com/alexeysinelnik2000-code/mindustry-mod-flying-bases",
+      "readme": "https://raw.githubusercontent.com/alexeysinelnik2000-code/mindustry-mod-Flying-bases/main/README.md",
+      "version": "7.40",
+      "stars": 4,
+      "MdtModID": "flying-bases"
+    },
+    {
+      "name": "Context",
+      "repo": "https://github.com/alstin112/context",
+      "readme": "https://raw.githubusercontent.com/Alstin112/Context/main/README.md",
+      "version": "v1.0.1",
+      "stars": 4,
+      "MdtModID": "context"
+    },
+    {
+      "name": "Unique Gas Sprites",
+      "repo": "https://github.com/andromeda-galaxy29/unique-gas-sprites",
+      "readme": null,
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "unique-gas-sprites"
+    },
+    {
+      "name": "Fun Mode",
+      "repo": "https://github.com/arcyde0078/fun-mode",
+      "readme": null,
+      "version": "0.2",
+      "stars": 4,
+      "MdtModID": "sonka-fun-mode"
+    },
+    {
+      "name": "Project Farstar (Cryon)",
+      "repo": "https://github.com/bowen-h0/mindustry-mod-cryon",
+      "readme": "https://raw.githubusercontent.com/bowen-H0/mindustry-MOD-Cryon/master/README.md",
+      "version": "27.0.0",
+      "stars": 4,
+      "MdtModID": "cryon"
+    },
+    {
+      "name": "Mlog Dev Tools",
+      "repo": "https://github.com/cardillan/mlogdevtools",
+      "readme": "https://raw.githubusercontent.com/cardillan/MlogDevTools/main/README.md",
+      "version": "0.14.3",
+      "stars": 4,
+      "MdtModID": "mlog-assertions-8"
+    },
+    {
+      "name": "Terarria Content Mod",
+      "repo": "https://github.com/cbmshadowgd/terrariacontentmod",
+      "readme": "https://raw.githubusercontent.com/CBMShadowGD/terrariacontentmod/main/README.md",
+      "version": "2.0.0",
+      "stars": 4,
+      "MdtModID": "terraria-content-mod"
+    },
+    {
+      "name": "Achievements Mod",
+      "repo": "https://github.com/cersat/minachievements",
+      "readme": "https://raw.githubusercontent.com/cersat/minAchievements/main/README.md",
+      "version": "2.0",
+      "stars": 4,
+      "MdtModID": "achievements"
+    },
+    {
+      "name": "Tantros",
+      "repo": "https://github.com/coco-r38/tantros",
+      "readme": "https://raw.githubusercontent.com/CoCo-R38/Tantros/main/README.md",
+      "version": "0.0.2",
+      "stars": 4,
+      "MdtModID": "tt-contentpack"
+    },
+    {
+      "name": "Campaign Server Side",
+      "repo": "https://github.com/colorgarden/campaignserverside",
+      "readme": "https://raw.githubusercontent.com/colorgarden/CampaignServerSide/main/README.md",
+      "version": "1.0.0",
+      "stars": 4,
+      "MdtModID": "campaign server side"
+    },
+    {
+      "name": "MindurkaCompat",
+      "repo": "https://github.com/darkdustry-coders/mindurkacompat",
+      "readme": "https://raw.githubusercontent.com/Darkdustry-Coders/MindurkaCompat/master/README.md",
+      "version": "2.0",
+      "stars": 4,
+      "MdtModID": "mindurkacompat"
+    },
+    {
+      "name": "Chremistica",
+      "repo": "https://github.com/darkv-p3nt4/chremistica",
+      "readme": "https://raw.githubusercontent.com/DarkV-P3NT4/chremistica/main/README.md",
+      "version": "0.3 WIP",
+      "stars": 4,
+      "MdtModID": "cmtc"
+    },
+    {
+      "name": "WOTanks",
+      "repo": "https://github.com/dedshotgames/wotanks-mod",
+      "readme": "https://raw.githubusercontent.com/DedShotGames/WOTanks-mod/main/README.md",
+      "version": "1.10",
+      "stars": 4,
+      "MdtModID": "wotanks"
+    },
+    {
+      "name": "PatchViewer / 补丁查看器",
+      "repo": "https://github.com/determination-wind/patchviewer",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/PatchViewer/main/README.md",
+      "version": "2.5.0",
+      "stars": 4,
+      "MdtModID": "patchviewer"
+    },
+    {
+      "name": "Mindustry Turrets Extension",
+      "repo": "https://github.com/evo04taser/mindustry-turrets-extension",
+      "readme": "https://raw.githubusercontent.com/Evo04Taser/Mindustry-Turrets-Extension/main/README.md",
+      "version": "0.96: Advanced",
+      "stars": 4,
+      "MdtModID": "new-turrets"
+    },
+    {
+      "name": "cheetah x",
+      "repo": "https://github.com/fhgdhgvhggvfgg/cheetah-x",
+      "readme": "https://raw.githubusercontent.com/Fhgdhgvhggvfgg/cheetah-x/main/README.md",
+      "version": "1.2",
+      "stars": 4,
+      "MdtModID": "cheetah-x"
+    },
+    {
+      "name": "Iron Extended",
+      "repo": "https://github.com/floppa-coder/ironextened",
+      "readme": "https://raw.githubusercontent.com/floppa-coder/IronExtened/main/README.md",
+      "version": "0.3",
+      "stars": 4,
+      "MdtModID": "iron"
+    },
+    {
+      "name": "Proxy Mod",
+      "repo": "https://github.com/florfir/md-proxy",
+      "readme": "https://raw.githubusercontent.com/florfir/md-proxy/master/README.md",
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "md-proxy"
+    },
+    {
+      "name": "Stellar Interstice",
+      "repo": "https://github.com/grandendeavor100/stellar-interstice",
+      "readme": "https://raw.githubusercontent.com/GrandEndeavor100/Stellar-Interstice/main/README.md",
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "stellarinterstice"
+    },
+    {
+      "name": "Masatomo",
+      "repo": "https://github.com/grapeleaf/masatomo",
+      "readme": "https://raw.githubusercontent.com/grapeleaf/Masatomo/main/README.md",
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "masatomo"
+    },
+    {
+      "name": "Starlight",
+      "repo": "https://github.com/itzmellory/starlight",
+      "readme": null,
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "starlight"
+    },
+    {
+      "name": "Void",
+      "repo": "https://github.com/johnnywu2k/void",
+      "readme": "https://raw.githubusercontent.com/JohnnyWu2k/Void/main/README.md",
+      "version": "1.4.1",
+      "stars": 4,
+      "MdtModID": "void"
+    },
+    {
+      "name": "Ark of Rebirth",
+      "repo": "https://github.com/justsharga/modar-sharga",
+      "readme": null,
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "mod-ar"
+    },
+    {
+      "name": "Volta Protocol",
+      "repo": "https://github.com/leinadhq/voltaprotocolmod",
+      "readme": "https://raw.githubusercontent.com/LeinadHQ/VoltaProtocolMod/main/README.md",
+      "version": "0.8",
+      "stars": 4,
+      "MdtModID": "volta-protocol"
+    },
+    {
+      "name": "MultiCrafter 库",
+      "repo": "https://github.com/ls-hdu/multi-crafter-lib",
+      "readme": "https://raw.githubusercontent.com/Ls-hdu/multi-crafter-lib/main/README.md",
+      "version": "1.0.5",
+      "stars": 4,
+      "MdtModID": "multi-crafter-lib"
+    },
+    {
+      "name": "Ore Generators",
+      "repo": "https://github.com/mohamedgonem/ore-gens",
+      "readme": "https://raw.githubusercontent.com/MohamedGonem/ore-gens/master/README.md",
+      "version": "2.0.0",
+      "stars": 4,
+      "MdtModID": "ore-gens"
+    },
+    {
+      "name": "无尽压缩Endless Compression",
+      "repo": "https://github.com/mr816543/endless_compression",
+      "readme": "https://raw.githubusercontent.com/Mr816543/Endless_Compression/master/README.md",
+      "version": "v2.3.4",
+      "stars": 4,
+      "MdtModID": "ec"
+    },
+    {
+      "name": "Time Factor 2",
+      "repo": "https://github.com/nickseal80/mindustry-time-factor-2",
+      "readme": "https://raw.githubusercontent.com/nickseal80/Mindustry-Time-Factor-2/master/README.md",
+      "version": "2.3",
+      "stars": 4,
+      "MdtModID": "time-factor 2"
+    },
+    {
+      "name": "Neo-Dustry",
+      "repo": "https://github.com/nikitapos/neo-dustry",
+      "readme": "https://raw.githubusercontent.com/NikitaPos/neo-dustry/main/README.md",
+      "version": "v1.3.1",
+      "stars": 4,
+      "MdtModID": "neo-dustry"
+    },
+    {
+      "name": "创世神核心加载系统前置",
+      "repo": "https://github.com/no9527dada/ctcoresystem",
+      "readme": null,
+      "version": "1.56",
+      "stars": 4,
+      "MdtModID": "ctcoresystem"
+    },
+    {
+      "name": "suck mod",
+      "repo": "https://github.com/not8097/suck_mod",
+      "readme": null,
+      "version": "0.2.198964",
+      "stars": 4,
+      "MdtModID": "suck_mod"
+    },
+    {
+      "name": "[P]eri[O]di[C] [O]verh[Au]l",
+      "repo": "https://github.com/oleksiy1409liut/periodic-overhaul",
+      "readme": "https://raw.githubusercontent.com/oleksiy1409liut/periodic-overhaul/main/README.md",
+      "version": "0.14",
+      "stars": 4,
+      "MdtModID": "periodic"
+    },
+    {
+      "name": "Pocchi's Stuffs",
+      "repo": "https://github.com/pocchidarock/pocchistuffs",
+      "readme": "https://raw.githubusercontent.com/pocchidarock/pocchistuffs/main/README.md",
+      "version": "v0.792",
+      "stars": 4,
+      "MdtModID": "pocchistuffs"
+    },
+    {
+      "name": "Apolotus",
+      "repo": "https://github.com/r99space99yt/apolotus",
+      "readme": "https://raw.githubusercontent.com/r99space99yt/Apolotus/main/README.md",
+      "version": "3",
+      "stars": 4,
+      "MdtModID": "apolotus"
+    },
+    {
+      "name": "Sefirah",
+      "repo": "https://github.com/reversteams/sefirah",
+      "readme": "https://raw.githubusercontent.com/ReversTeams/sefirah/main/README.md",
+      "version": "1.0.0",
+      "stars": 4,
+      "MdtModID": "sefirah"
+    },
+    {
+      "name": "SpaceDustry",
+      "repo": "https://github.com/roit-liasp/spacedustry",
+      "readme": "https://raw.githubusercontent.com/Roit-liasp/SpaceDustry/main/README.md",
+      "version": "0.3b",
+      "stars": 4,
+      "MdtModID": "spacedustry"
+    },
+    {
+      "name": "ModInfo+",
+      "repo": "https://github.com/samielxd/modinfoplus",
+      "readme": "https://raw.githubusercontent.com/SamielXD/ModInfoPlus/main/README.md",
+      "version": "1.3",
+      "stars": 4,
+      "MdtModID": "modinfo"
+    },
+    {
+      "name": "Zoom+",
+      "repo": "https://github.com/samielxd/zoomplus",
+      "readme": "https://raw.githubusercontent.com/SamielXD/ZoomPlus/main/README.md",
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "zoom+"
+    },
+    {
+      "name": "Neoplasm units",
+      "repo": "https://github.com/savin1play140/neoplasm-units",
+      "readme": "https://raw.githubusercontent.com/Savin1play140/Neoplasm-units/main/README.md",
+      "version": "1.112",
+      "stars": 4,
+      "MdtModID": "neoplasm units"
+    },
+    {
+      "name": "Expansion java",
+      "repo": "https://github.com/sputnuc/expansion-java",
+      "readme": "https://raw.githubusercontent.com/Sputnuc/Expansion-Java/master/README.md",
+      "version": "0.1.4.8",
+      "stars": 4,
+      "MdtModID": "expansion"
+    },
+    {
+      "name": "Mindustry Texture Packs",
+      "repo": "https://github.com/tnmspiroct/mindustry-content-resprite",
+      "readme": "https://raw.githubusercontent.com/TnmSpiroct/Mindustry-Content-Resprite/main/README.md",
+      "version": "0.91",
+      "stars": 4,
+      "MdtModID": "tnmspr"
+    },
+    {
+      "name": "Babies unit!",
+      "repo": "https://github.com/unionofsovietsocialistrepublics/babiesunit",
+      "readme": "https://raw.githubusercontent.com/UnionofSovietSocialistRepublics/Babiesunit/main/README.md",
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "bbunit"
+    },
+    {
+      "name": "SB科技",
+      "repo": "https://github.com/useroreo/sb-technology",
+      "readme": null,
+      "version": "9.1.5",
+      "stars": 4,
+      "MdtModID": "sb科技"
+    },
+    {
+      "name": "Turret Auto Fill",
+      "repo": "https://github.com/vini230909/turretautofill",
+      "readme": "https://raw.githubusercontent.com/Vini230909/Turretautofill/main/README.md",
+      "version": "0.6.0",
+      "stars": 4,
+      "MdtModID": "turret-auto-fill"
+    },
+    {
+      "name": "rusted company",
+      "repo": "https://github.com/votak2024/rusted-company-0-0",
+      "readme": null,
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "rc"
+    },
+    {
+      "name": "Sondustry",
+      "repo": "https://github.com/wantechfan/mindustry-sondustry",
+      "readme": "https://raw.githubusercontent.com/Wantechfan/mindustry-sondustry/main/README.md",
+      "version": "0.1",
+      "stars": 4,
+      "MdtModID": "sondustry"
+    },
+    {
+      "name": "Galaxustry",
+      "repo": "https://github.com/wowered/galaxustry",
+      "readme": "https://raw.githubusercontent.com/Wowered/Galaxustry/master/README.md",
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "galaxustry"
+    },
+    {
+      "name": "Map Collection",
+      "repo": "https://github.com/wynej/map-collection",
+      "readme": "https://raw.githubusercontent.com/wynej/Map-Collection/main/README.md",
+      "version": "b0.4",
+      "stars": 4,
+      "MdtModID": "map-collection"
+    },
+    {
+      "name": "Blerror",
+      "repo": "https://github.com/xenonixq/blerror",
+      "readme": "https://raw.githubusercontent.com/Xenonixq/Blerror/main/README.md",
+      "version": "1.0",
+      "stars": 4,
+      "MdtModID": "blerror"
+    },
+    {
+      "name": "yeetus's stupid mod",
+      "repo": "https://github.com/yetyeeter1337/yeetus-stupid-mod",
+      "readme": "https://raw.githubusercontent.com/yetyeeter1337/yeetus-stupid-mod/main/README.md",
+      "version": "0.2.1",
+      "stars": 4,
+      "MdtModID": "test-mod"
+    },
+    {
+      "name": "JS Mod",
+      "repo": "https://github.com/7bebebe7/javascript-mod",
+      "readme": "https://raw.githubusercontent.com/7bebebe7/JavaScript-Mod/main/README.md",
+      "version": "1.1.1",
+      "stars": 3,
+      "MdtModID": "jsm"
+    },
+    {
+      "name": "IronWorld",
+      "repo": "https://github.com/alexandremonoyioudis/ironworld",
+      "readme": "https://raw.githubusercontent.com/AlexandreMonoyioudis/IronWorld/main/README.md",
+      "version": "0.1",
+      "stars": 3,
+      "MdtModID": "ironworld"
+    },
+    {
+      "name": "Tonvara planet",
+      "repo": "https://github.com/appleee406/tonvara",
+      "readme": "https://raw.githubusercontent.com/Appleee406/Tonvara/main/README.md",
+      "version": "0.0",
+      "stars": 3,
+      "MdtModID": "tonv"
+    },
+    {
+      "name": "Ultra Pixelate",
+      "repo": "https://github.com/apszoldat/mindustry-ultra-pixelate",
+      "readme": "https://raw.githubusercontent.com/ApsZoldat/mindustry-ultra-pixelate/main/README.md",
+      "version": "1.1",
+      "stars": 3,
+      "MdtModID": "ultra-pixelate"
+    },
+    {
+      "name": "⚠ Test Mod",
+      "repo": "https://github.com/axilians/arx-alpha-mod-mindustry",
+      "readme": "https://raw.githubusercontent.com/Axilians/ARX-Alpha-Mod-Mindustry/main/README.md",
+      "version": "0.0.2",
+      "stars": 3,
+      "MdtModID": "arx-khimeris"
+    },
+    {
+      "name": "Cryodustry",
+      "repo": "https://github.com/cameroonets/cryodustry",
+      "readme": null,
+      "version": "0.9",
+      "stars": 3,
+      "MdtModID": "cryodustry"
+    },
+    {
+      "name": "Float damage text",
+      "repo": "https://github.com/capueinedaffe-cmd/float-damage-text",
+      "readme": "https://raw.githubusercontent.com/capueinedaffe-cmd/Float-damage-text/master/README.md",
+      "version": "1.0.6",
+      "stars": 3,
+      "MdtModID": "damage-numbers"
+    },
+    {
+      "name": "Future Horizons",
+      "repo": "https://github.com/chuvaak/futurehorizons",
+      "readme": "https://raw.githubusercontent.com/Chuvaak/FutureHorizons/main/README.md",
+      "version": "3.7",
+      "stars": 3,
+      "MdtModID": "futurehorizons"
+    },
+    {
+      "name": "Laser Sword Reign",
+      "repo": "https://github.com/coaldeficit/laser-sword-reign",
+      "readme": null,
+      "version": "1.0.0",
+      "stars": 3,
+      "MdtModID": "laser-sword-reign"
+    },
+    {
+      "name": "Satisfying Break Sounds",
+      "repo": "https://github.com/coaldeficit/satisfying-break-sounds",
+      "readme": null,
+      "version": "1.1.0",
+      "stars": 3,
+      "MdtModID": "crunch"
+    },
+    {
+      "name": "Mobile Tools",
+      "repo": "https://github.com/dark-matter-yt/mobile-tools",
+      "readme": "https://raw.githubusercontent.com/Dark-Matter-yt/mobile-tools/main/README.md",
+      "version": "3.2.3",
+      "stars": 3,
+      "MdtModID": "mobile-tools"
+    },
+    {
+      "name": "Carbo Units",
+      "repo": "https://github.com/deercarbonate/carbounits",
+      "readme": null,
+      "version": "0.1",
+      "stars": 3,
+      "MdtModID": "carbounits"
+    },
+    {
+      "name": "Better RTS Formation",
+      "repo": "https://github.com/determination-wind/betterrtsformation",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/BetterRTSFormation/main/README.md",
+      "version": "2.0.0",
+      "stars": 3,
+      "MdtModID": "betterrtsformation"
+    },
+    {
+      "name": "Foreign Server Translator / 外语服务器翻译",
+      "repo": "https://github.com/determination-wind/foreignservertranslator",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/ForeignServerTranslator/main/README.md",
+      "version": "1.2.1",
+      "stars": 3,
+      "MdtModID": "foreignservertranslator-dev"
+    },
+    {
+      "name": "PinyinSearchSupport / 拼音搜索支持",
+      "repo": "https://github.com/determination-wind/pinyinsearchsupport",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/PinyinSearchSupport/main/README.md",
+      "version": "2.3.2",
+      "stars": 3,
+      "MdtModID": "pinyinsearchsupport-dev"
+    },
+    {
+      "name": "Random",
+      "repo": "https://github.com/determination-wind/random",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Random/main/README.md",
+      "version": "1.1.1",
+      "stars": 3,
+      "MdtModID": "random"
+    },
+    {
+      "name": "Fancy Science",
+      "repo": "https://github.com/devlimegames/fancyscience",
+      "readme": "https://raw.githubusercontent.com/DevLimeGames/fancyscience/main/README.md",
+      "version": "0.4",
+      "stars": 3,
+      "MdtModID": "fancyscience"
+    },
+    {
+      "name": "Deltarune Music Pack",
+      "repo": "https://github.com/dorsowraidyriwe/deltarune-music-pack",
+      "readme": "https://raw.githubusercontent.com/dorsowraidyriwe/deltarune-music-pack/main/README.md",
+      "version": "0.6.6.6",
+      "stars": 3,
+      "MdtModID": "peak-dr-music-pack"
+    },
+    {
+      "name": "Build X-ray",
+      "repo": "https://github.com/dustdustry/buildxray",
+      "readme": null,
+      "version": "1.5",
+      "stars": 3,
+      "MdtModID": "build-xray"
+    },
+    {
+      "name": "Nexus",
+      "repo": "https://github.com/elitedangergamer/star-system-nexus",
+      "readme": "https://raw.githubusercontent.com/EliteDangerGamer/Star-System-Nexus/main/README.md",
+      "version": "0.1a",
+      "stars": 3,
+      "MdtModID": "star-system-nexus"
+    },
+    {
+      "name": "Research unlocker",
+      "repo": "https://github.com/fatihvan178-wq/mindustry-mod-research-unlocker",
+      "readme": "https://raw.githubusercontent.com/fatihvan178-wq/Mindustry-mod-Research-unlocker/main/README.md",
+      "version": "1.0",
+      "stars": 3,
+      "MdtModID": "research-unlockker"
+    },
+    {
+      "name": "Omega",
+      "repo": "https://github.com/frilofril/omega",
+      "readme": "https://raw.githubusercontent.com/Frilofril/omega/main/README.md",
+      "version": "Pre-Demo 0.2.2/5",
+      "stars": 3,
+      "MdtModID": "omega"
+    },
+    {
+      "name": "World of Dights",
+      "repo": "https://github.com/hamsterhat/world-of-dights",
+      "readme": "https://raw.githubusercontent.com/HamsterHat/World-of-Dights/main/README.md",
+      "version": "Java NOW!",
+      "stars": 3,
+      "MdtModID": "number"
+    },
+    {
+      "name": "E C L I P S E S (:3)",
+      "repo": "https://github.com/haznobrain/stupid-eclipses",
+      "readme": "https://raw.githubusercontent.com/Haznobrain/stupid-eclipses/main/README.md",
+      "version": "1",
+      "stars": 3,
+      "MdtModID": "eclipsesmod"
+    },
+    {
+      "name": "Fluid Cells",
+      "repo": "https://github.com/huanxefh/fluid-cells",
+      "readme": "https://raw.githubusercontent.com/HuanXefh/Fluid-Cells/main/README.md",
+      "version": "105",
+      "stars": 3,
+      "MdtModID": "fcell"
+    },
+    {
+      "name": "Delivarica",
+      "repo": "https://github.com/idupe/delivarica-mod",
+      "readme": null,
+      "version": "v0.1",
+      "stars": 3,
+      "MdtModID": "delivarica-mod"
+    },
+    {
+      "name": "!Scheme Size",
+      "repo": "https://github.com/itsxeroc/scheme-size",
+      "readme": "https://raw.githubusercontent.com/ItsXeroc/Scheme-Size/main/README.md",
+      "version": "3.0.0",
+      "stars": 3,
+      "MdtModID": "scheme-size"
+    },
+    {
+      "name": "Jumpscare",
+      "repo": "https://github.com/itzcraft/jumpscare",
+      "readme": "https://raw.githubusercontent.com/ItzCraft/Jumpscare/master/README.md",
+      "version": "1.0",
+      "stars": 3,
+      "MdtModID": "jumpscare"
+    },
+    {
+      "name": "Mlp units display",
+      "repo": "https://github.com/iwch22/mlp-units-display",
+      "readme": "https://raw.githubusercontent.com/iwch22/Mlp-units-display/main/README.md",
+      "version": "1.1",
+      "stars": 3,
+      "MdtModID": "mlp-units-display"
+    },
+    {
+      "name": "More Erekir!",
+      "repo": "https://github.com/krucaaaa/moreerekir",
+      "readme": null,
+      "version": "1.03",
+      "stars": 3,
+      "MdtModID": "mod-for-elder"
+    },
+    {
+      "name": "Zero-Era:Genesis",
+      "repo": "https://github.com/lynia671/zero-era_genesis",
+      "readme": "https://raw.githubusercontent.com/Lynia671/Zero-Era_Genesis/Zero_Era-Genesis/README.md",
+      "version": "1.0.0",
+      "stars": 3,
+      "MdtModID": "zeg"
+    },
+    {
+      "name": "Silvirium",
+      "repo": "https://github.com/m-e-l-i-s/silvirium-mod",
+      "readme": "https://raw.githubusercontent.com/m-e-l-i-s/Silvirium-mod/main/README.md",
+      "version": "1.0.0",
+      "stars": 3,
+      "MdtModID": "silvirium"
+    },
+    {
+      "name": "Logic Extend",
+      "repo": "https://github.com/m1cxzfw3q/logicextend",
+      "readme": "https://raw.githubusercontent.com/m1cxzfw3q/LogicExtend/master/README.md",
+      "version": "0.0.3",
+      "stars": 3,
+      "MdtModID": "logic-extend"
+    },
+    {
+      "name": "NuclearPowerLeak",
+      "repo": "https://github.com/middleegg/nuclearpowerleak",
+      "readme": "https://raw.githubusercontent.com/middleegg/NuclearPowerLeak/master/README.md",
+      "version": "1.0.1",
+      "stars": 3,
+      "MdtModID": "nu"
+    },
+    {
+      "name": "engineer-gaming",
+      "repo": "https://github.com/mikka6489/engineer-gaming",
+      "readme": "https://raw.githubusercontent.com/Mikka6489/engineer-gaming/main/README.md",
+      "version": "2.2",
+      "stars": 3,
+      "MdtModID": "engineer gaming"
+    },
+    {
+      "name": "Mitemi Difficulty",
+      "repo": "https://github.com/mitemi/mitemi-difficulty",
+      "readme": "https://raw.githubusercontent.com/Mitemi/mitemi-difficulty/main/README.md",
+      "version": "1",
+      "stars": 3,
+      "MdtModID": "mitemidifficulty"
+    },
+    {
+      "name": "MomijiLib",
+      "repo": "https://github.com/momiji142857/momijilib",
+      "readme": "https://raw.githubusercontent.com/Momiji142857/MomijiLib/master/README.md",
+      "version": "1.7.3",
+      "stars": 3,
+      "MdtModID": "momiji-lib"
+    },
+    {
+      "name": "VE Addon: MomijiAdd",
+      "repo": "https://github.com/momiji142857/ve-addon-momijiadd",
+      "readme": "https://raw.githubusercontent.com/Momiji142857/ve-addon-MomijiAdd/master/README.md",
+      "version": "1.3.2",
+      "stars": 3,
+      "MdtModID": "ve-addon-momiji"
+    },
+    {
+      "name": "Copper Units",
+      "repo": "https://github.com/mrdoes-nobody/copper-units",
+      "readme": "https://raw.githubusercontent.com/MrDoes-Nobody/Copper-Units/main/README.md",
+      "version": "0.01",
+      "stars": 3,
+      "MdtModID": "copperamic"
+    },
+    {
+      "name": "ОкисьDustry",
+      "repo": "https://github.com/muri-polyloshko/-oxide-dustry",
+      "readme": "https://raw.githubusercontent.com/Muri-Polyloshko/-Oxide-Dustry/main/README.md",
+      "version": "1.0",
+      "stars": 3,
+      "MdtModID": "oxidedustry"
+    },
+    {
+      "name": "AI Advisor",
+      "repo": "https://github.com/nadeeshafdo/aiassistmod",
+      "readme": "https://raw.githubusercontent.com/nadeeshafdo/AIAssistMod/main/README.md",
+      "version": "__VERSION__",
+      "stars": 3,
+      "MdtModID": "ai-advisor"
+    },
+    {
+      "name": "Mission: Antopia",
+      "repo": "https://github.com/new-guys5634/antopia",
+      "readme": "https://raw.githubusercontent.com/New-guys5634/Antopia/main/README.md",
+      "version": "0.1 alfa",
+      "stars": 3,
+      "MdtModID": "delight"
+    },
+    {
+      "name": "factorio",
+      "repo": "https://github.com/oleksiy1409liut/factorio",
+      "readme": null,
+      "version": "0.001",
+      "stars": 3,
+      "MdtModID": "factorio"
+    },
+    {
+      "name": "oleksiy's stuff",
+      "repo": "https://github.com/oleksiy1409liut/oleksiysstuff",
+      "readme": "https://raw.githubusercontent.com/oleksiy1409liut/oleksiysstuff/main/README.md",
+      "version": "0.21",
+      "stars": 3,
+      "MdtModID": "oleksiyresprites"
+    },
+    {
+      "name": "Celeste music pack",
+      "repo": "https://github.com/p-enya/celeste-music-pack",
+      "readme": "https://raw.githubusercontent.com/P-Enya/celeste-music-pack/main/README.md",
+      "version": "1.1.1",
+      "stars": 3,
+      "MdtModID": "celeste-music-pack"
+    },
+    {
+      "name": "BEEPDUSTRY",
+      "repo": "https://github.com/penguip/a-mindustry-mod",
+      "readme": "https://raw.githubusercontent.com/penguip/a-mindustry-mod/main/README.md",
+      "version": "0.7",
+      "stars": 3,
+      "MdtModID": "beepdustry"
+    },
+    {
+      "name": "组合工厂",
+      "repo": "https://github.com/r112007/combine",
+      "readme": "https://raw.githubusercontent.com/R112007/combine/master/README.md",
+      "version": "2.8",
+      "stars": 3,
+      "MdtModID": "combine"
+    },
+    {
+      "name": "бисвиди песенки",
+      "repo": "https://github.com/r1tm200/bswedymusicpack",
+      "readme": null,
+      "version": "2.0",
+      "stars": 3,
+      "MdtModID": "bsweedymusicpack"
+    },
+    {
+      "name": "Total cringe",
+      "repo": "https://github.com/routerxdd/cringe-mod",
+      "readme": null,
+      "version": "sussy-baka",
+      "stars": 3,
+      "MdtModID": "cringe"
+    },
+    {
+      "name": "Drift units",
+      "repo": "https://github.com/routerxdd/drift-units",
+      "readme": null,
+      "version": "lol",
+      "stars": 3,
+      "MdtModID": "drift"
+    },
+    {
+      "name": "Autocrafter",
+      "repo": "https://github.com/sap5fir/autocrafter",
+      "readme": null,
+      "version": "136",
+      "stars": 3,
+      "MdtModID": "autocrafter"
+    },
+    {
+      "name": "Meld OST",
+      "repo": "https://github.com/sh1penfire/meld-ost",
+      "readme": "https://raw.githubusercontent.com/Sh1penfire/Meld-Ost/main/README.md",
+      "version": "storm pt 1",
+      "stars": 3,
+      "MdtModID": "meldost"
+    },
+    {
+      "name": "DAWN",
+      "repo": "https://github.com/shenqixingqioule/dawn",
+      "readme": null,
+      "version": "alpha-0-2-2",
+      "stars": 3,
+      "MdtModID": "破晓"
+    },
+    {
+      "name": "Machina a Deo",
+      "repo": "https://github.com/skulzyetagain/firstmod",
+      "readme": "https://raw.githubusercontent.com/skulzyetagain/FirstMod/main/README.md",
+      "version": "0.8",
+      "stars": 3,
+      "MdtModID": "rosamachina"
+    },
+    {
+      "name": "Moddy Mod",
+      "repo": "https://github.com/somenamemindustry/mody",
+      "readme": "https://raw.githubusercontent.com/SomeNameMindustry/Mody/main/README.md",
+      "version": "0.08",
+      "stars": 3,
+      "MdtModID": "mm"
+    },
+    {
+      "name": "More Team Regions",
+      "repo": "https://github.com/stripey76/moreteamregions",
+      "readme": "https://raw.githubusercontent.com/stripey76/MoreTeamRegions/main/README.md",
+      "version": "made for 157 (v8)",
+      "stars": 3,
+      "MdtModID": "more-team-regions"
+    },
+    {
+      "name": "STARTER-BUFFER",
+      "repo": "https://github.com/thesmal/starter-buffer",
+      "readme": "https://raw.githubusercontent.com/thesmal/STARTER-BUFFER/main/README.md",
+      "version": "8",
+      "stars": 3,
+      "MdtModID": "starter buffer"
+    },
+    {
+      "name": "MindTranslator",
+      "repo": "https://github.com/trmuhittin/mindtranslator",
+      "readme": "https://raw.githubusercontent.com/TRMuhittin/MindTranslator/main/README.md",
+      "version": "2.4",
+      "stars": 3,
+      "MdtModID": "mindtranslator"
+    },
+    {
+      "name": "Etherium",
+      "repo": "https://github.com/vincenzoiscool/ethereal-tech",
+      "readme": "https://raw.githubusercontent.com/vincenzoiscool/Ethereal-Tech/main/README.md",
+      "version": "2.0",
+      "stars": 3,
+      "MdtModID": "ethereal-tech"
+    },
+    {
+      "name": "Ultimate Military Technic Mod",
+      "repo": "https://github.com/volproil/ultimate-military-technic",
+      "readme": "https://raw.githubusercontent.com/Volproil/Ultimate-Military-Technic/main/README.md",
+      "version": "1.3.1",
+      "stars": 3,
+      "MdtModID": "ultimate-military-technic-mod"
+    },
+    {
+      "name": "TheFinalDefense",
+      "repo": "https://github.com/wanfenxu199/thefinaldefense",
+      "readme": "https://raw.githubusercontent.com/wanfenxu199/TheFinalDefense/main/README.md",
+      "version": "1.0",
+      "stars": 3,
+      "MdtModID": "终焉防线"
+    },
+    {
+      "name": "Legacy Sounds",
+      "repo": "https://github.com/wantechfan/mindustry-legacy-sounds",
+      "readme": "https://raw.githubusercontent.com/Wantechfan/mindustry-legacy-sounds/main/README.md",
+      "version": "1.0",
+      "stars": 3,
+      "MdtModID": "legacy-sounds"
+    },
+    {
+      "name": "The Sun Vanished Preview",
+      "repo": "https://github.com/wmf-industries/thesunvanished",
+      "readme": "https://raw.githubusercontent.com/WMF-Industries/TheSunVanished/Mods/README.md",
+      "version": "0.2.6",
+      "stars": 3,
+      "MdtModID": "tsv"
+    },
+    {
+      "name": "Destroyed Field",
+      "repo": "https://github.com/xenonixq/destoyed-field",
+      "readme": "https://raw.githubusercontent.com/Xenonixq/Destoyed-Field/main/README.md",
+      "version": "1.0",
+      "stars": 3,
+      "MdtModID": "destroyend-field-map"
+    },
+    {
+      "name": "Smol QoL Enhancements",
+      "repo": "https://github.com/xnuuiii/xn-qol-enhancements",
+      "readme": null,
+      "version": "1.5",
+      "stars": 3,
+      "MdtModID": "xn-qol-enhancements"
+    },
+    {
+      "name": "KotlinRuntime",
+      "repo": "https://github.com/xpdustry/kotlin-runtime",
+      "readme": "https://raw.githubusercontent.com/xpdustry/kotlin-runtime/master/README.md",
+      "version": "4.3.9",
+      "stars": 3,
+      "MdtModID": "kotlin-runtime"
+    },
+    {
+      "name": "Artillery",
+      "repo": "https://github.com/yoctus/artillery-mod",
+      "readme": "https://raw.githubusercontent.com/Yoctus/artillery-mod/main/README.md",
+      "version": "2.0",
+      "stars": 3,
+      "MdtModID": "artillery"
+    },
+    {
+      "name": "Holy Light",
+      "repo": "https://github.com/zinq7/beacons-yay",
+      "readme": "https://raw.githubusercontent.com/zinq7/beacons-yay/main/README.md",
+      "version": "1.6",
+      "stars": 3,
+      "MdtModID": "beacons-yay"
+    },
+    {
+      "name": "Zion's Music",
+      "repo": "https://github.com/zion8992/zion-music",
+      "readme": "https://raw.githubusercontent.com/zion8992/zion-music/master/README.md",
+      "version": "10.0",
+      "stars": 3,
+      "MdtModID": "zion-music"
+    },
+    {
+      "name": "{ Erekir MODS }",
+      "repo": "https://github.com/0razec/erekir-mods",
+      "readme": "https://raw.githubusercontent.com/0razec/Erekir-Mods/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "erekir-mods"
+    },
+    {
+      "name": "阿塞普斯",
+      "repo": "https://github.com/713712/scr",
+      "readme": "https://raw.githubusercontent.com/713712/SCR/main/README.md",
+      "version": "0.7.6",
+      "stars": 2,
+      "MdtModID": "阿塞普斯"
+    },
+    {
+      "name": "erekir junctions",
+      "repo": "https://github.com/adamlolgaming/erekir-junctions",
+      "readme": null,
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "erekir-junction"
+    },
+    {
+      "name": "Speed Control",
+      "repo": "https://github.com/adham084/mindustry-speedcontrol",
+      "readme": "https://raw.githubusercontent.com/atrignis/Mindustry-SpeedControl/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "speed-control"
+    },
+    {
+      "name": "Elemental Mindustry",
+      "repo": "https://github.com/alstocras/nucleardustry",
+      "readme": null,
+      "version": "8.0",
+      "stars": 2,
+      "MdtModID": "element-dustry"
+    },
+    {
+      "name": "Clasmodila",
+      "repo": "https://github.com/amayta-xd/clasmodila-mindustry-mod",
+      "readme": "https://raw.githubusercontent.com/amayta-xd/Clasmodila-mindustry-mod/main/README.md",
+      "version": "3.0.0",
+      "stars": 2,
+      "MdtModID": "clasmodila"
+    },
+    {
+      "name": "星系Galaxy",
+      "repo": "https://github.com/anstar263/galaxy",
+      "readme": "https://raw.githubusercontent.com/AnStar263/Galaxy/main/README.md",
+      "version": "2.1.9",
+      "stars": 2,
+      "MdtModID": "galaxy"
+    },
+    {
+      "name": "Technical",
+      "repo": "https://github.com/antaknju/technical",
+      "readme": "https://raw.githubusercontent.com/antaknju/technical/master/README.md",
+      "version": "1.6.1-alpha+066",
+      "stars": 2,
+      "MdtModID": "technical"
+    },
+    {
+      "name": "Simple additions",
+      "repo": "https://github.com/argon1321/simple-additions",
+      "readme": "https://raw.githubusercontent.com/argon1321/simple-additions/main/README.md",
+      "version": "0.5",
+      "stars": 2,
+      "MdtModID": "simple-additions"
+    },
+    {
+      "name": "Tier List Addition",
+      "repo": "https://github.com/arial1102/mindustry-tier-list",
+      "readme": "https://raw.githubusercontent.com/Arial1102/Mindustry-Tier-List/main/README.md",
+      "version": "1.0.0",
+      "stars": 2,
+      "MdtModID": "tier-language"
+    },
+    {
+      "name": "Inferno Advanced",
+      "repo": "https://github.com/atomicpickleofworld/inferno-advanced",
+      "readme": "https://raw.githubusercontent.com/Twi2wi/Inferno-Advanced/main/README.md",
+      "version": "5.7.5-alpha",
+      "stars": 2,
+      "MdtModID": "inferno-advanced"
+    },
+    {
+      "name": "Echo Fleet: Kaltos",
+      "repo": "https://github.com/bsp-2/echo-fleet-kaltos",
+      "readme": "https://raw.githubusercontent.com/BSp-2/Echo-fleet-kaltos/main/README.md",
+      "version": "beginning",
+      "stars": 2,
+      "MdtModID": "efk"
+    },
+    {
+      "name": "CDXLIB",
+      "repo": "https://github.com/c9cps/cdxlib",
+      "readme": "https://raw.githubusercontent.com/C9Cps/CDXLIB/master/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "library"
+    },
+    {
+      "name": "Annoica",
+      "repo": "https://github.com/caboosket/annoica",
+      "readme": "https://raw.githubusercontent.com/Caboosket/Annoica/main/README.md",
+      "version": "1.3.0",
+      "stars": 2,
+      "MdtModID": "annoica"
+    },
+    {
+      "name": "Казино v2",
+      "repo": "https://github.com/charhon/casino-mod-v2",
+      "readme": null,
+      "version": "2.0.0",
+      "stars": 2,
+      "MdtModID": "casino-mod"
+    },
+    {
+      "name": "Challenge Additions",
+      "repo": "https://github.com/chax0180/challenge-additions",
+      "readme": null,
+      "version": "0.0",
+      "stars": 2,
+      "MdtModID": "chad"
+    },
+    {
+      "name": "Mindustry: Diesel Generators",
+      "repo": "https://github.com/chax0180/mindustry-diesel-generators",
+      "readme": null,
+      "version": "0.0",
+      "stars": 2,
+      "MdtModID": "oil"
+    },
+    {
+      "name": "Chax0180's Texture Tweaks",
+      "repo": "https://github.com/chax0180/mindustry-texture-tweaks",
+      "readme": null,
+      "version": "2.18",
+      "stars": 2,
+      "MdtModID": "mtt"
+    },
+    {
+      "name": "Destruction Mod",
+      "repo": "https://github.com/condorinavyblue/destruction-mod",
+      "readme": null,
+      "version": "0.8.8",
+      "stars": 2,
+      "MdtModID": "destructionmod"
+    },
+    {
+      "name": "IconType",
+      "repo": "https://github.com/darkjeanne/icontype",
+      "readme": "https://raw.githubusercontent.com/darkjeanne/icontype/master/README.md",
+      "version": "1.0.0",
+      "stars": 2,
+      "MdtModID": "icon-type"
+    },
+    {
+      "name": "SchemPack Manager",
+      "repo": "https://github.com/darkjeanne/schempack-manager",
+      "readme": "https://raw.githubusercontent.com/darkjeanne/schempack-manager/master/README.md",
+      "version": "1.0.1",
+      "stars": 2,
+      "MdtModID": "schempack-manager"
+    },
+    {
+      "name": "Advanced Replace / 高级替换",
+      "repo": "https://github.com/determination-wind/advancedreplace",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/AdvancedReplace/main/README.md",
+      "version": "1.0.0",
+      "stars": 2,
+      "MdtModID": "advanced-replace"
+    },
+    {
+      "name": "betterLogisticsSpeed",
+      "repo": "https://github.com/determination-wind/betterlogisticsspeed",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/betterLogisticsSpeed/main/README.md",
+      "version": "2.0.2",
+      "stars": 2,
+      "MdtModID": "betterlogisticsspeed"
+    },
+    {
+      "name": "Better Terrain Gen V2 / 更自然的地形生成 V2",
+      "repo": "https://github.com/determination-wind/betterterraingen-v2",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/BetterTerrainGen-V2/main/README.md",
+      "version": "1.1.3",
+      "stars": 2,
+      "MdtModID": "betterterraingen-v2-dev"
+    },
+    {
+      "name": "吃呢瑟",
+      "repo": "https://github.com/determination-wind/chineseredstone",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/ChineseRedstone/main/README.md",
+      "version": "1.0.1",
+      "stars": 2,
+      "MdtModID": "chineseredstone"
+    },
+    {
+      "name": "Color-the-ducts",
+      "repo": "https://github.com/determination-wind/color-the-duct",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Color-the-duct/main/README.md",
+      "version": "1.2.2",
+      "stars": 2,
+      "MdtModID": "color-the-ducts"
+    },
+    {
+      "name": "Mobile Joystick Control 移动摇杆操控",
+      "repo": "https://github.com/determination-wind/mobilejoystickcontrol",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/MobileJoystickControl/main/README.md",
+      "version": "1.1.0",
+      "stars": 2,
+      "MdtModID": "mobilejoystickcontrol"
+    },
+    {
+      "name": "RA2 Announcer 索菲亚战场播报",
+      "repo": "https://github.com/determination-wind/ra2announcer",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Ra2Announcer/master/README.md",
+      "version": "1.3.2",
+      "stars": 2,
+      "MdtModID": "ra2-announcer-dev"
+    },
+    {
+      "name": "Tripwire",
+      "repo": "https://github.com/determination-wind/tripwire",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Tripwire/main/README.md",
+      "version": "1.1.1",
+      "stars": 2,
+      "MdtModID": "tripwire-dev"
+    },
+    {
+      "name": "In Aeria",
+      "repo": "https://github.com/didasker/in-aeria",
+      "readme": "https://raw.githubusercontent.com/didasker/In-Aeria/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "in-aeria"
+    },
+    {
+      "name": "Better Fog of War",
+      "repo": "https://github.com/dobutro/betterfogofwar3",
+      "readme": "https://raw.githubusercontent.com/dobutro/BetterFogOfWar3/main/README.md",
+      "version": "0.1",
+      "stars": 2,
+      "MdtModID": "better-fog-of-war"
+    },
+    {
+      "name": "SANABI ost",
+      "repo": "https://github.com/dong-wo-long/sanabi-ost",
+      "readme": "https://raw.githubusercontent.com/Dong-Wo-Long/SANABI-ost/main/README.md",
+      "version": "v1.1.1",
+      "stars": 2,
+      "MdtModID": "sanabi-ost"
+    },
+    {
+      "name": "Serpulo: Reforged",
+      "repo": "https://github.com/dovintc-off/serpulo-reforged",
+      "readme": "https://raw.githubusercontent.com/dovintc-off/Serpulo-Reforged/main/README.md",
+      "version": "0.5.5-b6",
+      "stars": 2,
+      "MdtModID": "serpulor"
+    },
+    {
+      "name": "Mindustry achievements mod",
+      "repo": "https://github.com/drawingsoap91-cpu/drawingsuapachievements",
+      "readme": null,
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "achievements"
+    },
+    {
+      "name": "Dps Heatmap",
+      "repo": "https://github.com/dustdustry/dpsheatmap",
+      "readme": "https://raw.githubusercontent.com/Dustdustry/DpsHeatmap/master/README.md",
+      "version": "v1.3",
+      "stars": 2,
+      "MdtModID": "dps-heatmap"
+    },
+    {
+      "name": "Trolldustry",
+      "repo": "https://github.com/dx-36/trolldustry",
+      "readme": "https://raw.githubusercontent.com/DX-36/trolldustry/master/README.md",
+      "version": "too much trolling",
+      "stars": 2,
+      "MdtModID": "trolldustry"
+    },
+    {
+      "name": "Un mod mas (Rarearth)",
+      "repo": "https://github.com/entidad8032-bot/un-mod-mas",
+      "readme": null,
+      "version": "1.6.7",
+      "stars": 2,
+      "MdtModID": "creando ando"
+    },
+    {
+      "name": "Mod Library (NOT OFFICIAL)",
+      "repo": "https://github.com/equalzzz/mindustry-modlib",
+      "readme": "https://raw.githubusercontent.com/Equalzzz/Mindustry-ModLib/v8/README.md",
+      "version": "${version}",
+      "stars": 2,
+      "MdtModID": "!mod-library"
+    },
+    {
+      "name": "cheetah 01",
+      "repo": "https://github.com/fhgdhgvhggvfgg/cheetah",
+      "readme": "https://raw.githubusercontent.com/Fhgdhgvhggvfgg/Cheetah/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "cheetah 01"
+    },
+    {
+      "name": "cheetah girl",
+      "repo": "https://github.com/fhgdhgvhggvfgg/cheetah_girl",
+      "readme": "https://raw.githubusercontent.com/Fhgdhgvhggvfgg/cheetah_girl/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "cheetah girl"
+    },
+    {
+      "name": "cheetah online",
+      "repo": "https://github.com/fhgdhgvhggvfgg/cheetah_online",
+      "readme": "https://raw.githubusercontent.com/Fhgdhgvhggvfgg/Cheetah_online/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "cheetah 01"
+    },
+    {
+      "name": "cpe cheetah",
+      "repo": "https://github.com/fhgdhgvhggvfgg/cpe_cheetah_m",
+      "readme": "https://raw.githubusercontent.com/Fhgdhgvhggvfgg/cpe_cheetah_m/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "cpe cheetah"
+    },
+    {
+      "name": "Green Fortress",
+      "repo": "https://github.com/figseu-technology/greenfortress",
+      "readme": "https://raw.githubusercontent.com/Figseu-Technology/GreenFortress/main/README.md",
+      "version": "8.0.1",
+      "stars": 2,
+      "MdtModID": "green fortress"
+    },
+    {
+      "name": "Faster and smarter unloader",
+      "repo": "https://github.com/foxelling/faster-and-smarter-unloader",
+      "readme": "https://raw.githubusercontent.com/Foxelling/faster-and-smarter-unloader/main/README.md",
+      "version": "1.3",
+      "stars": 2,
+      "MdtModID": "faster-and-smarter-unloader"
+    },
+    {
+      "name": "Unit Loader",
+      "repo": "https://github.com/foxelling/unit-loader",
+      "readme": "https://raw.githubusercontent.com/Foxelling/unit-loader/main/README.md",
+      "version": "1.2",
+      "stars": 2,
+      "MdtModID": "unit-loader"
+    },
+    {
+      "name": "Frosfe's Custom Maps",
+      "repo": "https://github.com/frosfe/frosfes-custom-maps",
+      "readme": "https://raw.githubusercontent.com/Frosfe/frosfes-custom-maps/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "frosfes-custom-maps"
+    },
+    {
+      "name": "Env Alloc",
+      "repo": "https://github.com/ggllfr/envalloc",
+      "readme": "https://raw.githubusercontent.com/GglLfr/EnvAlloc/main/README.md",
+      "version": "v0.1",
+      "stars": 2,
+      "MdtModID": "env-alloc"
+    },
+    {
+      "name": "MiChat",
+      "repo": "https://github.com/guritso/michat",
+      "readme": "https://raw.githubusercontent.com/guritso/michat/main/README.txt",
+      "version": "1.8.9",
+      "stars": 2,
+      "MdtModID": "michat"
+    },
+    {
+      "name": "AutoDrill",
+      "repo": "https://github.com/hamafx/autodrill-mobile",
+      "readme": "https://raw.githubusercontent.com/HamaFx/AutoDrill-Mobile/main/README.md",
+      "version": "1.4.0",
+      "stars": 2,
+      "MdtModID": "auto-drill-mobile"
+    },
+    {
+      "name": "Octopus Defence Library",
+      "repo": "https://github.com/hamsterhat/oct-lib",
+      "readme": "https://raw.githubusercontent.com/HamsterHat/Oct-Lib/main/README.md",
+      "version": "1.9",
+      "stars": 2,
+      "MdtModID": "octlib"
+    },
+    {
+      "name": "sub0Kelvin",
+      "repo": "https://github.com/haznobrain/sub0kelvin",
+      "readme": null,
+      "version": "2212.08.06",
+      "stars": 2,
+      "MdtModID": "sub0kelvin"
+    },
+    {
+      "name": "Polychromatism - Rutile Update",
+      "repo": "https://github.com/heccor2358/polychromatism",
+      "readme": null,
+      "version": "0.3.2",
+      "stars": 2,
+      "MdtModID": "polychromatism"
+    },
+    {
+      "name": "exoprosopa+",
+      "repo": "https://github.com/hiboy15/exoprospa-plus",
+      "readme": "https://raw.githubusercontent.com/hiboy15/exoprospa-plus/main/readme.md",
+      "version": "1",
+      "stars": 2,
+      "MdtModID": "exosporopapp"
+    },
+    {
+      "name": "Biomes",
+      "repo": "https://github.com/hiboy16/biomes",
+      "readme": "https://raw.githubusercontent.com/Hiboy16/Biomes/main/readme.md",
+      "version": "v0.2",
+      "stars": 2,
+      "MdtModID": "biomes"
+    },
+    {
+      "name": "HunNimbus Item Resprites",
+      "repo": "https://github.com/hungrycloud4913/nunnimbus-item-resprites",
+      "readme": "https://raw.githubusercontent.com/HungryCloud4913/NunNimbus-Item-Resprites/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "hunnimbus item resprites"
+    },
+    {
+      "name": "World Logic Archive",
+      "repo": "https://github.com/itzcraft/world-logic-archive",
+      "readme": "https://raw.githubusercontent.com/ItzCraft/world-logic-archive/master/README.md",
+      "version": "0.5",
+      "stars": 2,
+      "MdtModID": "wla"
+    },
+    {
+      "name": "Yet another Serpulo Rebalance (yasr)",
+      "repo": "https://github.com/jirocab/yetanotherserpulorebalance",
+      "readme": "https://raw.githubusercontent.com/JiroCab/YetAnotherSerpuloRebalance/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "yasr"
+    },
+    {
+      "name": "Vesper",
+      "repo": "https://github.com/jovinull/vesper",
+      "readme": "https://raw.githubusercontent.com/Jovinull/VESPER/master/README.md",
+      "version": "0.8.1-alpha",
+      "stars": 2,
+      "MdtModID": "vesper"
+    },
+    {
+      "name": "埃里克卫星",
+      "repo": "https://github.com/kang12341/ericweimod",
+      "readme": "https://raw.githubusercontent.com/kang12341/EricWeiMod/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "埃里克卫星"
+    },
+    {
+      "name": "Mindustry Survivors",
+      "repo": "https://github.com/kennyzhang0819/mindustry-survivors",
+      "readme": "https://raw.githubusercontent.com/kennyzhang0819/mindustry-survivors/main/README.md",
+      "version": "0.1.0",
+      "stars": 2,
+      "MdtModID": "mindustry-survivors"
+    },
+    {
+      "name": "Campaign Stats",
+      "repo": "https://github.com/kernelitt/campaignstats",
+      "readme": null,
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "kernelit-campaign-stats"
+    },
+    {
+      "name": "Kernelit's Advanced SchemePack",
+      "repo": "https://github.com/kernelitt/kernelit-s-advanced-schemepack",
+      "readme": "https://raw.githubusercontent.com/Kernelitt/Kernelit-s-Advanced-SchemePack/main/README.md",
+      "version": "1.3",
+      "stars": 2,
+      "MdtModID": "kernelit-advanced-schemepack"
+    },
+    {
+      "name": "Kernelit's SchemePack",
+      "repo": "https://github.com/kernelitt/kernelit-s-schemepack",
+      "readme": null,
+      "version": "1.4",
+      "stars": 2,
+      "MdtModID": "kernelit-schemepack"
+    },
+    {
+      "name": "osu!Mindustry",
+      "repo": "https://github.com/kernelitt/osu-mindustry",
+      "readme": "https://raw.githubusercontent.com/Kernelitt/osu-Mindustry/main/README.md",
+      "version": "0.3",
+      "stars": 2,
+      "MdtModID": "kernelit-osu-mindustry"
+    },
+    {
+      "name": "Endless Wars",
+      "repo": "https://github.com/kjeraganderr/endless-wars",
+      "readme": "https://raw.githubusercontent.com/KjeraGanderr/Endless-wars/main/README.md",
+      "version": "0.9.05",
+      "stars": 2,
+      "MdtModID": "endless wars"
+    },
+    {
+      "name": "BLOODDUSTRY",
+      "repo": "https://github.com/koctz34/bloodustry",
+      "readme": null,
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "blooddustry"
+    },
+    {
+      "name": "AttaraX Mod-Pack",
+      "repo": "https://github.com/lamamega/attarax-modpack",
+      "readme": null,
+      "version": "1.2.2",
+      "stars": 2,
+      "MdtModID": "attarax mod-pack"
+    },
+    {
+      "name": "lottery mod（抽卡模拟）",
+      "repo": "https://github.com/larkspurvale/lotterymodmirror",
+      "readme": "https://raw.githubusercontent.com/zxcv4826/LotteryModMirror/main/README.md",
+      "version": "beta0.6",
+      "stars": 2,
+      "MdtModID": "lottery"
+    },
+    {
+      "name": "Hardcore Mod",
+      "repo": "https://github.com/lehanchic25/hardcore-mod",
+      "readme": "https://raw.githubusercontent.com/Lehanchic25/hardcore-mod/main/README.md",
+      "version": "1.1",
+      "stars": 2,
+      "MdtModID": "hardcore-mod"
+    },
+    {
+      "name": "InverseDustry",
+      "repo": "https://github.com/lehanchic25/inversedustry",
+      "readme": "https://raw.githubusercontent.com/Lehanchic25/inversedustry/main/README.md",
+      "version": "1",
+      "stars": 2,
+      "MdtModID": "inversedustry"
+    },
+    {
+      "name": "Exogenesis: Aftershock",
+      "repo": "https://github.com/loewenkrieger/exogenesis-aftershock-mod",
+      "readme": "https://raw.githubusercontent.com/Loewenkrieger/Exogenesis-Aftershock-Mod/main/README.md",
+      "version": "0.3.4",
+      "stars": 2,
+      "MdtModID": "exogenesis-aftershock"
+    },
+    {
+      "name": "Build Wheel",
+      "repo": "https://github.com/lukanin122/buildwheel",
+      "readme": null,
+      "version": "1.0.5-beta",
+      "stars": 2,
+      "MdtModID": "buildwheel"
+    },
+    {
+      "name": "合金工业",
+      "repo": "https://github.com/lynia671/alloy_industry",
+      "readme": "https://raw.githubusercontent.com/Lynia671/Alloy_Industry/main/README.md",
+      "version": "beta-v0.7-TestPreBuilding04",
+      "stars": 2,
+      "MdtModID": "合金工业"
+    },
+    {
+      "name": "Thermal Engineering",
+      "repo": "https://github.com/m1cxzfw3q/thermalengineering",
+      "readme": "https://raw.githubusercontent.com/m1cxzfw3q/ThermalEngineering/main/README.md",
+      "version": "0.0.2pA",
+      "stars": 2,
+      "MdtModID": "temod"
+    },
+    {
+      "name": "MainIndustry",
+      "repo": "https://github.com/maincand/mainindustry",
+      "readme": "https://raw.githubusercontent.com/MAINCAND/MainIndustry/main/README.md",
+      "version": "0.0.0.1",
+      "stars": 2,
+      "MdtModID": "mainindustry"
+    },
+    {
+      "name": "Simple Scheme Pack",
+      "repo": "https://github.com/matbex/simpleschemepack",
+      "readme": "https://raw.githubusercontent.com/Matbex/simpleschemepack/main/README.md",
+      "version": "1.3",
+      "stars": 2,
+      "MdtModID": "simpleschemepack"
+    },
+    {
+      "name": "Trieg",
+      "repo": "https://github.com/meleych/trieg-melu",
+      "readme": null,
+      "version": "0.0.7",
+      "stars": 2,
+      "MdtModID": "trieg-melu"
+    },
+    {
+      "name": "Lost Dustry",
+      "repo": "https://github.com/meta-pentagon/lostdustry",
+      "readme": null,
+      "version": "0.1",
+      "stars": 2,
+      "MdtModID": "ld"
+    },
+    {
+      "name": "Rubiginosus Legacy",
+      "repo": "https://github.com/mitemi/rubiginosus",
+      "readme": "https://raw.githubusercontent.com/Mitemi/rubiginosus/main/README.md",
+      "version": "1.0.0",
+      "stars": 2,
+      "MdtModID": "rubiginosus"
+    },
+    {
+      "name": "Arsenal Expansion",
+      "repo": "https://github.com/miyuyuuki/arsenal-expansion-mod",
+      "readme": "https://raw.githubusercontent.com/miyuyuuki/arsenal-expansion-mod/main/README.md",
+      "version": "1",
+      "stars": 2,
+      "MdtModID": "arsenal-expansion-mod"
+    },
+    {
+      "name": "Oblivion Engine",
+      "repo": "https://github.com/moringglory/oblivionenginemod",
+      "readme": "https://raw.githubusercontent.com/moringglory/OblivionEngineMod/main/README.md",
+      "version": "beta_0.1.1.95",
+      "stars": 2,
+      "MdtModID": "oblivion-engine"
+    },
+    {
+      "name": "Statuses+",
+      "repo": "https://github.com/mrdoes-nobody/statuses-plus",
+      "readme": "https://raw.githubusercontent.com/MrDoes-Nobody/Statuses-plus/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "statuses+-"
+    },
+    {
+      "name": "Copper Units",
+      "repo": "https://github.com/mrdoes/copper-units",
+      "readme": "https://raw.githubusercontent.com/MrDoes/Copper-Units/main/README.md",
+      "version": "0.01",
+      "stars": 2,
+      "MdtModID": "copperamic"
+    },
+    {
+      "name": "HimicDustry",
+      "repo": "https://github.com/mrdoes/himicdustry",
+      "readme": "https://raw.githubusercontent.com/MrDoes/HimicDustry/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "him"
+    }
+  ]
+}
