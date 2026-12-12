@@ -2421,7 +2421,7 @@
       "name": "Mlog Dev Tools",
       "repo": "https://github.com/cardillan/mlogdevtools",
       "readme": "https://raw.githubusercontent.com/cardillan/MlogDevTools/main/README.md",
-      "version": "0.14.3",
+      "version": "0.14.4",
       "stars": 4,
       "MdtModID": "mlog-assertions-8"
     },
@@ -2624,6 +2624,14 @@
       "version": "0.2.198964",
       "stars": 4,
       "MdtModID": "suck_mod"
+    },
+    {
+      "name": "oleksiy's stuff",
+      "repo": "https://github.com/oleksiy1409liut/oleksiysstuff",
+      "readme": "https://raw.githubusercontent.com/oleksiy1409liut/oleksiysstuff/main/README.md",
+      "version": "0.21",
+      "stars": 4,
+      "MdtModID": "oleksiyresprites"
     },
     {
       "name": "[P]eri[O]di[C] [O]verh[Au]l",
@@ -3120,14 +3128,6 @@
       "version": "0.001",
       "stars": 3,
       "MdtModID": "factorio"
-    },
-    {
-      "name": "oleksiy's stuff",
-      "repo": "https://github.com/oleksiy1409liut/oleksiysstuff",
-      "readme": "https://raw.githubusercontent.com/oleksiy1409liut/oleksiysstuff/main/README.md",
-      "version": "0.21",
-      "stars": 3,
-      "MdtModID": "oleksiyresprites"
     },
     {
       "name": "Celeste music pack",
