@@ -176,7 +176,18 @@
 
 这是 GitHub 调度器对新仓库的已知问题，不是 workflow 写错了。表现：手动 `workflow_dispatch` 正常，但 Actions 里始终没有 `event=schedule` 的运行记录。
 
-兜底方案：用任意支持自定义请求的外部定时服务（cron-job.org、Cloudflare Worker 等）每 10 分钟 POST 一次：
+**现成方案**：仓库里已经放好可直接部署的 Cloudflare Worker（免费额度足够）：
+
+```bash
+cd cloudflare
+npx wrangler login
+npx wrangler secret put GITHUB_TOKEN   # fine-grained PAT：本仓库 Actions: Read and write
+npx wrangler deploy
+```
+
+详见 [cloudflare/README.md](cloudflare/README.md)。它会每 10 分钟触发 `update-mdtcore.yml`、每天 20:00 UTC 触发 `update-mods.yml`。
+
+不想用 Cloudflare 的话，任何支持自定义请求的定时服务（cron-job.org 等）也可以用下面的方式：
 
 ```http
 POST https://api.github.com/repos/ch-TinyBook/BML-MdtResourceLibrary/actions/workflows/update-mdtcore.yml/dispatches

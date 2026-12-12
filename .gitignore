@@ -6,3 +6,6 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+
+# Node（cloudflare worker 本地安装）
+node_modules/
