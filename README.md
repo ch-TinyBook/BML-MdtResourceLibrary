@@ -2,7 +2,7 @@
 
 [BML（BookMindustryLauncher）](https://github.com/ch-BookBanana/BookMdtLauncher) 用的资源镜像库：
 
-- **`mdtCore/`** —— 下载页三个下载源的 release 元数据，每 **10 分钟**同步一次（见下表）。
+- **`mdtCore/`** —— 下载页三个下载源的 release 元数据，由 Cloudflare Worker 每 **10 分钟**触发同步（见下表）。
 - **`mdtMods/`** —— mods 首页的 mod 索引（官方 registry 前 500），每天同步一次。
 - 两层 **`index.json`** 给启动器走 raw 直链 + SHA-256 校验，**全程不碰 GitHub API**。
 
@@ -153,47 +153,34 @@
 
 ## 工作流
 
-两个工作流分开跑，互不影响：
+两个工作流分开跑，互不影响；都由 `workflow_dispatch` 触发：
 
 | 工作流 | 频率 | 内容 |
 | --- | --- | --- |
 | [update-mdtcore.yml](.github/workflows/update-mdtcore.yml) | 每 10 分钟 | 三个下载源的 releases → `mdtCore/` |
 | [update-mods.yml](.github/workflows/update-mods.yml) | 每天 20:00 UTC | mod 索引前 500 → `mdtMods/` |
 
-两者都会顺带重建两层 `index.json`。
+两者都会顺带重建两层 `index.json`。触发来源：
+
+- **Cloudflare Worker 的 Cron Triggers**（当前使用，见 [cloudflare/](cloudflare/README.md)）：
+  `*/10 * * * *` 触发 mdtCore，`0 20 * * *` 触发 mods。
+- Actions 页面的 **Run workflow**（手动）。
+- 推送 `main` 且改动到脚本/工作流本身时也会跑一次。
 
 `update-mdtcore.yml`：
 
-- `schedule: "*/10 * * * *"` —— 每 10 分钟（GitHub cron 最小粒度 5 分钟，10 分钟受支持）。注意 GitHub 的定时任务是 best-effort：高峰期会延迟；**新仓库/新账号的 cron 注册可能要 1~2 小时，个别情况下会迟迟不触发**（见下文兜底）。
-- `workflow_dispatch` —— 也可以在 Actions 页面手动触发。
-- 推送 `main` 分支且改动到脚本/工作流本身时也会跑一次。
-- `permissions: contents: write`，用仓库自带的 `GITHUB_TOKEN` 提交，**不需要额外配置 Secret**。
+- `permissions: contents: write`，用仓库自带的 `GITHUB_TOKEN` 提交，不需要额外 Secret。
 - `concurrency` 保证同一时刻只有一个同步任务。
-- 只有 `mdtCore/` 真的变了才提交；`mdtCore/.keepalive` 每 30 天更新一次，防止公开仓库因 60 天无活动被 GitHub 停用定时任务。
+- 只有 `mdtCore/` 真的变了才提交。
 - 某个源抓取失败时：**不覆盖该源的旧文件**，其余源照常提交，任务标红提醒。
 
-### schedule 迟迟不触发时
+> 为什么不用 GitHub 自带的 `schedule`：新仓库/新账号的 cron 可能迟迟不触发（本仓库实测两小时 0 次），
+> 所以改用外部 Worker 触发。想切回的话，把 `on.schedule` 加回去即可。
 
-这是 GitHub 调度器对新仓库的已知问题，不是 workflow 写错了。表现：手动 `workflow_dispatch` 正常，但 Actions 里始终没有 `event=schedule` 的运行记录。
+### 没有 Cloudflare 账号时的其它触发方式
 
-**国内可用、免费的首选**：Netlify 的 Scheduled Functions（跑在 Netlify 服务器上，10 分钟精度）：
-
-- 说明与步骤：[netlify/README.md](netlify/README.md)
-- 部署后 `netlify/functions/sync-core.mjs` 每 10 分钟触发 `update-mdtcore.yml`，
-  `sync-mods.mjs` 每天 20:00 UTC 触发 `update-mods.yml`
-
-**备选**：Cloudflare Worker（`cloudflare/`，需要免费 Cloudflare 账号）：
-
-```bash
-cd cloudflare
-npx wrangler login
-npx wrangler secret put GITHUB_TOKEN   # fine-grained PAT：本仓库 Actions: Read and write
-npx wrangler deploy
-```
-
-详见 [cloudflare/README.md](cloudflare/README.md)。它会每 10 分钟触发 `update-mdtcore.yml`、每天 20:00 UTC 触发 `update-mods.yml`。
-
-不想用 Cloudflare 的话，任何支持自定义请求的定时服务（cron-job.org 等）也可以用下面的方式：
+- **Netlify Scheduled Functions**：[netlify/README.md](netlify/README.md)（免费档支持，跑在 Netlify 服务器）
+- **任意定时服务**：POST 下面这个地址即可
 
 ```http
 POST https://api.github.com/repos/ch-TinyBook/BML-MdtResourceLibrary/actions/workflows/update-mdtcore.yml/dispatches
@@ -204,7 +191,7 @@ Content-Type: application/json
 {"ref":"main"}
 ```
 
-建议用 fine-grained token，只勾选本仓库的 `Actions: Read and write`——即使泄露也改不了代码。
+建议用 fine-grained token，只勾选本仓库的 `Actions: Read and write`。
 
 ## 本地运行
 

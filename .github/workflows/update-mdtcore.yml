@@ -1,12 +1,9 @@
 name: Update mdtCore
 
-# 每 10 分钟同步一次三个下载源的 releases。
-# 注意：GitHub 的 cron 最小粒度是 5 分钟，10 分钟完全支持；
-# 高峰期可能会有几分钟延迟，这是平台行为，不是脚本问题。
+# 由 Cloudflare Worker 的 Cron Triggers 每 10 分钟调 workflow_dispatch 触发。
+# （GitHub 自带 schedule 对新仓库不触发，已移除；Worker 代码见 cloudflare/）
 
 on:
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -59,16 +56,6 @@ jobs:
 
           git config user.name  "mdtcore-bot"
           git config user.email "mdtcore-bot@users.noreply.github.com"
-
-          # 公开仓库的定时任务在 60 天无活动后会被 GitHub 自动停用。
-          # 这里保证至少每 30 天有一次提交，把定时任务续上。
-          last=$(git log -1 --format=%ct -- mdtCore 2>/dev/null || true)
-          last=${last:-0}
-          now=$(date +%s)
-          if [ "$last" -eq 0 ] || [ $((now - last)) -gt 2592000 ]; then
-            mkdir -p mdtCore
-            date -u +%Y-%m-%dT%H:%M:%SZ > mdtCore/.keepalive
-          fi
 
           if [ -z "$(git status --porcelain -- mdtCore index.json)" ]; then
             echo "mdtCore / index.json 无变化，跳过提交"

@@ -1,11 +1,10 @@
 name: Update mdtMods
 
 # mods 首页索引每天刷新一次（star / 版本 / README 直链变化没那么快）。
+# 由 Cloudflare Worker 的 Cron Triggers 每天 UTC 20:00 调 workflow_dispatch 触发。
 # 数据源是游戏内 mod 浏览器同款的 Anuken/MindustryMods，取 star 前 500。
 
 on:
-  schedule:
-    - cron: "0 20 * * *"          # 每天 UTC 20:00（北京时间次日 04:00）
   workflow_dispatch:
   push:
     branches: [main]
