@@ -1,0 +1,1082 @@
+{
+  "intro": "<img src=assets/icon.png height=\"64\"> <img src=assets/sprites-override/ui/logo.png height=\"64\">\n\n\n![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/TinyLake/MindustryX/build.yml?label=Building)  ![GitHub Release](https://img.shields.io/github/v/release/TinyLake/MindustryX?label=Latest%20Version&labelColor=blue&color=green&link=https%3A%2F%2Fgithub.com%2FTinyLake%2FMindustryX%2Freleases)  ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/TinyLake/MindustryX/total?label=Downloads)\n\n## MindustryX\n\n- 新一代Mindustry分支，目标是打造一个 **高质量、更加开放** 的第三方生态。\n- 目前MDTX生态包括：客户端功能与优化，服务端优化，API拓展。\n\n### 版本号规则\n正式版：`{month}.{code}`, `code` 是每个分支的编译序列码。例如  `2025.08.X15`\n预览版：`{date}.{code}-{branch}`，前三位是发布日期，第四位是构件号。后面是编译分支。例如`2024.05.25.238-client-wz`\n\n### 安装方式\n正式版在 [Releases](https://github.com/TinyLake/MindustryX/releases) 中下载对应平台的MDTX\n其中：\n* apk为安卓版\n* `desktop.jar`为桌面版，\n* `loader.jar`为Mod版 **[推荐]**  \n(可用原版启动，已支持pc,steam,android全平台)\n### 发布类型\n* apk为安卓版\n* jar为桌面版\n* loader.jar为Mod版 **[推荐]**  \n(可用原版启动，已支持pc,steam,android全平台)\n\n### 客户端功能\n为了减少迁移不适，客户端涵盖了 **绝大部分学术端功能** ，并进行大量整理和优化。 除此之外已有大量MDTX原创功能与性能优化。\n\n详见 [MDTX wiki](https://github.com/TinyLake/MindustryX/wiki) 或者查阅 **[Patches](./patches)**\n\n\n**Loader 需要作为mod导入游戏**\n\n### 贡献代码\n1. 初始化项目:\n    * 克隆使用 recursive 选项: `git clone --recursive https://github.com/TinyLake/MindustryX.git`\n    * 或者在项目目录执行: `git submodule update --init --depth=10`\n2. 应用 Patch 文件: 在 MDTX 根目录运行 `bash ./scripts/applyPatches.sh`\n3. 选择正确修改层:\n    * `work/`：Mindustry 上游展开源码与主要开发位置\n    * `Arc/`：Arc 上游展开源码\n    * 根目录 `src/`、`assets/`、`buildPlugins/`：MindustryX 自有源码与资源/构建逻辑\n4. 修改并提交:\n    * 改动 `work/` / `Arc/` 时，在对应目录内提交源码修改\n    * 改动根目录文件时，在根目录提交\n5. 生成 Patch 文件:\n    * 如果改动触达 `work/` 或 `Arc/`，回到根目录运行 `bash ./scripts/genPatches.sh`\n    * 如果只改根目录 `src/`、`assets/`、`buildPlugins/`、脚本或文档，则不需要单独回生 patch\n6. 在 MDTX 根目录提交生成出的 patch 或根目录改动\n\n```shell\n  git clone --recursive https://github.com/TinyLake/MindustryX.git && cd MindustryX\n  git submodule update --init --depth=10\n  bash ./scripts/applyPatches.sh\n  # Modify and commit inside work/Arc, or commit root-owned files in root\n  bash ./scripts/genPatches.sh\n  # Commit generated patches or other root changes in repository root, then push and open PR.\n```\n\n有开发能力的可私聊WZ加入开发群\n\n### MindustryX Client\n* More Api for `mods`\n* Better performance\n* Better Quality-of-Life(QoL)\n* Compatible with official client\n* More aggressive bug fixing and experience new feature.(Release more frequently than the upstream)\n\n### Version rule\nLike `2024.05.25.238-client-wz` means `{date}.{code}-{branch}`, `code` increment each ci build.\n\n### Features\nSee `./patches/`.\n\n## Contribution\n1. Run `bash ./scripts/applyPatches.sh` in repository root after submodules are ready.\n2. Make and commit source changes in `work/` / `Arc/`, or commit root-owned files in repository root.\n3. If you changed `work/` or `Arc/`, run `bash ./scripts/genPatches.sh` in repository root, then commit the regenerated patches in root.\n\n## Star History\n\n<a href=\"https://www.star-history.com/#TinyLake/MindustryX&Date\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/svg?repos=TinyLake/MindustryX&type=Date&theme=dark\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/svg?repos=TinyLake/MindustryX&type=Date\" />\n   <img alt=\"Star History Chart\" src=\"https://api.star-history.com/svg?repos=TinyLake/MindustryX&type=Date\" />\n </picture>\n</a>\n",
+  "versions": {
+    "alpha": {
+      "2026.10.X38": {
+        "class": "alpha",
+        "name": "2026.10.X38",
+        "title": "2026.10.X38",
+        "intro": "## 游戏版本：v160.5\r\n## 更新日记\r\n### ✨ 回放系统新设计：mrep 尾部元数据、回放控制窗口与统计时间线  \r\n1. 配合跨版本强制加入功能，允许回放一部分老版本录制文件\r\n2. 增加新的控制面板，支持回退和跳转\r\n3. 修复高版本无法正常回放；观看回放固定为观察者，避免和录制者冲突\r\n\r\n### 新功能\r\n- ✨ 增加“标记当前任务”功能  \r\n- ✨ 自定义标点消息\r\n- ✨ LCanvas.toggleComment() 代码转print换用LStatement.write (#156) \r\n\r\n### 其他更新  \r\n- 🐛 标点消息解析坐标修正  \r\n- 🐛 避免 checkArrayCapacity 破坏 ItemModule 共享 flow 缓存 \r\n  - NewCoreItemsDisplay 改为按需重建 ItemModule，不再调用 checkArrayCapacity\r\n  - 删除 patch 0075 中与上游重复的 ItemModule.empty.checkArrayCapacity\r\n- 🎨 统一LogicExt.mockProtocol，删除ConnectPacket.clientVersion  \r\n- 🐛 ParticleEffect.render NPE  \r\n- 🐛 possible NPE in CommitsTable  \r\n- 🐛(DebugUtil) objects 空时崩溃  Close #155\r\n- Update HEAD -> v160.5(067c720a8817c1c9fb586c03898a7d948caaed56)  \r\n- 🐛 Maven发布引用Arc版本错误  \r\n- Update HEAD -> v160.4(4368c6e60eece15bb15db22f66f88b42d00bef79)  \r\n- Update HEAD -> v160.3(254fd3e28d3adffcb69886f42fbdab1a9146df0e)  \r\n- ⚡ 服务端跳过向加载中玩家发送低优先级包  \r\n- 🐛 修复世界未加载时收到单位生成包导致崩溃  ",
+        "time": "2026-10-06 14:48:27",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.10.X38",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.10.X38/MindustryX-2026.10.X38-Desktop-SDL3.jar",
+        "assets": {
+          "dexed-MindustryX-2026.10.X38.loader.jar": {
+            "name": "dexed-MindustryX-2026.10.X38.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.10.X38/dexed-MindustryX-2026.10.X38.loader.jar"
+          },
+          "MindustryX-2026.10.X38-Android.apk": {
+            "name": "MindustryX-2026.10.X38-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.10.X38/MindustryX-2026.10.X38-Android.apk"
+          },
+          "MindustryX-2026.10.X38-Desktop-SDL3.jar": {
+            "name": "MindustryX-2026.10.X38-Desktop-SDL3.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.10.X38/MindustryX-2026.10.X38-Desktop-SDL3.jar"
+          },
+          "MindustryX-2026.10.X38-Desktop.jar": {
+            "name": "MindustryX-2026.10.X38-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.10.X38/MindustryX-2026.10.X38-Desktop.jar"
+          },
+          "server-2026.10.X38.jar": {
+            "name": "server-2026.10.X38.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.10.X38/server-2026.10.X38.jar"
+          }
+        }
+      },
+      "2026.09.X37": {
+        "class": "alpha",
+        "name": "2026.09.X37",
+        "title": "2026.09.X37",
+        "intro": "## 游戏版本：v160.1\r\n## 更新内容\r\n### ✨ 新增 SDL3 桌面版发布制品与自动更新支持\r\n实验性新增 SDL3 桌面版制品([Desktop-SDL3.jar](https://github.com/TinyLake/MindustryX/releases/download/v2026.09.X37/MindustryX-2026.09.X37-Desktop-SDL3.jar))。\r\n相对标准版，更换SDL3后端，可能提升渲染性能和Linux兼容性。增加支持Linux Arm64平台\r\n### ✨ 重制GitHub加速：多镜像重试与静态资源缓存\r\n<img width=\"653\" height=\"570\" alt=\"image\" src=\"https://github.com/user-attachments/assets/809396ac-d51d-4a97-be97-5dc84e6fd932\" />\r\n\r\n- 多镜像重试 + 静态资源缓存 + 可配置代理\r\n- close #89, close #101\r\n\r\n### ✨ 服务器积分榜自动转换为Overlay窗口\r\n<img width=\"658\" height=\"417\" alt=\"952f77e376326a9f3524667d1bf2a9c0\" src=\"https://github.com/user-attachments/assets/0233f9d5-ac08-4e14-a79f-294f44921a0f\" />\r\n\r\n- 需要配合服务器插件更新\r\n- 支持固定/吸附，位置随状态栏\r\n- close #84\r\n \r\n### 其他内容\r\n- 🐛 Fix IndexOutOfBoundsException\r\n- 🐛 避免所有internal的unit\r\n- 🐛 DP加载后刷新所有内容图标，internal单位也有占位图\r\n- 🐛 DP内容变化后同步Unloader缓存与ItemModule.empty；计划配置UI判空\r\n- 🐛 Pick上游修复；修复icon错误覆盖\r\n- 🐛 ConsumePowerDynamic 电力条显示不正确\r\n- 🐛 逻辑语句的文本编辑可能导致崩溃\r\n- ✨(逻辑辅助) 紧凑模式下JUMP按钮显示 (#152)\r\n  - 按钮随长短条模式显示，短条时内嵌到积木名上\r\n- 🐛 修复进入v159服务器：补充协议包映射\r\n- ✨ 协议映射改为单文件 packets.jsonl，新增 PacketSync 工具\r\n  - 协议映射收敛为单文件数据，新增 gradle :core:syncPackets\r\n- 🐛 完善 Android Loader\r\n  - 修复文件选择/导入导出无响应，补齐 Android 14 支持\r\n  - close #151, close #153\r\n- 🐛 关闭动画护盾时超速范围渲染层级错误\r\n  - 修正渲染层级与不透明度",
+        "time": "2026-09-12 06:52:04",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.09.X37",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.09.X37/MindustryX-2026.09.X37-Desktop-SDL3.jar",
+        "assets": {
+          "dexed-MindustryX-2026.09.X37.loader.jar": {
+            "name": "dexed-MindustryX-2026.09.X37.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.09.X37/dexed-MindustryX-2026.09.X37.loader.jar"
+          },
+          "MindustryX-2026.09.X37-Android.apk": {
+            "name": "MindustryX-2026.09.X37-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.09.X37/MindustryX-2026.09.X37-Android.apk"
+          },
+          "MindustryX-2026.09.X37-Desktop-SDL3.jar": {
+            "name": "MindustryX-2026.09.X37-Desktop-SDL3.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.09.X37/MindustryX-2026.09.X37-Desktop-SDL3.jar"
+          },
+          "MindustryX-2026.09.X37-Desktop.jar": {
+            "name": "MindustryX-2026.09.X37-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.09.X37/MindustryX-2026.09.X37-Desktop.jar"
+          },
+          "server-2026.09.X37.jar": {
+            "name": "server-2026.09.X37.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.09.X37/server-2026.09.X37.jar"
+          }
+        }
+      },
+      "2026.07.X36": {
+        "class": "alpha",
+        "name": "2026.07.X36",
+        "title": "2026.07.X36",
+        "intro": "## 游戏版本：v159.7\r\n## 更新日记\r\n- Update HEAD -> v159.7(c9686eb5d0ae5dd47ee02c40f99f7d5018ccbc8c)  \r\n- 🎨(build) move upstreamBuild out  \r\n- 🐛 墙等建筑(drawDynamic=false)无法渲染血条  \r\n- 🎨 clean  \r\n- Update HEAD -> v159.6(167be4e4a545f62f700185e0934834906f74c1f1)  \r\n- ✨ 核心资源不再计算修补建筑的资源 &✨ 显示建造时间 & 🎨 onDrawSelect & ✨ 分离扫描模式的鼠标信息 (#146)  * ✨ 分离扫描模式的鼠标信息\r\n- ✨ 核心资源显示: 支持地图内容  \r\n- 🐛 路由器、连接器物流显示异常  \r\n- 💄 扁平化推荐页面 \r\n- ⬆ v159.3 (#144)  * Update HEAD -> v159.3(58118440b981e4f96f75491ba776ca19e6c7ff18)\r\n- 🚑 !fixup  \r\n- 🐛 修复 DataPatch 运行时新增物品/单位导致的数组越界  - NewCoreItemsDisplay: planItems/ItemSeq 替换为 int[] + resize 检查，itemDelta/lastItemAmount 同\r\n  - ControlGroupTable: hitMap Bits 去 final，ensureHitMap() 按 content.units().size 重建\r\n  - ArcMinerAI: 移除静态 toMine 快照，改为每次直接用 content.items()\r\n- ⬆(ci) workflows  \r\n- 🐛 退出地图资源崩溃  * 修复游戏内打开地图资源，退出时崩溃\r\n  * 优先使用原版 mapInfoDialog\r\n- Update HEAD -> v159.2(114db448ddbe437d85c9c253c4669deeffad8636)  \r\n- 💚 资源缺失  \r\n- 💚 尝试修复Android构建 \r\n- ⬆ v159.1 & ✨ 强制进入v158服务器 (#141)  * Update HEAD -> v159(8051a5c8d4040fa182d42bfff2f337f5c21c277a)\r\n  * ⬆ v159\r\n  * ✨ 强制进入v158服务器\r\n  * 🚑 设置页面重复按钮\r\n  * 🐛 clean\r\n  * Update HEAD -> v159.1(92fe219e7866684e67795d188b6d68535f875445)\r\n- ✨ 快速导入逻辑代码 增加搜索功能  \r\n- 🌐 去重Patches中的硬编码中文  Close #134\r\n- 🐛 修复服务器下LogicBlock$LogicBuild.interactable崩溃  Close #139",
+        "time": "2026-07-29 15:05:10",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.07.X36",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.07.X36/MindustryX-2026.07.X36-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.07.X36.loader.jar": {
+            "name": "dexed-MindustryX-2026.07.X36.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.07.X36/dexed-MindustryX-2026.07.X36.loader.jar"
+          },
+          "MindustryX-2026.07.X36-Android.apk": {
+            "name": "MindustryX-2026.07.X36-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.07.X36/MindustryX-2026.07.X36-Android.apk"
+          },
+          "MindustryX-2026.07.X36-Desktop.jar": {
+            "name": "MindustryX-2026.07.X36-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.07.X36/MindustryX-2026.07.X36-Desktop.jar"
+          },
+          "server-2026.07.X36.jar": {
+            "name": "server-2026.07.X36.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.07.X36/server-2026.07.X36.jar"
+          }
+        }
+      },
+      "2026.05.X35": {
+        "class": "alpha",
+        "name": "2026.05.X35",
+        "title": "2026.05.X35",
+        "intro": "## 游戏版本：v158.1\r\n## 更新日记\r\n- Update HEAD -> v158.1(05b2ecd4eb578ac38cace8118dbecc1bd548ff4a)  \r\n- 👽 移除重复的\"限制地图区域\"  \r\n- 🔥 移除\"左上角学术特制信息显示\"  \r\n- Update HEAD -> v158(ed54566a14c4403f70cd2a8d95194e1e4145820e)  ",
+        "time": "2026-05-29 12:12:51",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.05.X35",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X35/MindustryX-2026.05.X35-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.05.X35.loader.jar": {
+            "name": "dexed-MindustryX-2026.05.X35.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X35/dexed-MindustryX-2026.05.X35.loader.jar"
+          },
+          "MindustryX-2026.05.X35-Android.apk": {
+            "name": "MindustryX-2026.05.X35-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X35/MindustryX-2026.05.X35-Android.apk"
+          },
+          "MindustryX-2026.05.X35-Desktop.jar": {
+            "name": "MindustryX-2026.05.X35-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X35/MindustryX-2026.05.X35-Desktop.jar"
+          },
+          "server-2026.05.X35.jar": {
+            "name": "server-2026.05.X35.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X35/server-2026.05.X35.jar"
+          }
+        }
+      },
+      "2026.05.X34": {
+        "class": "alpha",
+        "name": "2026.05.X34",
+        "title": "2026.05.X34",
+        "intro": "## 游戏版本: v157.4\r\n\r\n没啥更新，只是更新上游版本\r\n\r\n## What's Changed\r\n* ⬆️ v157.4 by @MinRi2 in https://github.com/TinyLake/MindustryX/pull/131\r\n\r\n\r\n**Full Changelog**: https://github.com/TinyLake/MindustryX/compare/v2026.04.X33...v2026.05.X34",
+        "time": "2026-05-05 13:26:31",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.05.X34",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X34/MindustryX-2026.05.X34-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.05.X34.loader.jar": {
+            "name": "dexed-MindustryX-2026.05.X34.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X34/dexed-MindustryX-2026.05.X34.loader.jar"
+          },
+          "MindustryX-2026.05.X34-Android.apk": {
+            "name": "MindustryX-2026.05.X34-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X34/MindustryX-2026.05.X34-Android.apk"
+          },
+          "MindustryX-2026.05.X34-Desktop.jar": {
+            "name": "MindustryX-2026.05.X34-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X34/MindustryX-2026.05.X34-Desktop.jar"
+          },
+          "server-2026.05.X34.jar": {
+            "name": "server-2026.05.X34.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.05.X34/server-2026.05.X34.jar"
+          }
+        }
+      },
+      "2026.04.X33": {
+        "class": "alpha",
+        "name": "2026.04.X33",
+        "title": "2026.04.X33",
+        "intro": "## 游戏版本: v157.3\r\n\r\n## What's Changed\r\n* ⬆️ v157.2 by @MinRi2 in https://github.com/TinyLake/MindustryX/pull/129\r\n* ⬆️ v157.3 by @MinRi2 in https://github.com/TinyLake/MindustryX/pull/130\r\n\r\n\r\n**Full Changelog**: https://github.com/TinyLake/MindustryX/compare/v2026.04.X32...v2026.04.X33",
+        "time": "2026-04-18 06:00:15",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.04.X33",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X33/MindustryX-2026.04.X33-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.04.X33.loader.jar": {
+            "name": "dexed-MindustryX-2026.04.X33.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X33/dexed-MindustryX-2026.04.X33.loader.jar"
+          },
+          "MindustryX-2026.04.X33-Android.apk": {
+            "name": "MindustryX-2026.04.X33-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X33/MindustryX-2026.04.X33-Android.apk"
+          },
+          "MindustryX-2026.04.X33-Desktop.jar": {
+            "name": "MindustryX-2026.04.X33-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X33/MindustryX-2026.04.X33-Desktop.jar"
+          },
+          "server-2026.04.X33.jar": {
+            "name": "server-2026.04.X33.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X33/server-2026.04.X33.jar"
+          }
+        }
+      },
+      "2026.04.X32": {
+        "class": "alpha",
+        "name": "2026.04.X32",
+        "title": "2026.04.X32",
+        "intro": "## 游戏版本：v157.1 (V8)\r\n\r\n## What's Changed\r\n* ⬆️ v157.1 by @MinRi2 in https://github.com/TinyLake/MindustryX/pull/128\r\n\r\n\r\n**Full Changelog**: https://github.com/TinyLake/MindustryX/compare/prerelease-2026.04.12.B447...v2026.04.X32",
+        "time": "2026-04-15 15:15:15",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.04.X32",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X32/MindustryX-2026.04.X32-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.04.X32.loader.jar": {
+            "name": "dexed-MindustryX-2026.04.X32.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X32/dexed-MindustryX-2026.04.X32.loader.jar"
+          },
+          "MindustryX-2026.04.X32-Android.apk": {
+            "name": "MindustryX-2026.04.X32-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X32/MindustryX-2026.04.X32-Android.apk"
+          },
+          "MindustryX-2026.04.X32-Desktop.jar": {
+            "name": "MindustryX-2026.04.X32-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X32/MindustryX-2026.04.X32-Desktop.jar"
+          },
+          "server-2026.04.X32.jar": {
+            "name": "server-2026.04.X32.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X32/server-2026.04.X32.jar"
+          }
+        }
+      },
+      "2026.04.X31": {
+        "class": "alpha",
+        "name": "2026.04.X31",
+        "title": "2026.04.X31",
+        "intro": "## 游戏版本：v157\r\n##  更新内容\r\n- 📝 AGENTS.md  \r\n- 🎨 克隆: no block clone  \r\n- 🎨 CustomButton: no too long  \r\n- 🎨 UnitFactoryDialog catch instead crash  \r\n- 🚑 NPE in exportMsg  \r\n- Update HEAD -> v157(17582011461f00973ed3ea81679873364d3e9b7b)  \r\n- ✨ 图像转化支持大画板  \r\n- fix: 取消无效规划时跳过而非提前退出统计 (#125)  Co-authored-by: Wind-DeterMination-backup <Wind-DeterMination-backup@users.noreply.github.com>\r\n- 💚(ci) pr检查没设置git config  \r\n- Trigger build  \r\n- ✨ 单位工厂支持朝向 / 💄 微调单位工厂ui  \r\n- ✨ 提供 Mod.mainX 约定，供适配MDTX的Mod使用  \r\n- 💚(ci) 添加PR编译",
+        "time": "2026-04-12 12:53:17",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.04.X31",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X31/MindustryX-2026.04.X31-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.04.X31.loader.jar": {
+            "name": "dexed-MindustryX-2026.04.X31.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X31/dexed-MindustryX-2026.04.X31.loader.jar"
+          },
+          "MindustryX-2026.04.X31-Android.apk": {
+            "name": "MindustryX-2026.04.X31-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X31/MindustryX-2026.04.X31-Android.apk"
+          },
+          "MindustryX-2026.04.X31-Desktop.jar": {
+            "name": "MindustryX-2026.04.X31-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X31/MindustryX-2026.04.X31-Desktop.jar"
+          },
+          "server-2026.04.X31.jar": {
+            "name": "server-2026.04.X31.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.04.X31/server-2026.04.X31.jar"
+          }
+        }
+      },
+      "2026.03.X30": {
+        "class": "alpha",
+        "name": "2026.03.X30",
+        "title": "2026.03.X30",
+        "intro": "## 游戏版本: v156.2\r\n## 更新内容\r\n- ✨ 支持向下兼容v155协议\r\n- 🚑 ReplayController 多人录制出现\"Invalid packet type\"错误\r\n- Update HEAD -> v156.2(02d07aa4f85b4318da7a50611ccfb57c3f77b1df)\r\n- 🐛(build) 去除dist中kotlin*.kotlin_module\r\n- 🐛(build) 降级KT二进制版本为 2.1\r\n- ✨(ci) 清理残留prerelease tags\r\n- 🚑 SettingsV2 #121\r\n- 🐛 规划耗材未清理\r\n- 🐛 规划耗材不显示",
+        "time": "2026-03-31 15:41:12",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.03.X30",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X30/MindustryX-2026.03.X30-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.03.X30.loader.jar": {
+            "name": "dexed-MindustryX-2026.03.X30.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X30/dexed-MindustryX-2026.03.X30.loader.jar"
+          },
+          "MindustryX-2026.03.X30-Android.apk": {
+            "name": "MindustryX-2026.03.X30-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X30/MindustryX-2026.03.X30-Android.apk"
+          },
+          "MindustryX-2026.03.X30-Desktop.jar": {
+            "name": "MindustryX-2026.03.X30-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X30/MindustryX-2026.03.X30-Desktop.jar"
+          },
+          "server-2026.03.X30.jar": {
+            "name": "server-2026.03.X30.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X30/server-2026.03.X30.jar"
+          }
+        }
+      },
+      "2026.03.X29": {
+        "class": "alpha",
+        "name": "2026.03.X29",
+        "title": "2026.03.X29",
+        "intro": "## 上游版本: v156.1\r\n上游更新亮点：\r\n\r\n* 大幅优化建筑规划渲染卡顿\r\n* 一些多人QoL（被吞并了）：  \r\n    |Ping功能 | 他人建筑规划显示 |\r\n    | - | - |\r\n    | <img width=\"675\" height=\"322\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c00ecaf9-a938-4c13-be0c-710398ca4890\" /> | <img width=\"441\" height=\"400\" alt=\"image\" src=\"https://github.com/user-attachments/assets/30b3ff20-5af9-4203-a9fe-f7587c491b10\" />|\r\n\r\n* 安全漏洞修复\r\n\r\n## 更新内容\r\n### 国际化支持(#97)\r\n对大量硬编码文本继续了国际化翻译。\r\n|设置菜单 | 快捷按钮 |\r\n| - | - |\r\n| <img width=\"987\" height=\"1299\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8db4c99d-461c-47f7-99bf-7a4e5725ae8a\" /> | <img width=\"319\" height=\"144\" alt=\"image\" src=\"https://github.com/user-attachments/assets/267a509d-b55c-4d16-afe6-cfc8355195f9\" /> |\r\n### 组合键支持(#108)\r\n新增组合键功能，可以给快捷键设置组合键了。其中默认为宽松匹配，主要有就行。精确匹配要求当前按下修饰键完全一致。\r\n<img width=\"1143\" height=\"199\" alt=\"image\" src=\"https://github.com/user-attachments/assets/289ece1c-3300-4289-a3b2-3d218d52e772\" />\r\n\r\n### 多人回放存档管理(#109)\r\n解决duo'r多人存档占用空间大，但是不便删除问题\r\n<img width=\"2560\" height=\"1380\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f3399f26-7744-4468-90b2-6aa95ed357e4\" />\r\n\r\n### 详细日记\r\n- ⬆ Kotlin 2.3.20  \r\n- Update HEAD -> v156.1(b0d2c9a9320ab6940ae6ae83cbe0ccc6017b5d87)  \r\n- 👽 MarkerType 同时发出原版标记  \r\n- 🔥 unitHitbox 与原版功能重复  \r\n- 🔥 unitBuildPlan 与原版功能重复  \r\n- 🚑 KeyBind 组合键问题  close #119\r\n- Update HEAD -> v156(1773a4d0bc0c11b8896cbed481ce82de049c95c2)  \r\n- 💚 fixup! jitPack x2  \r\n- 💚 fixup! jitPack  \r\n- 🐛 设置闪退  \r\n- 💚 fixup  \r\n- 💚 更新jitpack发布  \r\n- 🎨 SettingsV2.1  \r\n- ✨ 组合键 恢复可选精确匹配  \r\n- 🚑 组合键 修改为宽松匹配  \r\n- ✨ 多人录制 回放管理器 UI  (#109)\r\n- ✨ 设置-快捷键绑定支持组合键 (#108)\r\n- ✨ pick修复Patch污染(7da63ac504dac47a5aeaf786d5b409abd7d89543)  \r\n- 🔧 默认关闭 githubMirror  \r\n- 🐛 headless中不应该访问RenderExt  \r\n- 🚑 Loader模式，bundle初始化错误  \r\n- 🌐 优化工具箱的英文显示  \r\n- 🚑 国际化支持修复  \r\n- 🐛 fix #90  \r\n- 🐛 OverlayUI 挖孔屏吸附错误\r\n- 🌐 抽离硬编码文本并按语义重构 bundle 键（对齐 #57 风格） (#97)  ",
+        "time": "2026-03-26 14:47:09",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.03.X29",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X29/MindustryX-2026.03.X29-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.03.X29.loader.jar": {
+            "name": "dexed-MindustryX-2026.03.X29.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X29/dexed-MindustryX-2026.03.X29.loader.jar"
+          },
+          "MindustryX-2026.03.X29-Android.apk": {
+            "name": "MindustryX-2026.03.X29-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X29/MindustryX-2026.03.X29-Android.apk"
+          },
+          "MindustryX-2026.03.X29-Desktop.jar": {
+            "name": "MindustryX-2026.03.X29-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X29/MindustryX-2026.03.X29-Desktop.jar"
+          },
+          "server-2026.03.X29.jar": {
+            "name": "server-2026.03.X29.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.03.X29/server-2026.03.X29.jar"
+          }
+        }
+      },
+      "2026.02.X28": {
+        "class": "alpha",
+        "name": "2026.02.X28",
+        "title": "2026.02.X28",
+        "intro": "## 游戏版本：v155.4\r\n新后端不成熟，上游回滚到了旧后端SDL2。\r\n\r\n## 更新日记\r\n- Update HEAD -> v155.4(6c53474479fc9e11c66621bc953a800d816f3ff8)  \r\n- ✨ DebugUtil UpdateTrace界面重制  \r\n- ✨ DebugUtil 增加Logic Trace功能  \r\n- 🐛 添加面板时滑动条回滚  \r\n- 🚑 未正确doPack  \r\n- :sparkles: 路由器透视  \r\n  * 可视化限速\r\n  * 提示物品回流\r\n  - :hammer: 因空白符无法应用补丁  \r\n- 🐛 AutoUpdate 预览版会一直提示更新到正式版  \r\n- Update HEAD -> v155.3(fa13d108d9b5bfb6ad47ab6a1a0834277f807dbd)  \r\n- Update HEAD -> v155.2(24ee7a6af3291be07727e162ae2487a380bfad43)  \r\n- 🗑 AutoUpdate 移除旧Build仓库支持  ",
+        "time": "2026-02-20 05:34:53",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.02.X28",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X28/MindustryX-2026.02.X28-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.02.X28.loader.jar": {
+            "name": "dexed-MindustryX-2026.02.X28.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X28/dexed-MindustryX-2026.02.X28.loader.jar"
+          },
+          "MindustryX-2026.02.X28-Android.apk": {
+            "name": "MindustryX-2026.02.X28-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X28/MindustryX-2026.02.X28-Android.apk"
+          },
+          "MindustryX-2026.02.X28-Desktop.jar": {
+            "name": "MindustryX-2026.02.X28-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X28/MindustryX-2026.02.X28-Desktop.jar"
+          },
+          "server-2026.02.X28.jar": {
+            "name": "server-2026.02.X28.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X28/server-2026.02.X28.jar"
+          }
+        }
+      },
+      "2026.02.X27": {
+        "class": "alpha",
+        "name": "2026.02.X27",
+        "title": "2026.02.X27",
+        "intro": "## 上游版本: v155.1\r\n重要变化：Desktop渲染后端切换到SDL3，可能有渲染问题，请向上游反馈\r\n> [!IMPORTANT]\r\n> 警告：X27(155版本)上游并不稳定，上游仍在发布补丁版本，MDTX先在预览版更新，待稳定后发布正式版。\r\n\r\n## 更新日记\r\n- Update HEAD -> v155.1(43a913fa78b3b904f1b32acb8351c23aad38f9b1)  \r\n- 🚑 支持后向兼容进入v154服务器  \r\n- ✨ 支持后向兼容进入v154服务器  \r\n- 👽 支持Loader for SDL3  \r\n- Update HEAD -> v155(b663f716401a4cdcabe5e9ea500f952bb47e2402)  \r\n- 🔨 更新applyPatches脚本  \r\n- 🎨 gradle copyAndroidNatives 优化  \r\n- 🎨(build) 优化 mergedJavadoc  \r\n- 🐛 ShareFeature 在 ADK 25 中崩溃 (#92)  * Fix Android API 25 compatibility by using indexed regex groups",
+        "time": "2026-02-12 05:06:58",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.02.X27",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X27/MindustryX-2026.02.X27-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.02.X27.loader.jar": {
+            "name": "dexed-MindustryX-2026.02.X27.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X27/dexed-MindustryX-2026.02.X27.loader.jar"
+          },
+          "MindustryX-2026.02.X27-Android.apk": {
+            "name": "MindustryX-2026.02.X27-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X27/MindustryX-2026.02.X27-Android.apk"
+          },
+          "MindustryX-2026.02.X27-Desktop.jar": {
+            "name": "MindustryX-2026.02.X27-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X27/MindustryX-2026.02.X27-Desktop.jar"
+          },
+          "server-2026.02.X27.jar": {
+            "name": "server-2026.02.X27.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.02.X27/server-2026.02.X27.jar"
+          }
+        }
+      },
+      "2026.01.X26": {
+        "class": "alpha",
+        "name": "2026.01.X26",
+        "title": "2026.01.X26",
+        "intro": "## 游戏版本: v154.3 (无更新)\r\n\r\n## 更新日记\r\n\r\n### 1. 新的独立 标记与分享 面板\r\n统一整理分享功能，新增一个独立面板。\r\n基于OverlayUI，可自行添加，自定义位置\r\n<img width=\"476\" height=\"225\" alt=\"cccb30c0568638e3472edaa2ced44de0\" src=\"https://github.com/user-attachments/assets/eadc437e-0bbc-4a2d-867d-8bea66d42472\" />\r\n\r\n\r\n### 2. 数据库界面增强\r\n* 增加子分类 (Pick #11506)\r\n* 有Data Patches修改的物品将高亮显示 (Pick #11551)\r\n<img width=\"1005\" height=\"351\" alt=\"efaee3a5dd46eb076fb84c4b4438ef0c\" src=\"https://github.com/user-attachments/assets/83d9bd9a-6e67-43ce-80e4-ed8e9561f010\" />\r\n\r\n### 3. 增加RTS编队面板(#82) 感谢@MinRi2\r\nRTS编队为原版支持功能，但是只给PC提供了快捷键。\r\n\r\n本面板在原版功能基础上，增加了操作UI，可供PC/手机使用。\r\n\r\n同时增加了编队信息显示，以及编队受到攻击等增强功能\r\n<img width=\"584\" height=\"195\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2c4decad-c0f7-4664-b88f-c7d48bc42835\" />\r\n视频：https://github.com/user-attachments/assets/7c70b194-0945-4ee0-a389-de3227c1c83c\r\n\r\n### 4. 重制 多队伍资源显示 交互\r\n在UI中增加了新按钮(眼睛)，可快速删除某个队伍\r\n\r\n添加队伍按钮移动到了下方，另外制作了新的界面，方便了解全部队伍情况\r\n\r\n| UI | 选择队伍添加 |\r\n| -- | -- |\r\n| <img width=\"282\" height=\"380\" alt=\"73930963e6200dc5a7e4809a1bbafb79\" src=\"https://github.com/user-attachments/assets/950b4fa0-1f04-406f-942d-9624a6236554\" /> | <img width=\"600\" alt=\"401bc43ba527186fb1aff71837feebc6\" src=\"https://github.com/user-attachments/assets/b04f7994-25aa-4c9f-a3af-f717b03272fa\" /> |\r\n\r\n### 5. 预览版发布渠道更新\r\n预览版现在直接以pre-release模式，发布到当前仓库。滚动更新，保留3个最新版本。\r\n为与正式版更好区分，预览版版本号字母换成B (beta)，并且不在尾部添加分支名。\r\n\r\n游戏内 自动更新  已兼容，可自由切换正式版和预览版。\r\n\r\n原Builds仓库已弃用，并不再更新。\r\n\r\n### 6. UI优化 / 若干Bug修复\r\n- 🚑 SettingsV2 响应式失效  \r\n- 💄 隐藏Hud时，应该隐藏OverlayUI  \r\n- 💄 优化 逻辑辅助器/添加面板 小尺寸滚动  \r\n- 🐛 backgroundPath为空不应该使用自定义背景  \r\n- 🐛 linux下加载steam库失败\r\n  > CHANGE：不再支持addon_steam.jar启动steam版本\r\n- 🐛 竖屏使用信息中控的ui折叠  \r\n  \r\n### 完整日记\r\n- ✨ Pick #11506       \r\n- 📝 更新bundle文件  \r\n- 💄 Pick pr(#11551)  \r\n- 🚑 SettingsV2 响应式失效  \r\n- 💄 隐藏Hud时，应该隐藏OverlayUI  \r\n- 👽 StatExt 移除与上游重复内容  \r\n- 🎨 代码清理  \r\n- 🎨 移除 Vars.player 的Nullable标记  \r\n- ✨ 新的独立的 标记与分享 面板  \r\n- ✨ 整理分享功能  \r\n- 🐛 RTS选组未更新选中数量  \r\n- 💚 clearOldAssets 目标仓库错误  \r\n- ✨ 数据库DP修改提示  \r\n- 🐛 加载世界后未重载编组 / 💄编组UI自适应  \r\n- ✨ RTS编组面板 (#82)  * ✨ RTS编组面板\r\n* 🔥 去除添加的事件 / ✨ 组内单位受击反馈\r\n* 🐛 ui选中单位无反馈\r\n* 📝 翻译编组UI标题\r\n* 🐛 预防除0崩溃\r\n- 🐛 backgroundPath为空不应该使用自定义背景  \r\n- 🔧 editorBrush -> additionInventoryColumns  \r\n- 🔧 blockInventoryWidth -> additionInventoryColumns  \r\n- ✨ SettingsV2 PersistentProvider.map  \r\n- 🐛 linux下加载steam库失败  CHANGE：不再支持addon_steam.jar启动steam版本\r\n- 🐛 竖屏使用信息中控的ui折叠  \r\n- 💄 TeamsStatDisplay 微调排版  \r\n- ✨ 记录在非主线程创建UI  \r\n- ✨ 优化\"多队伍资源显示\"队伍增删  \r\n- Rename .java to .kt  \r\n- ✨ MetricCollector 添加glVersion信息  \r\n- 🚑 提交作者可能为空  \r\n- 🚧 修正发布脚本  ",
+        "time": "2026-01-15 16:00:03",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.01.X26",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.01.X26/MindustryX-2026.01.X26-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2026.01.X26.loader.jar": {
+            "name": "dexed-MindustryX-2026.01.X26.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.01.X26/dexed-MindustryX-2026.01.X26.loader.jar"
+          },
+          "MindustryX-2026.01.X26-Android.apk": {
+            "name": "MindustryX-2026.01.X26-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.01.X26/MindustryX-2026.01.X26-Android.apk"
+          },
+          "MindustryX-2026.01.X26-Desktop.jar": {
+            "name": "MindustryX-2026.01.X26-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.01.X26/MindustryX-2026.01.X26-Desktop.jar"
+          },
+          "server-2026.01.X26.jar": {
+            "name": "server-2026.01.X26.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.01.X26/server-2026.01.X26.jar"
+          }
+        }
+      },
+      "2025.12.X25": {
+        "class": "alpha",
+        "name": "2025.12.X25",
+        "title": "2025.12.X25",
+        "intro": "## 游戏版本: v154.3\r\nemm，更新\r\n\r\n## 更新日记\r\n- ✨ MetricCollector 增加更多崩溃源识别  \r\n- ✨ OverlayUI 关闭大部分Window的Resize能力 \r\n  关闭Resize后，会持续与内容大小保持一直，一些框体体验会更好\r\n  <img width=\"2560\" height=\"1390\" alt=\"d71accd1d85ab01bb7954cffbe78b538\" src=\"https://github.com/user-attachments/assets/533b7c6f-084c-4e89-b507-55f1c2a763dc\" />\r\n- 💄 建筑栏更好的省略  \r\n\r\n### 其他更新\r\n- Update HEAD -> v154.3(f64279fb759c05372ed82db6662a8adec643d891)  \r\n- 🚑 SettingsV2  \r\n- 🎨 更新一些gradle弃用问题  \r\n- ♻ 整理SettingsV2  \r\n- 💚 fixup!  \r\n- 🎨 更新一些gradle弃用问题  ",
+        "time": "2025-12-27 07:26:49",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.12.X25",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X25/MindustryX-2025.12.X25-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.12.X25.loader.jar": {
+            "name": "dexed-MindustryX-2025.12.X25.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X25/dexed-MindustryX-2025.12.X25.loader.jar"
+          },
+          "MindustryX-2025.12.X25-Android.apk": {
+            "name": "MindustryX-2025.12.X25-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X25/MindustryX-2025.12.X25-Android.apk"
+          },
+          "MindustryX-2025.12.X25-Desktop.jar": {
+            "name": "MindustryX-2025.12.X25-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X25/MindustryX-2025.12.X25-Desktop.jar"
+          },
+          "server-2025.12.X25.jar": {
+            "name": "server-2025.12.X25.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X25/server-2025.12.X25.jar"
+          }
+        }
+      },
+      "2025.12.X24": {
+        "class": "alpha",
+        "name": "2025.12.X24",
+        "title": "2025.12.X24",
+        "intro": "## 游戏版本 v154.2\r\n又更新了，这次Anuke提升了Mod的minVersion，老版本mod会被禁用\r\n\r\n## 更新内容\r\n- ✨ MetricCollector 添加地图相关指标  \r\n- Update HEAD -> v154.2(3d34d95c74da285d441eff1ca2bf82bbb69d18ba)  ",
+        "time": "2025-12-20 06:04:53",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.12.X24",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X24/MindustryX-2025.12.X24-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.12.X24.loader.jar": {
+            "name": "dexed-MindustryX-2025.12.X24.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X24/dexed-MindustryX-2025.12.X24.loader.jar"
+          },
+          "MindustryX-2025.12.X24-Android.apk": {
+            "name": "MindustryX-2025.12.X24-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X24/MindustryX-2025.12.X24-Android.apk"
+          },
+          "MindustryX-2025.12.X24-Desktop.jar": {
+            "name": "MindustryX-2025.12.X24-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X24/MindustryX-2025.12.X24-Desktop.jar"
+          },
+          "server-2025.12.X24.jar": {
+            "name": "server-2025.12.X24.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X24/server-2025.12.X24.jar"
+          }
+        }
+      },
+      "2025.12.X23": {
+        "class": "alpha",
+        "name": "2025.12.X23",
+        "title": "2025.12.X23",
+        "intro": "## 游戏版本 v154\r\nAnuke对音效系统进行了大改，一大堆Mod都要炸了。(谨慎使用过期Mod\r\n\r\n## 更新内容\r\n- ✨ 支持向下兼容v153协议\r\n>   向下兼容 已经是MDTX的重要特性了\r\n- Update HEAD -> v154(d1e0307d3906bb350e80d8969a2464ed0b771ffb) (#77)  \r\n- ✨ 允许持久化KeyCode.unset  \r\n- ✨ 使用本地Arc, 移除旧patchArc需求  \r\n- ✨ 重构厂允许预设rts命令  \r\n- ✨ 允许从带桥，布桥拾取物品  \r\n- 🐛 原版数据库不显示单位挖矿速率  \r\n- 🐛 Hover单位状态不实时  \r\n- ✨ MetricCollector 同一个Mod崩溃不连续上报\r\n\r\n### 其他更新\r\n- 💚 暂时不依赖上游构建  \r\n- 🐛 修复建筑栏抖动\r\n- 🐛 修复墙的颜色显示\r\n- 🎨 不再需要复制SdlApplication  \r\n- 🚑️ fixup! 编译错误  \r\n- ⚡️ 不再依赖外部仓库 Arc:freetype  \r\n- 🚑️ 修复Android构建  \r\n- 📝 Update README  \r\n- 🚧 使用本地Arc x4  \r\n- 🚧 使用本地Arc x3  \r\n- 🚧 使用本地Arc x2  \r\n- 🚧 使用本地Arc  ",
+        "time": "2025-12-17 16:46:15",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.12.X23",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X23/MindustryX-2025.12.X23-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.12.X23.loader.jar": {
+            "name": "dexed-MindustryX-2025.12.X23.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X23/dexed-MindustryX-2025.12.X23.loader.jar"
+          },
+          "MindustryX-2025.12.X23-Android.apk": {
+            "name": "MindustryX-2025.12.X23-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X23/MindustryX-2025.12.X23-Android.apk"
+          },
+          "MindustryX-2025.12.X23-Desktop.jar": {
+            "name": "MindustryX-2025.12.X23-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X23/MindustryX-2025.12.X23-Desktop.jar"
+          },
+          "server-2025.12.X23.jar": {
+            "name": "server-2025.12.X23.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.12.X23/server-2025.12.X23.jar"
+          }
+        }
+      },
+      "2025.11.X22": {
+        "class": "alpha",
+        "name": "2025.11.X22",
+        "title": "2025.11.X22",
+        "intro": "## 游戏版本：v153 (无更新)\r\n\r\n## 更新内容：\r\n进一步完善OverlayUI，窗口支持独立缩放。\r\n\r\n> X21中，核心资源显示有不少bug，已尽量修复\r\n\r\n- ✨ OverlayUI 窗口缩放  \r\n- ✨ 优化核心资源显示  \r\n- 🐛 原版逻辑插入按钮表现怪异  \r\n- 🐛 修复工具箱编辑器模式，退出会崩溃  \r\n- 🐛 解决换图时HubText不会隐藏问题  \r\n\r\n### 其他更新：\r\n- ✨ AutoUpdate 支持预览版以preRelease方式发布到主仓库  \r\n- ✨ MetricCollector 增加帧ID，用于判断崩溃时机  \r\n- 🎨 SettingsV2 UI层级化  \r\n- 🐛 建筑队伍id不显示(#73)  \r\n- 🐛 关闭 核心物品 点击  \r\n- 🐛 核心资源显示不更新  * 蓝图花费ui错位\r\n- 🗑️ 弃用CT  \r\n- 📝 更新Bundle",
+        "time": "2025-11-06 16:04:12",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.11.X22",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.11.X22/MindustryX-2025.11.X22-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.11.X22.loader.jar": {
+            "name": "dexed-MindustryX-2025.11.X22.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.11.X22/dexed-MindustryX-2025.11.X22.loader.jar"
+          },
+          "MindustryX-2025.11.X22-Android.apk": {
+            "name": "MindustryX-2025.11.X22-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.11.X22/MindustryX-2025.11.X22-Android.apk"
+          },
+          "MindustryX-2025.11.X22-Desktop.jar": {
+            "name": "MindustryX-2025.11.X22-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.11.X22/MindustryX-2025.11.X22-Desktop.jar"
+          },
+          "server-2025.11.X22.jar": {
+            "name": "server-2025.11.X22.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.11.X22/server-2025.11.X22.jar"
+          }
+        }
+      },
+      "2025.10.X21": {
+        "class": "alpha",
+        "name": "2025.10.X21",
+        "title": "2025.10.X21",
+        "intro": "## 游戏版本: v153\r\n喜报: ContentsTweaker 被Anuke合并了\r\n\r\n## 主要更新\r\n为OverlayUI增加吸附和对齐功能。并把 核心资源 与 波次信息 正式转为Window。\r\n<img width=\"940\" height=\"519\" alt=\"e577aefbf06e0310014870bbf02b0282\" src=\"https://github.com/user-attachments/assets/9839f65e-19d3-44fb-bb9c-7ba79fb44e5d\" />\r\n<img width=\"1359\" height=\"418\" alt=\"0fd1c0e8ac789dd7160192b749fa9474\" src=\"https://github.com/user-attachments/assets/19df0ad0-dbe1-4426-a38c-8d09f951af4a\" />\r\n\r\nTips: 核心资源 与 波次信息 需要自行在OverlayUI中添加\r\nPS: 忘记改Bundle了，见谅\r\n\r\n\r\n- ✨ OverlayUI 增加吸附辅助线  \r\n- ✨ OverlayUI 增加吸附系统 AdsorptionSystem  \r\n- ✨ OverlayUI 增强吸附系统，增加原版3个Hud位置吸附  \r\n- ✨ 核心资源 与 波次信息 加入OverlayUI豪华午餐  \r\n\r\n\r\n## 其他更新\r\n- Update HEAD -> v153(5ea0ebbf2a9971d609a030832e11cba8526f3afb)  \r\n- 💚 fix ci  \r\n- ✨ UI图标大全添加搜索功能(#53)\r\n- 🐛 arcSchematicCanBuild 未判定isPlaceable  \r\n- 🔥 移除 Patch 70  这个优化导致一些announce等显示在dialog后(#72)\r\n- 🐛 建筑队伍id不显示(#73)  \r\n- 🐛 OverlayUI endResize记录size可能不匹配  \r\n- 🚑️ GridTable 空元素崩溃/无法正确响应visibleChanged  \r\n- ✨ DebugUtil 增加Vars.mobile开关  ",
+        "time": "2025-10-31 14:32:35",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.10.X21",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X21/MindustryX-2025.10.X21-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.10.X21.loader.jar": {
+            "name": "dexed-MindustryX-2025.10.X21.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X21/dexed-MindustryX-2025.10.X21.loader.jar"
+          },
+          "MindustryX-2025.10.X21-Android.apk": {
+            "name": "MindustryX-2025.10.X21-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X21/MindustryX-2025.10.X21-Android.apk"
+          },
+          "MindustryX-2025.10.X21-Desktop.jar": {
+            "name": "MindustryX-2025.10.X21-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X21/MindustryX-2025.10.X21-Desktop.jar"
+          },
+          "server-2025.10.X21.jar": {
+            "name": "server-2025.10.X21.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X21/server-2025.10.X21.jar"
+          }
+        }
+      },
+      "2025.10.X20": {
+        "class": "alpha",
+        "name": "2025.10.X20",
+        "title": "2025.10.X20",
+        "intro": "## 游戏版本：v152.2(不变)\r\n## 更新内容（补丁修复）\r\n🚑️ LogicExt 错误启用contentsCompatibleMode\r\n使用MDTX开服/作为房主，会错误启用contentsCompatibleMode，导致其他玩家建筑看到air(不同步)。\r\n\r\n### 其他更新\r\n- ✨ DebugUtil 增加Vars.mobile开关  \r\n- 🐛 UnitFactoryDialog 竖屏布局异常  \r\n- ✨ exportBlockData 支持到剪切板  \r\n- ✨ 允许Loader版本不匹配，也可以使用更新功能  \r\n- 🔥 移除 Version.mdtXBuild\r\n  > Mod建议通过判断`mindustryx`Mod启用来检测MDTX。版本号可通过`VarsX.version`读取",
+        "time": "2025-10-01 14:16:58",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.10.X20",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X20/MindustryX-2025.10.X20-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.10.X20.loader.jar": {
+            "name": "dexed-MindustryX-2025.10.X20.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X20/dexed-MindustryX-2025.10.X20.loader.jar"
+          },
+          "MindustryX-2025.10.X20-Android.apk": {
+            "name": "MindustryX-2025.10.X20-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X20/MindustryX-2025.10.X20-Android.apk"
+          },
+          "MindustryX-2025.10.X20-Desktop.jar": {
+            "name": "MindustryX-2025.10.X20-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X20/MindustryX-2025.10.X20-Desktop.jar"
+          },
+          "server-2025.10.X20.jar": {
+            "name": "server-2025.10.X20.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.10.X20/server-2025.10.X20.jar"
+          }
+        }
+      },
+      "2025.09.X19": {
+        "class": "alpha",
+        "name": "2025.09.X19",
+        "title": "2025.09.X19",
+        "intro": "## 游戏版本： v152.2\r\n## 其他更新\r\n- 💚 tools 不再使用jabel  \r\n- ✨ UnitFactoryDialog 整理布局  close #70\r\n- ⚡️ BUILD 减少doPack触发次数  \r\n- ✨ AutoUpdate 支持查看发布说明  \r\n- 🎨 clean 弃用  \r\n- Update HEAD -> v152.2(acaed63)  \r\n- ✨ 支持跨版本到v151服务器  ",
+        "time": "2025-09-29 17:27:09",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.09.X19",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X19/MindustryX-2025.09.X19-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.09.X19.loader.jar": {
+            "name": "dexed-MindustryX-2025.09.X19.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X19/dexed-MindustryX-2025.09.X19.loader.jar"
+          },
+          "MindustryX-2025.09.X19-Android.apk": {
+            "name": "MindustryX-2025.09.X19-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X19/MindustryX-2025.09.X19-Android.apk"
+          },
+          "MindustryX-2025.09.X19-Desktop.jar": {
+            "name": "MindustryX-2025.09.X19-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X19/MindustryX-2025.09.X19-Desktop.jar"
+          },
+          "server-2025.09.X19.jar": {
+            "name": "server-2025.09.X19.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X19/server-2025.09.X19.jar"
+          }
+        }
+      },
+      "2025.09.X18": {
+        "class": "alpha",
+        "name": "2025.09.X18",
+        "title": "2025.09.X18",
+        "intro": "## 游戏版本： v152\r\n## 其他更新：\r\n- Update HEAD -> v152(8884aec2488f393e2fcd292162b46c37d59250a7)  \r\n- ✨ overlayUI 快捷键避免和schematicFlipX撤退  \r\n- 🐛 focusLogicController 世界外导致崩溃  \r\n- 🎨 focusLogicController 使用 blockfrag.hovered()  \r\n- 🐛 Fix #71  \r\n- 🎨 SettingsV2 微调代码  ",
+        "time": "2025-09-27 06:24:59",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.09.X18",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X18/MindustryX-2025.09.X18-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.09.X18.loader.jar": {
+            "name": "dexed-MindustryX-2025.09.X18.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X18/dexed-MindustryX-2025.09.X18.loader.jar"
+          },
+          "MindustryX-2025.09.X18-Android.apk": {
+            "name": "MindustryX-2025.09.X18-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X18/MindustryX-2025.09.X18-Android.apk"
+          },
+          "MindustryX-2025.09.X18-Desktop.jar": {
+            "name": "MindustryX-2025.09.X18-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X18/MindustryX-2025.09.X18-Desktop.jar"
+          },
+          "server-2025.09.X18.jar": {
+            "name": "server-2025.09.X18.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X18/server-2025.09.X18.jar"
+          }
+        }
+      },
+      "2025.09.X17": {
+        "class": "alpha",
+        "name": "2025.09.X17",
+        "title": "2025.09.X17",
+        "intro": "## 游戏版本: v151.1 (无更新)\r\n## 主要内容\r\n- ✨ 物流扫描更多支持  \r\n  * 核心、焚化炉\r\n  * 物品源/黑洞，液体源/黑洞\r\n  * 无人机卸货点\r\n  * 着陆台\r\n  * 各种钻头、挖墙机\r\n  * 物流扫描串联光传检测\r\n- ✨ 重制logicSupport UI  \r\n- 🚑️ ArcSpawnerShow 渲染导致OOM  \r\n- 🐛 单位范围警戒无法使用  \r\n- ⚡️ 优化GridTable  \r\n- ⚡️ 微微优化LightRender性能  \r\n\r\n### 全部更新\r\n- 🐛 属性显示 阻力错误显示成伤害  \r\n- ✨ 物流扫描更多支持*2  \r\n  * 核心、焚化炉\r\n- ✨ 物流扫描更多支持  * 物品源/黑洞，液体源/黑洞\r\n  * 无人机卸货点\r\n  * 着陆台\r\n  * 各种钻头、挖墙机\r\n  * 物流扫描串联光传检测\r\n- 🐛 doPack可能错误cache  \r\n- 🐛 颜色不跟随变量更新  \r\n- ✨ 重制logicSupport UI  \r\n- ⚡️ TeamsStatDisplay 减少内存开销  \r\n- 🚑️ ArcSpawnerShow 渲染导致OOM  \r\n- 🐛 单位范围警戒无法使用  \r\n- ⚡️ 优化GridTable  \r\n- 🚑️ fixup!  \r\n- ⚡️ 微微优化LightRender性能  ",
+        "time": "2025-09-07 11:23:28",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.09.X17",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X17/MindustryX-2025.09.X17-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.09.X17.loader.jar": {
+            "name": "dexed-MindustryX-2025.09.X17.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X17/dexed-MindustryX-2025.09.X17.loader.jar"
+          },
+          "MindustryX-2025.09.X17-Android.apk": {
+            "name": "MindustryX-2025.09.X17-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X17/MindustryX-2025.09.X17-Android.apk"
+          },
+          "MindustryX-2025.09.X17-Desktop.jar": {
+            "name": "MindustryX-2025.09.X17-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X17/MindustryX-2025.09.X17-Desktop.jar"
+          },
+          "server-2025.09.X17.jar": {
+            "name": "server-2025.09.X17.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.09.X17/server-2025.09.X17.jar"
+          }
+        }
+      },
+      "2025.08.X16": {
+        "class": "alpha",
+        "name": "2025.08.X16",
+        "title": "2025.08.X16",
+        "intro": "## 游戏版本：v151.1\r\n## 主要更新\r\n- Update HEAD -> v151.1(8613fc098c620e70cc80ec478d099c4680e014b8)\r\n\r\n### 其他内容\r\n- 🎨 简化数据库分享输出  \r\n- 🎨 clean ArcMessageDialog\r\n- 🔥 移除内置ClajMod  目前Claj生态过于混乱，不再支持\r\n- ✨ Claj 支持V2协议(删去)  V2协议也有两种不兼容的协议版本，无法支持\r\n- Revert \"🔥 移除内置ClajMod\"  This reverts commit bf37676567f9eba6c975d03d9cb8f01d65277504.\r\n- Update HEAD -> v151.1(8613fc098c620e70cc80ec478d099c4680e014b8)\r\n- update README\r\n- Update HEAD -> v151(49818085298ddbeb5d212276e5a9a69755128846)",
+        "time": "2025-08-26 16:31:13",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.08.X16",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X16/MindustryX-2025.08.X16-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.08.X16.loader.jar": {
+            "name": "dexed-MindustryX-2025.08.X16.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X16/dexed-MindustryX-2025.08.X16.loader.jar"
+          },
+          "MindustryX-2025.08.X16-Android.apk": {
+            "name": "MindustryX-2025.08.X16-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X16/MindustryX-2025.08.X16-Android.apk"
+          },
+          "MindustryX-2025.08.X16-Desktop.jar": {
+            "name": "MindustryX-2025.08.X16-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X16/MindustryX-2025.08.X16-Desktop.jar"
+          },
+          "server-2025.08.X16.jar": {
+            "name": "server-2025.08.X16.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X16/server-2025.08.X16.jar"
+          }
+        }
+      },
+      "2025.08.X15": {
+        "class": "alpha",
+        "name": "2025.08.X15",
+        "title": "2025.08.X15",
+        "intro": "## 上游版本：v150.1 (无更新)\r\n修复若干BUG可能导致客户端崩溃的BUG，提升稳定性。\r\n\r\n## 更新内容\r\n- ⚡️ OverlayUI 避免反复rebuild  \r\n- ⚡️ ReplayController 增强异常处理  \r\n- 🚑️ ArcSpawnerShow Crash `state.wave < 1`  \r\n- ✨ MetricCollector 考虑Throwable.cause  \r\n- 🚑️ Replay 播放错误  \r\n- 🚑️ NPE in PicToMindustry  PicToMindustry.rebuilt(PicToMindustry.java:97)\r\n- 🚑️ NPE in NewTransferScanMode  DirectionalUnloaderAdaptor.activeInputs(NewTransferScanMode.kt:290)\r\n- 🚑️ 换行显示Buff属性  \r\n- 📝 清理学术颜色使用 ✨ 直接更多Buff属性显示  \r\n- ✨ AdvanceBuildTool 查找目标方块  \r\n- ✨ OverlayUI 打开时自动调整窗口大小  \r\n- 🚑️ NPE deadOverlay (#66)  ",
+        "time": "2025-08-22 16:37:36",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.08.X15",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X15/MindustryX-2025.08.X15-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.08.X15.loader.jar": {
+            "name": "dexed-MindustryX-2025.08.X15.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X15/dexed-MindustryX-2025.08.X15.loader.jar"
+          },
+          "MindustryX-2025.08.X15-Android.apk": {
+            "name": "MindustryX-2025.08.X15-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X15/MindustryX-2025.08.X15-Android.apk"
+          },
+          "MindustryX-2025.08.X15-Desktop.jar": {
+            "name": "MindustryX-2025.08.X15-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X15/MindustryX-2025.08.X15-Desktop.jar"
+          },
+          "server-2025.08.X15.jar": {
+            "name": "server-2025.08.X15.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X15/server-2025.08.X15.jar"
+          }
+        }
+      },
+      "2025.08.X14": {
+        "class": "alpha",
+        "name": "2025.08.X14",
+        "title": "2025.08.X14",
+        "intro": "## 上游版本：v150.1 (无更新)\r\n之前版本MDTX服务端存在一个安全BUG，可能导致不公平游戏，建议立刻更新X14\r\n\r\n## 主要更新：\r\n- ✨ AutoUpdate 自动清理历史下载\r\n- ✨ 再次重构NewTransferScanMode  支持装甲带；修复卸载器；增加递归限制；更好的连接器实现\r\n- ✨ 进一步简化 AdvanceBuildTool\r\n- ✨ 地形蓝图 支持字符块复制  \r\n- ⚡️ 给circleVertices增加上限  may fix #61\r\n- ✨ Pick上游更新  新特性\r\n  * RTS，支持框选工厂(范围内无单位)\r\n  * 编辑器，能够正确undo有状态地板\r\n  * 编辑器，支持Fill放置悬崖\r\n  * 支持将冷却液作为Overlay放置\r\n  * RTS，死亡状态依然可以选择单位\r\n  * 蓝图，内部增加映射关系存储\r\n  * 容器/仓库会定期同步\r\n  * 若干Bug修复\r\n- 🔥 commandLogicAI  \r\n- ✨ 重制 ARC-中央监控室\r\n- ✨ 弹窗警告Java8弃用\r\n- ✨ X.func.FuncX.exportBlockData()\r\n- 🐛 interactable 不应该判断 accessibleRead  \r\n- 🚑️ Fix #62  \r\n- 🐛 fix #59  \r\n- 🐛 fix #60\r\n- 🐛 hubText不会消失\r\n- 🐛 修复一些异步UI创建\r\n- 🐛 服务器信息板消失\r\n- 🐛 物品配置栏设置失效  * 调整设置名，添加介绍\r\n\r\n## 其他更新\r\n- ⏪️ Revert \"允许发布Zip的Mod到steam\"  \r\n- 🐛 蓝图分享无法接收  \r\n- 🎨 清理UIExt  \r\n- 兼容ios  \r\n- fixup!  \r\n- ✨ 允许发布Zip的Mod到steam(WIP)  \r\n- �□ 显性 AutoUpdate.initUI()  \r\n- ✨ X.func.FuncX.exportBlockData()  \r\n- Revert \"🔥 unitTargetType\" \r\n- 🎨 创世神 加入V2设置菜单  \r\n- 🐛 蓝图分享 未添加翻译  \r\n- 🔥 unitTargetType  \r\n- 🎨 clean unused  \r\n- 📝 更新翻译  ",
+        "time": "2025-08-16 17:21:39",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.08.X14",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X14/MindustryX-2025.08.X14-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.08.X14.loader.jar": {
+            "name": "dexed-MindustryX-2025.08.X14.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X14/dexed-MindustryX-2025.08.X14.loader.jar"
+          },
+          "MindustryX-2025.08.X14-Android.apk": {
+            "name": "MindustryX-2025.08.X14-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X14/MindustryX-2025.08.X14-Android.apk"
+          },
+          "MindustryX-2025.08.X14-Desktop.jar": {
+            "name": "MindustryX-2025.08.X14-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X14/MindustryX-2025.08.X14-Desktop.jar"
+          },
+          "server-2025.08.X14.jar": {
+            "name": "server-2025.08.X14.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.08.X14/server-2025.08.X14.jar"
+          }
+        }
+      },
+      "2025.07.X13": {
+        "class": "alpha",
+        "name": "2025.07.X13",
+        "title": "2025.07.X13",
+        "intro": "## 游戏版本：v150.1\r\n## 主要更新\r\n- 🍱 更新MDTX翻译\r\n- 🚑️ OverlayUI 遮挡内容点击\r\n- 🐛 修复提交页面崩溃 (#56) * 手动脱糖java.time * null排序\r\n- 📝 AutoUpdate 修改预览版说明\r\n- ✨ OverlayUI 添加Tips\r\n- 🍱 Update recommendMods.json\r\n- Update HEAD -> v150.1(732b7624e8f435ccf3caa46104854c07d2674df7)\r\n- 🐛 Loader阶段 自动更新功能\r\n- 🔥 移除内置ClajMod\r\n- 🐛 物流显示 驱动器\r\n- 🐛 显示区块名字 按钮消失\r\n- ✨ OverlayUI 增加内容框范围显示；优化拖动\r\n\r\n**Full Changelog**: https://github.com/TinyLake/MindustryX/compare/v2025.07.X12...v2025.07.X13",
+        "time": "2025-07-26 06:30:46",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.07.X13",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X13/MindustryX-2025.07.X13-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.07.X13.loader.jar": {
+            "name": "dexed-MindustryX-2025.07.X13.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X13/dexed-MindustryX-2025.07.X13.loader.jar"
+          },
+          "MindustryX-2025.07.X13-Android.apk": {
+            "name": "MindustryX-2025.07.X13-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X13/MindustryX-2025.07.X13-Android.apk"
+          },
+          "MindustryX-2025.07.X13-Desktop.jar": {
+            "name": "MindustryX-2025.07.X13-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X13/MindustryX-2025.07.X13-Desktop.jar"
+          },
+          "server-2025.07.X13.jar": {
+            "name": "server-2025.07.X13.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X13/server-2025.07.X13.jar"
+          }
+        }
+      },
+      "2025.07.X12": {
+        "class": "alpha",
+        "name": "2025.07.X12",
+        "title": "2025.07.X12",
+        "intro": "## 游戏版本: V150\r\n## 主要更新\r\n- Update HEAD -> v150(2ef96a21fbe9b7dcc6afbc42945b7e8a983c3198)\r\n- ✨ 补充死星激光小闪电数据库信息\r\n- ✨ 重制物流扫描，支持液体啦  \r\n  <img width=\"691\" height=\"438\" alt=\"image\" src=\"https://github.com/user-attachments/assets/939e7f47-b8d1-4b78-9f74-30c78b5149c3\" />\r\n\r\n- ✨ OverlayUI 类GameBar的Overlay组件系统\r\n\r\n  | 手机竖屏示例 | PC横屏示例 |\r\n  | --- | --- |\r\n  | ![图像A](https://github.com/user-attachments/assets/98852be1-4900-4ba1-a996-79ad9fbee9b1) | ![图像B](https://github.com/user-attachments/assets/f0a74dc8-7b32-4a9d-950e-21a0bd9dc58e) |\r\n\r\n- ✨ 新增更新日记显示/Commits列表 (#48)  \r\n- 🚑️ 录制系统 报错\r\n- 🐛 标记菜单 轮盘不跟随UI缩放\r\n- 🐛 蓝图自动打标，会重复添加\r\n- ✨ LogicExt.noUpdatePlayerMovement\r\n\r\n\r\n### 全部更新\r\n- 🎨 翻译清理  \r\n- 📝 翻译调整\r\n- ✨ 补充死星激光小闪电数据库信息\r\n- 🐛 单位工厂设置位置崩溃\r\n- 🚑️ AutoUpdate 不应该在服务端运行\r\n- ⏪️ showFloatSettingsPanel 手动关闭按钮\r\n- 🐛 物流扫描 修正接收驱动器/单位工厂等\r\n- 🐛 物流扫描 修正卸载器/塑钢带/导管桥行为\r\n- ✨ 物流扫描 新增支持 泵/卸载器/连接器\r\n- ✨ showFloatSettingsPanel 自动关闭\r\n- 🐛 GridTable 列数计算有误\r\n- ✨ 物流扫描 新增支持 泵/卸载器/连接器\r\n- ✨ 重制物流扫描，支持液体啦\r\n- 🔥 清理多余的 StatExt\r\n- 🚸 put UI.showInfoXXX into hudGroup\r\n- 🐛 手机端更新页面超出屏外\r\n- 🐛 单位工厂buff时间单位错误 紫菜!\r\n- 🚸 Window 标题开启ellipsis\r\n- ⚡️ 优化TextField绑定\r\n- ✨ overlayUI 优化开关显示\r\n- 🐛 overlayUI 快捷键\r\n- ✨ 优化Window初始化尺寸计算方式, 增加辅助缩放按钮\r\n- 🎨 调整快捷按钮排序\r\n- ✨ 扫描模式增加距离显示\r\n- ✨ 增加Window.availability，部分面板仅游戏内可用\r\n- ✨ 迁移快捷工具到OverlayUI\r\n- 🚑️ OverlayUI 添加/关闭面板\r\n- 🚑️ OverlayUI 添加/关闭面板\r\n- ✨ OverlayUI 对接Settings和DebugUtil\r\n- ✨ OverlayUI 类GameBar的Overlay组件系统\r\n- ✨ 新增更新日记显示/Commits列表 (#48)  \r\n  * ✨ 新增Commits查看器\r\n  * ✨ CommitsTable in ModsDialog\r\n- 🔥 撤回 Fixed #10915\r\n- 🚑️ RTS替换 修改isCommandable可能导致崩溃\r\n- ✨ 增加设置 commandLogicAI 开关覆盖控制逻辑单位\r\n- Backport bugfixs from BE to v149 (#47)  * Pick from commits 2025/5/1 22:27 to 2025/6/1 23:46.\r\n- ⚡️ v146兼容 懒加载数据包映射\r\n- Update README.md  [skip ci]\r\n- 🚑️ 录制系统 错误的递归调用\r\n- 🚑️ 自定义首页背景 导致图集错乱\r\n- ⚡️ 录制系统 整理优化\r\n- 🚑️ 录制系统 报错\r\n- 🐛 标记菜单 轮盘不跟随UI缩放\r\n- 🐛 蓝图自动打标，会重复添加\r\n- 🐛 隐藏单位时依然显示单位跳字\r\n- 🎨 LightRenderer与原版对齐，减少patch大小\r\n- 🐛 图片转换器无法选择图片  Signed-off-by: MinRi2 <minri2@qq.com>\r\n- 🐛 炮台未显示减幅的子弹范围  Signed-off-by: MinRi2 <minri2@qq.com>\r\n- 💄 单位工厂UI调整 1. 取消隐藏方块装载 2. buff与载荷高度调整  Signed-off-by: MinRi2 <minri2@qq.com>\r\n- 🔥 清理过期的学术设置\r\n- 🎨 AuxiliaryTools 使用原版BuilderAI和RepairAI\r\n- 🎨 减少修改InputHandler, 将相关逻辑移动到 ArcOld.updatePlayer\r\n- 🐛 E星加水 放置时速率提示不正确  > 为什么S是平方，E不是呀",
+        "time": "2025-07-24 12:38:43",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.07.X12",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X12/MindustryX-2025.07.X12-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.07.X12.loader.jar": {
+            "name": "dexed-MindustryX-2025.07.X12.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X12/dexed-MindustryX-2025.07.X12.loader.jar"
+          },
+          "MindustryX-2025.07.X12-Android.apk": {
+            "name": "MindustryX-2025.07.X12-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X12/MindustryX-2025.07.X12-Android.apk"
+          },
+          "MindustryX-2025.07.X12-Desktop.jar": {
+            "name": "MindustryX-2025.07.X12-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X12/MindustryX-2025.07.X12-Desktop.jar"
+          },
+          "server-2025.07.X12.jar": {
+            "name": "server-2025.07.X12.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X12/server-2025.07.X12.jar"
+          }
+        }
+      },
+      "2025.07.X11": {
+        "class": "alpha",
+        "name": "2025.07.X11",
+        "title": "2025.07.X11",
+        "intro": "## 主要更新\r\n- ✨ 匿名信息采集功能(含崩溃日记上报)\r\n- ✨ 更新整理所有MDTX设置为V2设置项\r\n  > 完成全量迁移了，V2设置可以搜索；右边有改动标识\r\n- ✨ 在首页添加MDTX联系方式\r\n- 🐛 更新SDLApplication，能够Fallback到GL2 #43 \r\n- ✨ 增加 物品库存/单位数量 快速标记\r\n- ✨ 根据炮台当前弹药显示范围\r\n- 🚑️ PlanetDialog界面导致崩溃(X10增加)\r\n- 🐛 没有可用服务器时，Claj界面闪烁 \r\n- 🐛 deadOverlay可能导致崩溃 #45 \r\n- 🚑️ deadOverlay 可能触发NPE #44 \r\n- 🐛 修复物流扫描中，桥的处理\r\n- 🐛 未开启placeRangeCheck时依然显示了禁建范围\r\n- 🐛 回血跳字叠加错误\r\n- ✨ 优化逻辑辅助器设置项\r\n- 🔥 移除过期的 战役发射周期显示 功能\r\n\r\n## 次要更新\r\n- ✨ 更新整理所有MDTX设置为V2设置项\r\n  - 🐛 快捷设置 多队伍资源信息显示 无效\r\n  - 🎨 移除重复设置\r\n- 🐛 Claj管理页面无法退出 \r\n- 🚚 移动雷达设置的位置\r\n- 🚑️ 崩溃日记未成功上传\r\n  - 🐛 fixup memoryDecimal未使用\r\n- Update recommendMods.json  added goofy aghhhh recommended mods\r\n- Update assets/bundles/bundle-mdtx_en.properties (POEditor.com)",
+        "time": "2025-07-04 13:15:23",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.07.X11",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X11/MindustryX-2025.07.X11-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.07.X11.loader.jar": {
+            "name": "dexed-MindustryX-2025.07.X11.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X11/dexed-MindustryX-2025.07.X11.loader.jar"
+          },
+          "MindustryX-2025.07.X11-Android.apk": {
+            "name": "MindustryX-2025.07.X11-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X11/MindustryX-2025.07.X11-Android.apk"
+          },
+          "MindustryX-2025.07.X11-Desktop.jar": {
+            "name": "MindustryX-2025.07.X11-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X11/MindustryX-2025.07.X11-Desktop.jar"
+          },
+          "server-2025.07.X11.jar": {
+            "name": "server-2025.07.X11.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.07.X11/server-2025.07.X11.jar"
+          }
+        }
+      },
+      "2025.06.X10": {
+        "class": "alpha",
+        "name": "2025.06.X10",
+        "title": "2025.06.X10",
+        "intro": "- ✨ 整理DebugUtil, 增加DebugDialog界面  \r\n- 🐛 开启deadOverlay可能出现NPE\r\n- 🐛 天气渲染范围错误\r\n- 🐛 DamagePopup 回血颜色错误\r\n- 🚑️ deadOverlay不能复制蓝图\r\n- ✨ 修复右下角Hover信息闪烁问题\r\n- 🐛 PingService 并发情况下可能一直触发invalid\r\n- ⚡️ AutoUpdate longer timeout\r\n- ✨ RTS抢兵提示\r\n- ✨ 更好的悬崖渲染和游戏内放置\r\n- 🐛 创世神影响一些特殊方块配置\r\n- 👽️ 移除重复的选框大小显示\r\n- 🐛 (工具箱)暂停建筑时，点击瞬间完成会卡死\r\n- 🐛 版本标识无法正确发送\r\n  > serverPacketReliable目前必须在confirm后才能发送\r\n- 🐛 删除一些多余的plans.remove。\r\n  * 修复地形蓝图放置复杂地形。\r\n  * 修复服务器内放置地板可能丢失\r\n### 次要更新内容\r\n- 🚚 新包 mindustryX.features.ui.comp\r\n- 🎨 NewToolTable 重命名匿名子类OldCustomButtonSettings\r\n- 🎨 将更多设置迁移到SettingV2\r\n- 🎨 将设置从SettingV2移动到VarsX中\r\n- 🎨 将ArcRadar和OreAdsorption移出patch\r\n- 🎨 更换PVP聊天队伍显示图标\r\n- ⚡️ 优化编译脚本",
+        "time": "2025-06-15 16:19:56",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.06.X10",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.06.X10/MindustryX-2025.06.X10-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.06.X10.loader.jar": {
+            "name": "dexed-MindustryX-2025.06.X10.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.06.X10/dexed-MindustryX-2025.06.X10.loader.jar"
+          },
+          "MindustryX-2025.06.X10-Android.apk": {
+            "name": "MindustryX-2025.06.X10-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.06.X10/MindustryX-2025.06.X10-Android.apk"
+          },
+          "MindustryX-2025.06.X10-Desktop.jar": {
+            "name": "MindustryX-2025.06.X10-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.06.X10/MindustryX-2025.06.X10-Desktop.jar"
+          },
+          "server-2025.06.X10.jar": {
+            "name": "server-2025.06.X10.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.06.X10/server-2025.06.X10.jar"
+          }
+        }
+      },
+      "2025.05.X9": {
+        "class": "alpha",
+        "name": "2025.05.X9",
+        "title": "2025.05.X9",
+        "intro": "## Hotfix\r\n* 🚑️ (雷达模式) NPE Player.unit()\r\n* 🚑️ (C) 子弹显示条件写反\r\n* 🚑️ (伤害跳字) NPE region\r\n* 🐛 unitHide 和 unitHideMinHealth 应该是或关系\r\n## 其他更新\r\n* ✨ 分离扫描模式和出生点信息显示\r\n* 🎨 整理伤害跳字\r\n*⚡️ colorizeContent优化，使用mapColor\r\n> getPixmap已经弃用，不允许使用",
+        "time": "2025-05-12 15:34:27",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.05.X9",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X9/MindustryX-2025.05.X9-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.05.X9.loader.jar": {
+            "name": "dexed-MindustryX-2025.05.X9.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X9/dexed-MindustryX-2025.05.X9.loader.jar"
+          },
+          "MindustryX-2025.05.X9-Android.apk": {
+            "name": "MindustryX-2025.05.X9-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X9/MindustryX-2025.05.X9-Android.apk"
+          },
+          "MindustryX-2025.05.X9-Desktop.jar": {
+            "name": "MindustryX-2025.05.X9-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X9/MindustryX-2025.05.X9-Desktop.jar"
+          },
+          "server-2025.05.X9.jar": {
+            "name": "server-2025.05.X9.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X9/server-2025.05.X9.jar"
+          }
+        }
+      },
+      "2025.05.X8": {
+        "class": "alpha",
+        "name": "2025.05.X8",
+        "title": "2025.05.X8",
+        "intro": "## Hotfix\r\n* 🚑️ (C/S 存档) ClassCastException: class mindustry.gen.Bullet cannot be cast to class mindustry.gen.Unit\r\n- 🚑️ 修复录制系统导致崩溃\r\n- 🚑️ 打开波次界面崩溃\r\n## 当前版本已知BUG\r\n已在测试版修复，预计明天发布新版本\r\n- 雷达会在某些情况触发NPE崩溃\r\n* 子弹显示有问题\r\n* 伤害跳字会导致NPE崩溃\r\n## 其他更新\r\n- 🐛 逻辑绘图不显示 #37\r\n- 🐛 更具体的check，避免把开放环境识别为steam端\r\n- ⚡️ 实体渲染相关转成V2设置\r\n  ![f293c13fd4d08eb75e869f6f5631d4dd](https://github.com/user-attachments/assets/a4550054-7d1d-4724-83f0-0275fc4ed9f7)\r\n",
+        "time": "2025-05-11 08:56:39",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.05.X8",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X8/MindustryX-2025.05.X8-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.05.X8.loader.jar": {
+            "name": "dexed-MindustryX-2025.05.X8.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X8/dexed-MindustryX-2025.05.X8.loader.jar"
+          },
+          "MindustryX-2025.05.X8-Android.apk": {
+            "name": "MindustryX-2025.05.X8-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X8/MindustryX-2025.05.X8-Android.apk"
+          },
+          "MindustryX-2025.05.X8-Desktop.jar": {
+            "name": "MindustryX-2025.05.X8-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X8/MindustryX-2025.05.X8-Desktop.jar"
+          },
+          "server-2025.05.X8.jar": {
+            "name": "server-2025.05.X8.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X8/server-2025.05.X8.jar"
+          }
+        }
+      },
+      "2025.05.X6": {
+        "class": "alpha",
+        "name": "2025.05.X6",
+        "title": "2025.05.X6",
+        "intro": "- 🐛 fix #41\r\n- 🚑️ 安卓最低版本 4.0(14) -> 5.0(21)\r\n- ✨ AutoUpdate 支持Android一键更新\r\n- 🐛 负载预览显示 修复可以拾取其他队伍建筑内的负载\r\n- 🔧 提高视距上限到800%\r\n- 🐛 快捷导入逻辑代码，在多人模式不同步\r\n- ✨ 波次列表增加“加载更多”按钮\r\n  - 🐛 修复波次列表不能同步波次更新\r\n  - 🎨 整理 波次列表 和 ArcWaveSpawner 实现\r\n- 🐛 核心资源显示，总开关无效\r\n- ✨ 增加电力信息\"标记\"分享\r\n- 🚑️ Mod模式正确注入自动更新\r\n- ✨ mod版本不匹配时，依然启动自动更新功能。\r\n- ✨ 逻辑辅助器增强 (#40)\r\n  * 💄抽离逻辑辅助器到单独文件\r\n  * ✨ 新增变量更动闪烁\r\n  * 💄 调整Jump样式，添加跳转强调\r\n  * 💄 逻辑辅助器按钮调整\r\n  * 💄 添加常量表\r\n  * ✨ 添加失效链接显示,清除链接建筑时更新逻辑代码\r\n- ⚡️ 使用sprites-override的方式修改贴图\r\n- ✨ 核心单位建筑减伤不再自动攻击 (#38)\r\n- 📝 更新Readme与 X-logo (#39)\r\n- ⬆️ gradle & android\r\n",
+        "time": "2025-05-08 14:03:21",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.05.X6",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X6/MindustryX-2025.05.X6-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.05.X6.loader.jar": {
+            "name": "dexed-MindustryX-2025.05.X6.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X6/dexed-MindustryX-2025.05.X6.loader.jar"
+          },
+          "MindustryX-2025.05.X6-Android.apk": {
+            "name": "MindustryX-2025.05.X6-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X6/MindustryX-2025.05.X6-Android.apk"
+          },
+          "MindustryX-2025.05.X6-Desktop.jar": {
+            "name": "MindustryX-2025.05.X6-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X6/MindustryX-2025.05.X6-Desktop.jar"
+          },
+          "server-2025.05.X6.jar": {
+            "name": "server-2025.05.X6.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X6/server-2025.05.X6.jar"
+          }
+        }
+      },
+      "2025.05.X5": {
+        "class": "alpha",
+        "name": "2025.05.X5",
+        "title": "2025.05.X5",
+        "intro": "- 同步上游版本v149\r\n- ✨ 通过弹窗实现快捷设置菜单\r\n![image](https://github.com/user-attachments/assets/57ec459e-4f27-430d-885f-aa513807a0b8)\r\n- ✨ 迁移NewToolTable，remove HudSettingsTable\r\n- 🔥 remove SettingsV2.SettingDialog\r\n- 🐛 AutoUpdate fetchSuccess未切换线程\r\n- ✨ 快速设置中的自定义快捷指令，并加入V2设置菜单。\r\n- 🏗️ 重构SettingsV2.PersistentProvider\r\n- ✨ 整理工具箱，重新实现克隆功能\r\n- ✨ ContentSelectDialog 支持键盘操作\r\n- 🐛 fix #37\r\n- ✨ 分离v146兼容与contents兼容，支持进入v147版本\r\n\r\n",
+        "time": "2025-05-01 14:11:56",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.05.X5",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X5/MindustryX-2025.05.X5-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.05.X5.loader.jar": {
+            "name": "dexed-MindustryX-2025.05.X5.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X5/dexed-MindustryX-2025.05.X5.loader.jar"
+          },
+          "MindustryX-2025.05.X5-Android.apk": {
+            "name": "MindustryX-2025.05.X5-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X5/MindustryX-2025.05.X5-Android.apk"
+          },
+          "MindustryX-2025.05.X5-Desktop.jar": {
+            "name": "MindustryX-2025.05.X5-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X5/MindustryX-2025.05.X5-Desktop.jar"
+          },
+          "server-2025.05.X5.jar": {
+            "name": "server-2025.05.X5.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.05.X5/server-2025.05.X5.jar"
+          }
+        }
+      },
+      "2025.04.X4": {
+        "class": "alpha",
+        "name": "2025.04.X4",
+        "title": "2025.04.X4",
+        "intro": "- 更新上游版本 v148(ab0a47a837628f8bb70802fd7ef6b581005e5113)\r\n- 🚑️ GridTable NPE\r\n- 💄 新波次显示：优化波次数换行问题\r\n- 🐛 关闭子弹显示影响驱动器工作\r\n- ✨ 优化超速区域显示裁切处理\r\n- ⚡️ GridTable 利用SnapshotSeq特性减少内存分配\r\n- 🐛 GridTable不正确处理visible变化\r\n- 🎨 重命名ContentSelectDialog，移除BlockSelectDialog\r\n- ✨ 整理优化波次编辑界面\r\n- 🎨 重制ContentSelector\r\n- ✨ 允许查看其他队伍的处理器\r\n- 🚑️ fix #35",
+        "time": "2025-04-21 15:11:38",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.04.X4",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X4/MindustryX-2025.04.X4-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.04.X4.loader.jar": {
+            "name": "dexed-MindustryX-2025.04.X4.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X4/dexed-MindustryX-2025.04.X4.loader.jar"
+          },
+          "MindustryX-2025.04.X4-Android.apk": {
+            "name": "MindustryX-2025.04.X4-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X4/MindustryX-2025.04.X4-Android.apk"
+          },
+          "MindustryX-2025.04.X4-Desktop.jar": {
+            "name": "MindustryX-2025.04.X4-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X4/MindustryX-2025.04.X4-Desktop.jar"
+          },
+          "server-2025.04.X4.jar": {
+            "name": "server-2025.04.X4.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X4/server-2025.04.X4.jar"
+          }
+        }
+      },
+      "2025.04.X3": {
+        "class": "alpha",
+        "name": "2025.04.X3",
+        "title": "2025.04.X3",
+        "intro": "* 上游版本 v147.1\r\n* 🐛 fix #33\r\n* 🔥 删除\"自动关闭特效\"\r\n* ✨ 单位工厂增加滚动\r\n* 🐛 Invalid schematic: Too many blocks\r\n* ✨ 重制自动更新页面",
+        "time": "2025-04-14 13:52:36",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.04.X3",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X3/MindustryX-2025.04.X3-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.04.X3.loader.jar": {
+            "name": "dexed-MindustryX-2025.04.X3.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X3/dexed-MindustryX-2025.04.X3.loader.jar"
+          },
+          "MindustryX-2025.04.X3-Android.apk": {
+            "name": "MindustryX-2025.04.X3-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X3/MindustryX-2025.04.X3-Android.apk"
+          },
+          "MindustryX-2025.04.X3-Desktop.jar": {
+            "name": "MindustryX-2025.04.X3-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X3/MindustryX-2025.04.X3-Desktop.jar"
+          },
+          "server-2025.04.X3.jar": {
+            "name": "server-2025.04.X3.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X3/server-2025.04.X3.jar"
+          }
+        }
+      },
+      "2025.04.X2": {
+        "class": "alpha",
+        "name": "2025.04.X2",
+        "title": "2025.04.X2",
+        "intro": "* 上游版本 v147\r\n* ⚡️ 更好的\"瞬间完成\"功能\r\n* ✨ SettingsV2 重构",
+        "time": "2025-04-11 12:32:31",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2025.04.X2",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X2/MindustryX-2025.04.X2-Desktop.jar",
+        "assets": {
+          "dexed-MindustryX-2025.04.X2.loader.jar": {
+            "name": "dexed-MindustryX-2025.04.X2.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X2/dexed-MindustryX-2025.04.X2.loader.jar"
+          },
+          "MindustryX-2025.04.X2-Android.apk": {
+            "name": "MindustryX-2025.04.X2-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X2/MindustryX-2025.04.X2-Android.apk"
+          },
+          "MindustryX-2025.04.X2-Desktop.jar": {
+            "name": "MindustryX-2025.04.X2-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X2/MindustryX-2025.04.X2-Desktop.jar"
+          },
+          "server-2025.04.X2.jar": {
+            "name": "server-2025.04.X2.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2025.04.X2/server-2025.04.X2.jar"
+          }
+        }
+      }
+    },
+    "beta": {
+      "2026.11.28.B513": {
+        "class": "beta",
+        "name": "2026.11.28.B513",
+        "title": "2026.11.28.B513",
+        "intro": "",
+        "time": "2026-11-28 03:10:28",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/prerelease-2026.11.28.B513",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.28.B513/MindustryX-2026.11.28.B513-Desktop-SDL3.jar",
+        "assets": {
+          "dexed-MindustryX-2026.11.28.B513.loader.jar": {
+            "name": "dexed-MindustryX-2026.11.28.B513.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.28.B513/dexed-MindustryX-2026.11.28.B513.loader.jar"
+          },
+          "MindustryX-2026.11.28.B513-Android.apk": {
+            "name": "MindustryX-2026.11.28.B513-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.28.B513/MindustryX-2026.11.28.B513-Android.apk"
+          },
+          "MindustryX-2026.11.28.B513-Desktop-SDL3.jar": {
+            "name": "MindustryX-2026.11.28.B513-Desktop-SDL3.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.28.B513/MindustryX-2026.11.28.B513-Desktop-SDL3.jar"
+          },
+          "MindustryX-2026.11.28.B513-Desktop.jar": {
+            "name": "MindustryX-2026.11.28.B513-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.28.B513/MindustryX-2026.11.28.B513-Desktop.jar"
+          },
+          "server-2026.11.28.B513.jar": {
+            "name": "server-2026.11.28.B513.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.28.B513/server-2026.11.28.B513.jar"
+          }
+        }
+      },
+      "2026.11.19.B512": {
+        "class": "beta",
+        "name": "2026.11.19.B512",
+        "title": "2026.11.19.B512",
+        "intro": "",
+        "time": "2026-11-19 14:42:17",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/prerelease-2026.11.19.B512",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/MindustryX-2026.11.19.B512-Desktop-SDL3.jar",
+        "assets": {
+          "dexed-MindustryX-2026.11.19.B512.loader.jar": {
+            "name": "dexed-MindustryX-2026.11.19.B512.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/dexed-MindustryX-2026.11.19.B512.loader.jar"
+          },
+          "MindustryX-2026.11.19.B512-Android.apk": {
+            "name": "MindustryX-2026.11.19.B512-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/MindustryX-2026.11.19.B512-Android.apk"
+          },
+          "MindustryX-2026.11.19.B512-Desktop-SDL3.jar": {
+            "name": "MindustryX-2026.11.19.B512-Desktop-SDL3.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/MindustryX-2026.11.19.B512-Desktop-SDL3.jar"
+          },
+          "MindustryX-2026.11.19.B512-Desktop.jar": {
+            "name": "MindustryX-2026.11.19.B512-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/MindustryX-2026.11.19.B512-Desktop.jar"
+          },
+          "server-2026.11.19.B512.jar": {
+            "name": "server-2026.11.19.B512.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/server-2026.11.19.B512.jar"
+          }
+        }
+      },
+      "2026.11.19.B511": {
+        "class": "beta",
+        "name": "2026.11.19.B511",
+        "title": "2026.11.19.B511",
+        "intro": "",
+        "time": "2026-11-19 14:05:29",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/prerelease-2026.11.19.B511",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B511/MindustryX-2026.11.19.B511-Desktop-SDL3.jar",
+        "assets": {
+          "dexed-MindustryX-2026.11.19.B511.loader.jar": {
+            "name": "dexed-MindustryX-2026.11.19.B511.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B511/dexed-MindustryX-2026.11.19.B511.loader.jar"
+          },
+          "MindustryX-2026.11.19.B511-Android.apk": {
+            "name": "MindustryX-2026.11.19.B511-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B511/MindustryX-2026.11.19.B511-Android.apk"
+          },
+          "MindustryX-2026.11.19.B511-Desktop-SDL3.jar": {
+            "name": "MindustryX-2026.11.19.B511-Desktop-SDL3.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B511/MindustryX-2026.11.19.B511-Desktop-SDL3.jar"
+          },
+          "MindustryX-2026.11.19.B511-Desktop.jar": {
+            "name": "MindustryX-2026.11.19.B511-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B511/MindustryX-2026.11.19.B511-Desktop.jar"
+          },
+          "server-2026.11.19.B511.jar": {
+            "name": "server-2026.11.19.B511.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B511/server-2026.11.19.B511.jar"
+          }
+        }
+      }
+    }
+  }
+}
