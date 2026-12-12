@@ -237,5 +237,50 @@ class FetchPaginationTest(unittest.TestCase):
         self.assertEqual(seen, [1, 2])
 
 
+class HttpRetryTest(unittest.TestCase):
+    def _serve(self, responder):
+        calls = []
+
+        class Handler(BaseHTTPRequestHandler):
+            def do_GET(self):
+                calls.append(self.path)
+                status, body = responder(len(calls))
+                self.send_response(status)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+
+            def log_message(self, *args):
+                pass
+
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        return f"http://127.0.0.1:{server.server_port}", calls, server
+
+    def test_retries_truncated_body(self):
+        base, calls, server = self._serve(
+            lambda n: (200, b'{"a":1}' if n > 1 else b'{"a":'))
+        try:
+            with mock.patch.object(fr, "API_BASE", base):
+                self.assertEqual(fr.get_json(base + "/x"), {"a": 1})
+        finally:
+            server.shutdown()
+            server.server_close()
+        self.assertEqual(len(calls), 2)
+
+    def test_404_is_not_retried(self):
+        import urllib.error
+
+        base, calls, server = self._serve(lambda n: (404, b'{"message":"Not Found"}'))
+        try:
+            with self.assertRaises(urllib.error.HTTPError):
+                fr.get_json(base + "/x")
+        finally:
+            server.shutdown()
+            server.server_close()
+        self.assertEqual(len(calls), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

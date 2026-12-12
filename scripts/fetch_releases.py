@@ -40,6 +40,7 @@
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import os
 import re
@@ -47,7 +48,6 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlencode
 
@@ -125,41 +125,48 @@ def _retry_delay(exc: BaseException, attempt: int) -> float:
     return min(2 ** attempt, 30)
 
 
-def _read_url(url: str, params: dict | None = None, accept: str = "application/vnd.github+json") -> bytes:
-    """GET 一个 URL，失败按退避重试。返回响应体原始字节。"""
+def _read_once(url: str, params: dict | None, accept: str) -> bytes:
+    req = _build_request(url, params, accept)
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        return resp.read()
+
+
+def _fetch(url: str, params: dict | None = None, accept: str = "application/vnd.github+json",
+           parse=None):
+    """GET 一个 URL，把「网络失败」和「响应解析失败」都放进同一个重试循环。
+
+    截断的响应（代理/中间设备常见）会表现为 JSON 解析失败，这里也重试，
+    而不是直接把这一轮同步判死。
+    """
     last_exc: BaseException | None = None
     for attempt in range(MAX_ATTEMPTS):
         try:
-            req = _build_request(url, params, accept)
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-                return resp.read()
+            raw = _read_once(url, params, accept)
+            return parse(raw) if parse else raw
         except urllib.error.HTTPError as exc:
             last_exc = exc
-            # 404 / 401 之类的确定性错误重试也没用，直接抛
             if exc.code not in (403, 408, 429, 500, 502, 503, 504):
                 raise
-            if attempt == MAX_ATTEMPTS - 1:
-                break
-            delay = _retry_delay(exc, attempt)
-            print(f"  ! HTTP {exc.code} {url} -> {delay:.0f}s 后重试", file=sys.stderr, flush=True)
-            time.sleep(delay)
-        except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
-            # ValueError 覆盖 json 之外的 http.client.IncompleteRead 情况见下
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError) as exc:
             last_exc = exc
-            if attempt == MAX_ATTEMPTS - 1:
-                break
-            delay = _retry_delay(exc, attempt)
-            print(f"  ! {type(exc).__name__}: {exc} -> {delay:.0f}s 后重试", file=sys.stderr, flush=True)
-            time.sleep(delay)
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            last_exc = exc
+        if attempt == MAX_ATTEMPTS - 1:
+            break
+        delay = _retry_delay(last_exc, attempt)
+        print(f"  ! {type(last_exc).__name__}: {last_exc} -> {delay:.0f}s 后重试",
+              file=sys.stderr, flush=True)
+        time.sleep(delay)
     raise RuntimeError(f"请求失败（已重试 {MAX_ATTEMPTS} 次）：{url}：{last_exc}")
 
 
+def _read_url(url: str, params: dict | None = None,
+              accept: str = "application/vnd.github+json") -> bytes:
+    return _fetch(url, params, accept)
+
+
 def get_json(url: str, params: dict | None = None):
-    raw = _read_url(url, params)
-    try:
-        return json.loads(raw.decode("utf-8"))
-    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-        raise RuntimeError(f"响应不是合法 JSON：{url}：{exc}") from exc
+    return _fetch(url, params, parse=lambda raw: json.loads(raw.decode("utf-8")))
 
 
 # --------------------------------------------------------------------------
