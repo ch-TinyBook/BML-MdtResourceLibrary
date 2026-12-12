@@ -2,6 +2,37 @@
   "intro": "<img src=assets/icon.png height=\"64\"> <img src=assets/sprites-override/ui/logo.png height=\"64\">\n\n\n![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/TinyLake/MindustryX/build.yml?label=Building)  ![GitHub Release](https://img.shields.io/github/v/release/TinyLake/MindustryX?label=Latest%20Version&labelColor=blue&color=green&link=https%3A%2F%2Fgithub.com%2FTinyLake%2FMindustryX%2Freleases)  ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/TinyLake/MindustryX/total?label=Downloads)\n\n## MindustryX\n\n- 新一代Mindustry分支，目标是打造一个 **高质量、更加开放** 的第三方生态。\n- 目前MDTX生态包括：客户端功能与优化，服务端优化，API拓展。\n\n### 版本号规则\n正式版：`{month}.{code}`, `code` 是每个分支的编译序列码。例如  `2025.08.X15`\n预览版：`{date}.{code}-{branch}`，前三位是发布日期，第四位是构件号。后面是编译分支。例如`2024.05.25.238-client-wz`\n\n### 安装方式\n正式版在 [Releases](https://github.com/TinyLake/MindustryX/releases) 中下载对应平台的MDTX\n其中：\n* apk为安卓版\n* `desktop.jar`为桌面版，\n* `loader.jar`为Mod版 **[推荐]**  \n(可用原版启动，已支持pc,steam,android全平台)\n### 发布类型\n* apk为安卓版\n* jar为桌面版\n* loader.jar为Mod版 **[推荐]**  \n(可用原版启动，已支持pc,steam,android全平台)\n\n### 客户端功能\n为了减少迁移不适，客户端涵盖了 **绝大部分学术端功能** ，并进行大量整理和优化。 除此之外已有大量MDTX原创功能与性能优化。\n\n详见 [MDTX wiki](https://github.com/TinyLake/MindustryX/wiki) 或者查阅 **[Patches](./patches)**\n\n\n**Loader 需要作为mod导入游戏**\n\n### 贡献代码\n1. 初始化项目:\n    * 克隆使用 recursive 选项: `git clone --recursive https://github.com/TinyLake/MindustryX.git`\n    * 或者在项目目录执行: `git submodule update --init --depth=10`\n2. 应用 Patch 文件: 在 MDTX 根目录运行 `bash ./scripts/applyPatches.sh`\n3. 选择正确修改层:\n    * `work/`：Mindustry 上游展开源码与主要开发位置\n    * `Arc/`：Arc 上游展开源码\n    * 根目录 `src/`、`assets/`、`buildPlugins/`：MindustryX 自有源码与资源/构建逻辑\n4. 修改并提交:\n    * 改动 `work/` / `Arc/` 时，在对应目录内提交源码修改\n    * 改动根目录文件时，在根目录提交\n5. 生成 Patch 文件:\n    * 如果改动触达 `work/` 或 `Arc/`，回到根目录运行 `bash ./scripts/genPatches.sh`\n    * 如果只改根目录 `src/`、`assets/`、`buildPlugins/`、脚本或文档，则不需要单独回生 patch\n6. 在 MDTX 根目录提交生成出的 patch 或根目录改动\n\n```shell\n  git clone --recursive https://github.com/TinyLake/MindustryX.git && cd MindustryX\n  git submodule update --init --depth=10\n  bash ./scripts/applyPatches.sh\n  # Modify and commit inside work/Arc, or commit root-owned files in root\n  bash ./scripts/genPatches.sh\n  # Commit generated patches or other root changes in repository root, then push and open PR.\n```\n\n有开发能力的可私聊WZ加入开发群\n\n### MindustryX Client\n* More Api for `mods`\n* Better performance\n* Better Quality-of-Life(QoL)\n* Compatible with official client\n* More aggressive bug fixing and experience new feature.(Release more frequently than the upstream)\n\n### Version rule\nLike `2024.05.25.238-client-wz` means `{date}.{code}-{branch}`, `code` increment each ci build.\n\n### Features\nSee `./patches/`.\n\n## Contribution\n1. Run `bash ./scripts/applyPatches.sh` in repository root after submodules are ready.\n2. Make and commit source changes in `work/` / `Arc/`, or commit root-owned files in repository root.\n3. If you changed `work/` or `Arc/`, run `bash ./scripts/genPatches.sh` in repository root, then commit the regenerated patches in root.\n\n## Star History\n\n<a href=\"https://www.star-history.com/#TinyLake/MindustryX&Date\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/svg?repos=TinyLake/MindustryX&type=Date&theme=dark\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/svg?repos=TinyLake/MindustryX&type=Date\" />\n   <img alt=\"Star History Chart\" src=\"https://api.star-history.com/svg?repos=TinyLake/MindustryX&type=Date\" />\n </picture>\n</a>\n",
   "versions": {
     "alpha": {
+      "2026.12.X39": {
+        "class": "alpha",
+        "name": "2026.12.X39",
+        "title": "2026.12.X39",
+        "intro": "## 游戏版本: v160.8\r\n## 更新内容\r\n- 🍱 Update recommendMods.json (#162)  \r\n- ⬆ Update gradle/CI  \r\n- Update HEAD -> v160.8(19a0f40d44514f4802a8b79770456e7e32e34da0)  \r\n- Add Vietnamese translations (#159)\r\n- 🐛 窗口标题显示的模组总数错误  \r\n- Update HEAD -> v160.7(17012d61d9e4c3cbd9820d87e81c24495486ac53)  \r\n- Update HEAD -> v160.6(28e498f4c0b63b1eae217d8914946b03d162c1f4)  ",
+        "time": "2026-12-12 09:19:43",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/v2026.12.X39",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.12.X39/MindustryX-2026.12.X39-Desktop-SDL3.jar",
+        "assets": {
+          "dexed-MindustryX-2026.12.X39.loader.jar": {
+            "name": "dexed-MindustryX-2026.12.X39.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.12.X39/dexed-MindustryX-2026.12.X39.loader.jar"
+          },
+          "MindustryX-2026.12.X39-Android.apk": {
+            "name": "MindustryX-2026.12.X39-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.12.X39/MindustryX-2026.12.X39-Android.apk"
+          },
+          "MindustryX-2026.12.X39-Desktop-SDL3.jar": {
+            "name": "MindustryX-2026.12.X39-Desktop-SDL3.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.12.X39/MindustryX-2026.12.X39-Desktop-SDL3.jar"
+          },
+          "MindustryX-2026.12.X39-Desktop.jar": {
+            "name": "MindustryX-2026.12.X39-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.12.X39/MindustryX-2026.12.X39-Desktop.jar"
+          },
+          "server-2026.12.X39.jar": {
+            "name": "server-2026.12.X39.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/v2026.12.X39/server-2026.12.X39.jar"
+          }
+        }
+      },
       "2026.10.X38": {
         "class": "alpha",
         "name": "2026.10.X38",

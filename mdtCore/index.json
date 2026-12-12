@@ -8,8 +8,8 @@
     },
     "mindustryx.json": {
       "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/mindustryx.json",
-      "sha256": "2e5a4e2cc20ddae83c5c0fe6a46113ac041fd8e6108fd74461047600055dfe5d",
-      "size": 97880
+      "sha256": "d8cb237e896c12b09e53d8361bac7c4c4073f1ee1ac778426d3738a04a155d77",
+      "size": 99979
     },
     "origin.json": {
       "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/origin.json",
