@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "files": {
+    "mindustryarc.json": {
+      "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/mindustryarc.json",
+      "sha256": "554c722556958af0da2eb0516d947da04275d4cf65f0b71dc8b7728c4788b85e",
+      "size": 944524
+    },
+    "mindustryx.json": {
+      "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/mindustryx.json",
+      "sha256": "2e5a4e2cc20ddae83c5c0fe6a46113ac041fd8e6108fd74461047600055dfe5d",
+      "size": 97880
+    },
+    "origin.json": {
+      "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/origin.json",
+      "sha256": "51483d2bac6e71342179d31aeff6bfb0c5423aea1b557f5ac2c9c56713c3c68f",
+      "size": 297603
+    }
+  }
+}

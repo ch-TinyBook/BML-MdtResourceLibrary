@@ -47,6 +47,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlencode
@@ -127,7 +128,14 @@ def _retry_delay(exc: BaseException, attempt: int) -> float:
 
 def _read_once(url: str, params: dict | None, accept: str) -> bytes:
     req = _build_request(url, params, accept)
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+    # 本机回环地址永远不该走系统代理（Windows 的加速器会把 127.0.0.1 也代理掉，
+    # 本地测试/镜像时会直接连不上）。公网地址保持系统代理不变。
+    host = (urllib.parse.urlparse(url).hostname or "").lower()
+    if host in ("127.0.0.1", "localhost", "::1"):
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    else:
+        opener = urllib.request.build_opener()
+    with opener.open(req, timeout=TIMEOUT) as resp:
         return resp.read()
 
 

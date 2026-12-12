@@ -13,6 +13,7 @@ on:
     paths:
       - ".github/workflows/update-mdtcore.yml"
       - "scripts/fetch_releases.py"
+      - "scripts/build_index.py"
 
 # 同一时刻只允许一个同步任务，避免两次提交互相打架
 concurrency:
@@ -45,8 +46,14 @@ jobs:
         run: python scripts/fetch_releases.py
 
       # 即使上面的抓取有源失败，也把已经成功的源提交上去
+      # 索引必须跟着数据一起更新：启动器只认 raw 直链 + hash
+      - name: Build index.json
+        id: build_index
+        if: ${{ always() && steps.fetch.outcome != 'cancelled' && steps.fetch.outcome != 'skipped' }}
+        run: python scripts/build_index.py
+
       - name: Commit and push
-        if: ${{ always() && (steps.fetch.outcome == 'success' || steps.fetch.outcome == 'failure') }}
+        if: ${{ always() && steps.build_index.outcome == 'success' }}
         run: |
           set -euo pipefail
 
@@ -63,12 +70,12 @@ jobs:
             date -u +%Y-%m-%dT%H:%M:%SZ > mdtCore/.keepalive
           fi
 
-          if [ -z "$(git status --porcelain -- mdtCore)" ]; then
-            echo "mdtCore 无变化，跳过提交"
+          if [ -z "$(git status --porcelain -- mdtCore index.json)" ]; then
+            echo "mdtCore / index.json 无变化，跳过提交"
             exit 0
           fi
 
-          git add mdtCore
+          git add mdtCore index.json
           git commit -m "chore(mdtCore): 同步 releases $(date -u +%Y-%m-%dT%H:%M:%SZ)"
 
           branch="${GITHUB_REF_NAME}"

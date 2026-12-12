@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "folders": {
+    "mdtCore": {
+      "index_url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/index.json",
+      "sha256": "f82875a02ed5dec1f85cc019a1071f0d748791d2a05ea56a48822eb5350d29e8"
+    }
+  }
+}

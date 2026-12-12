@@ -44,6 +44,62 @@ GitHub Actions 每 **10 分钟**跑一次，把下面三个仓库的 releases �
 - 分类内、分类间都按 `time` 倒序，输出是**确定性**的：上游没变化时文件不会变，也就不会产生空提交。
 - 本库会保存 MindustryX 的 **beta**（BML 本地缓存为了省空间只存 alpha）；这正是镜像库的意义。
 
+## 索引（启动器用）
+
+启动器不能依赖 GitHub API（限流 / 网络），所以仓库里维护两层 `index.json`，全部走
+`raw.githubusercontent.com` 直链 + SHA-256：
+
+```text
+/
+├── index.json          # 本层：每个子文件夹 index.json 的直链 + sha256
+└── mdtCore/
+    ├── index.json      # 本层：每个数据文件的直链 + sha256 + 大小
+    ├── origin.json
+    ├── mindustryx.json
+    └── mindustryarc.json
+```
+
+`/index.json`：
+
+```json
+{
+  "version": 1,
+  "folders": {
+    "mdtCore": {
+      "index_url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/index.json",
+      "sha256": "f82875a02ed5dec1f85cc019a1071f0d748791d2a05ea56a48822eb5350d29e8"
+    }
+  }
+}
+```
+
+`/mdtCore/index.json`：
+
+```json
+{
+  "version": 1,
+  "files": {
+    "origin.json": {
+      "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/origin.json",
+      "sha256": "51483d2bac6e71342179d31aeff6bfb0c5423aea1b557f5ac2c9c56713c3c68f",
+      "size": 297603
+    }
+  }
+}
+```
+
+启动器流程：
+
+1. `GET /index.json` → 拿到 `mdtCore/index.json` 的直链和 sha256，下载后校验。
+2. `GET mdtCore/index.json` → 拿到三个数据文件的直链、sha256、大小。
+3. 按需下载数据文件并校验 sha256。
+
+索引是**确定性**的（只有 `url` / `sha256` / `size`，没有时间戳），数据不变就不会产生新提交。
+哈希算法统一为 SHA-256（小写十六进制）。
+
+> raw.githubusercontent.com 有几分钟 CDN 缓存；如果刚提交就拿索引，可能拿到上一版。
+> 校验 sha256 不一致时重试即可。
+
 ## 工作流
 
 `.github/workflows/update-mdtcore.yml`
@@ -64,6 +120,8 @@ GitHub Actions 每 **10 分钟**跑一次，把下面三个仓库的 releases �
 python scripts/fetch_releases.py            # 全量同步
 python scripts/fetch_releases.py --dry-run  # 只抓取，不落盘
 python scripts/fetch_releases.py --source origin
+python scripts/build_index.py               # 重建两层 index.json
+python scripts/build_index.py --dry-run     # 只打印根索引
 python -m unittest discover -s tests -v     # 离线单元测试
 ```
 
@@ -73,6 +131,9 @@ python -m unittest discover -s tests -v     # 离线单元测试
 | --- | --- |
 | `GITHUB_TOKEN` / `GH_TOKEN` | 认证请求；不设也能跑，但匿名限流 60 次/小时 |
 | `MDTCORE_API_BASE` | 替换 API 根地址（镜像 / 测试用），默认 `https://api.github.com` |
+| `MDTCORE_REPO` | 索引里 raw 直链的仓库，默认 `ch-TinyBook/BML-MdtResourceLibrary` |
+| `MDTCORE_BRANCH` | 索引里 raw 直链的分支，默认 `main` |
+| `MDTCORE_RAW_BASE` | 直接覆盖 raw 根地址（优先于上面两个） |
 
 ## 实现说明
 
@@ -88,3 +149,5 @@ python -m unittest discover -s tests -v     # 离线单元测试
 ## 新增一个下载源
 
 在 `scripts/fetch_releases.py` 里加一项 `SOURCES`：`key`、`repo`、`intro_url`、`classify`、`sort`；`classify` 返回 BML 那套字典即可，其余（翻页、排序、落盘、失败保护）自动复用。
+
+新源写出的 `mdtCore/<key>.json` 会被 `scripts/build_index.py` 自动收进索引，不需要手改任何 index.json。
