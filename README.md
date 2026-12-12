@@ -176,7 +176,13 @@
 
 这是 GitHub 调度器对新仓库的已知问题，不是 workflow 写错了。表现：手动 `workflow_dispatch` 正常，但 Actions 里始终没有 `event=schedule` 的运行记录。
 
-**现成方案**：仓库里已经放好可直接部署的 Cloudflare Worker（免费额度足够）：
+**国内可用、免费的首选**：Netlify 的 Scheduled Functions（跑在 Netlify 服务器上，10 分钟精度）：
+
+- 说明与步骤：[netlify/README.md](netlify/README.md)
+- 部署后 `netlify/functions/sync-core.mjs` 每 10 分钟触发 `update-mdtcore.yml`，
+  `sync-mods.mjs` 每天 20:00 UTC 触发 `update-mods.yml`
+
+**备选**：Cloudflare Worker（`cloudflare/`，需要免费 Cloudflare 账号）：
 
 ```bash
 cd cloudflare
