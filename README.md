@@ -104,7 +104,7 @@ GitHub Actions 每 **10 分钟**跑一次，把下面三个仓库的 releases �
 
 `.github/workflows/update-mdtcore.yml`
 
-- `schedule: "*/10 * * * *"` —— 每 10 分钟（GitHub cron 最小粒度 5 分钟，10 分钟受支持；高峰期可能延迟几分钟）。
+- `schedule: "*/10 * * * *"` —— 每 10 分钟（GitHub cron 最小粒度 5 分钟，10 分钟受支持；高峰期可能延迟几分钟，新建仓库的首次定时运行有时会延迟到一小时内）。
 - `workflow_dispatch` —— 也可以在 Actions 页面手动触发。
 - 推送 `main` 分支且改动到脚本/工作流本身时也会跑一次。
 - `permissions: contents: write`，用仓库自带的 `GITHUB_TOKEN` 提交，**不需要额外配置 Secret**。
