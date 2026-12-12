@@ -89,7 +89,9 @@ def _build_request(url: str, params: dict | None = None, accept: str = "applicat
         # 固定 API 版本，避免 GitHub 以后改默认行为
         "X-GitHub-Api-Version": "2022-11-28",
     }
-    if TOKEN:
+    if TOKEN and url.startswith(API_BASE):
+        # token 只发给 API；raw.githubusercontent.com 之类的直链不需要，
+        # 也不该把凭据带过去。
         headers["Authorization"] = f"Bearer {TOKEN}"
     return urllib.request.Request(url, headers=headers)
 
