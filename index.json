@@ -1,17 +1,20 @@
 {
   "version": 1,
-  "entries": {
-    "mdtCore": {
-      "type": "folder",
+  "type": "index",
+  "entries": [
+    {
+      "name": "mdtCore",
+      "type": "index",
       "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/index.json",
-      "sha256": "65ba25fdc2b9381e11130ce4f26eb224fcaa9f11813647e235e3db3b79a8c42d",
-      "size": 852
+      "sha256": "31fb9eadc67eebdb8d6460e09db17979333c9b683b3bdcc12f787c7de6837b62",
+      "size": 913
     },
-    "mdtMods": {
-      "type": "folder",
+    {
+      "name": "mdtMods",
+      "type": "index",
       "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtMods/index.json",
-      "sha256": "756ce9c732dc067bbf896b27adcba76d50d2898094ca4118926112b3e2fe807d",
-      "size": 299
+      "sha256": "0e88ffeb2174cf9897d2c25fc454068367f2d6776096741df27a0719054d6661",
+      "size": 332
     }
-  }
+  ]
 }

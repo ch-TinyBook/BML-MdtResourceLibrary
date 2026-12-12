@@ -1,11 +1,13 @@
 {
   "version": 1,
-  "entries": {
-    "mods.json": {
+  "type": "index",
+  "entries": [
+    {
+      "name": "mods.json",
       "type": "file",
       "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtMods/mods.json",
       "sha256": "ee576504e58ee7fce0ee021f02094b762fbfa17afea6b6b53152cf3f791711ab",
       "size": 134955
     }
-  }
+  ]
 }

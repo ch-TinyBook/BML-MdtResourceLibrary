@@ -20,6 +20,10 @@ def write(path, text):
         f.write(text)
 
 
+def by_name(index):
+    return {e["name"]: e for e in index["entries"]}
+
+
 class BuildIndexTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -33,42 +37,56 @@ class BuildIndexTest(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
-    def test_folder_index(self):
+    def test_folder_index_lists_files(self):
         idx = bi.build_folder_index(os.path.join(self.root, "mdtCore"), "https://raw/x/mdtCore")
-        self.assertEqual(list(idx["entries"]), ["a.json", "b.json"])
-        entry = idx["entries"]["a.json"]
+        entries = by_name(idx)
+        self.assertEqual(list(entries), ["a.json", "b.json"])
+        entry = entries["a.json"]
         self.assertEqual(entry["type"], "file")
         self.assertEqual(entry["url"], "https://raw/x/mdtCore/a.json")
         self.assertEqual(entry["size"], len('{"a": 1}\n'))
-        expected = hashlib.sha256(b'{"a": 1}\n').hexdigest()
-        self.assertEqual(entry["sha256"], expected)
+        self.assertEqual(entry["sha256"], hashlib.sha256(b'{"a": 1}\n').hexdigest())
 
     def test_data_folders_skips_hidden_and_non_json(self):
         from pathlib import Path
-        names = [p.name for p in bi.data_folders(Path(self.root))]
-        self.assertEqual(names, ["mdtCore"])
+        self.assertEqual([p.name for p in bi.data_folders(Path(self.root))], ["mdtCore"])
 
-    def test_build_writes_both_indexes_and_hash_matches_bytes(self):
+    def test_root_index_lists_index_entries(self):
         from pathlib import Path
-        base = "https://raw/x"
-        root_index, folder_indexes = bi.build(Path(self.root), base)
+        root_index, folder_indexes = bi.build(Path(self.root), "https://raw/x")
+        entry = by_name(root_index)["mdtCore"]
+        self.assertEqual(entry["type"], "index")
+        self.assertEqual(entry["url"], "https://raw/x/mdtCore/index.json")
 
-        folder_file = Path(self.root) / "mdtCore" / "index.json"
-        root_file = Path(self.root) / "index.json"
-        self.assertTrue(folder_file.exists())
-        self.assertTrue(root_file.exists())
-
-        on_disk = folder_file.read_bytes()
+        on_disk = (Path(self.root) / "mdtCore" / "index.json").read_bytes()
         self.assertEqual(on_disk, bi.json_bytes(folder_indexes["mdtCore"]))
-        folder_entry = root_index["entries"]["mdtCore"]
-        self.assertEqual(folder_entry["type"], "folder")
-        self.assertEqual(folder_entry["sha256"], hashlib.sha256(on_disk).hexdigest())
-        self.assertEqual(folder_entry["size"], len(on_disk))
-        self.assertEqual(
-            folder_entry["url"],
-            "https://raw/x/mdtCore/index.json",
-        )
+        self.assertEqual(entry["sha256"], hashlib.sha256(on_disk).hexdigest())
+        self.assertEqual(entry["size"], len(on_disk))
+
+    def test_build_writes_both_indexes(self):
+        from pathlib import Path
+        root_index, _ = bi.build(Path(self.root), "https://raw/x")
+        root_file = Path(self.root) / "index.json"
+        self.assertTrue(root_file.exists())
         self.assertEqual(json.loads(root_file.read_text(encoding="utf-8")), root_index)
+
+    def test_schema_is_uniform_at_every_level(self):
+        """根索引和文件夹索引必须是同一套 schema，启动器才能递归解析。"""
+        from pathlib import Path
+        root_index, folder_indexes = bi.build(Path(self.root), "https://raw/x", dry_run=True)
+
+        for doc in [root_index, *folder_indexes.values()]:
+            self.assertEqual(set(doc), {"version", "type", "entries"})
+            self.assertEqual(doc["type"], "index")
+
+        for entry in root_index["entries"]:
+            self.assertEqual(set(entry), {"name", "type", "url", "sha256", "size"})
+            self.assertEqual(entry["type"], "index")
+
+        for idx in folder_indexes.values():
+            for entry in idx["entries"]:
+                self.assertEqual(set(entry), {"name", "type", "url", "sha256", "size"})
+                self.assertEqual(entry["type"], "file")
 
     def test_build_is_deterministic(self):
         from pathlib import Path
@@ -80,24 +98,6 @@ class BuildIndexTest(unittest.TestCase):
             (Path(self.root) / "mdtCore" / "index.json").read_bytes()
         self.assertEqual(first, second)
 
-    def test_schema_is_uniform_at_every_level(self):
-        """根索引和文件夹索引必须是同一套 schema，启动器才能递归解析。"""
-        from pathlib import Path
-        root_index, folder_indexes = bi.build(Path(self.root), "https://raw/x", dry_run=True)
-
-        self.assertEqual(set(root_index), {"version", "entries"})
-        for idx in folder_indexes.values():
-            self.assertEqual(set(idx), {"version", "entries"})
-
-        for entry in root_index["entries"].values():
-            self.assertEqual(set(entry), {"type", "url", "sha256", "size"})
-            self.assertEqual(entry["type"], "folder")
-
-        for idx in folder_indexes.values():
-            for entry in idx["entries"].values():
-                self.assertEqual(set(entry), {"type", "url", "sha256", "size"})
-                self.assertEqual(entry["type"], "file")
-
     def test_dry_run_writes_nothing(self):
         from pathlib import Path
         bi.build(Path(self.root), "https://raw/x", dry_run=True)
@@ -108,12 +108,10 @@ class BuildIndexTest(unittest.TestCase):
         from pathlib import Path
         base = "https://raw/x"
         root_index, folder_indexes = bi.build(Path(self.root), base, dry_run=True)
-        entry = root_index["entries"]["mdtCore"]
-        self.assertEqual(
-            entry["sha256"],
-            hashlib.sha256(bi.json_bytes(folder_indexes["mdtCore"])).hexdigest(),
-        )
-        self.assertEqual(entry["size"], len(bi.json_bytes(folder_indexes["mdtCore"])))
+        entry = by_name(root_index)["mdtCore"]
+        data = bi.json_bytes(folder_indexes["mdtCore"])
+        self.assertEqual(entry["sha256"], hashlib.sha256(data).hexdigest())
+        self.assertEqual(entry["size"], len(data))
 
 
 if __name__ == "__main__":

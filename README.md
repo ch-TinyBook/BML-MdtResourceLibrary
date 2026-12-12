@@ -93,13 +93,14 @@
 启动器不能依赖 GitHub API（限流 / 网络），所以仓库里维护 `index.json`，全部走
 `raw.githubusercontent.com` 直链 + SHA-256。
 
-**每一层都是同一个 schema**，启动器用同一段递归代码就能走完：
+**每一层都是同一个 schema**，`type` 直接说明「这个 `url` 拉回来是什么」：
+`index` 就继续递归，`file` 就是数据文件。
 
 ```text
 /
-├── index.json          # entries: mdtCore / mdtMods …   (type=folder)
+├── index.json          # entries: mdtCore / mdtMods（type=index）
 ├── mdtCore/
-│   ├── index.json      # entries: origin.json …         (type=file)
+│   ├── index.json      # entries: origin.json …（type=file）
 │   ├── origin.json
 │   ├── mindustryx.json
 │   └── mindustryarc.json
@@ -113,20 +114,16 @@
 ```json
 {
   "version": 1,
-  "entries": {
-    "mdtCore": {
-      "type": "folder",
+  "type": "index",
+  "entries": [
+    {
+      "name": "mdtCore",
+      "type": "index",
       "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/index.json",
-      "sha256": "65ba25fdc2b9381e11130ce4f26eb224fcaa9f11813647e235e3db3b79a8c42d",
-      "size": 852
-    },
-    "mdtMods": {
-      "type": "folder",
-      "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtMods/index.json",
-      "sha256": "756ce9c732dc067bbf896b27adcba76d50d2898094ca4118926112b3e2fe807d",
-      "size": 299
+      "sha256": "31fb9eadc67eebdb8d6460e09db17979333c9b683b3bdcc12f787c7de6837b62",
+      "size": 913
     }
-  }
+  ]
 }
 ```
 
@@ -135,31 +132,37 @@
 ```json
 {
   "version": 1,
-  "entries": {
-    "origin.json": {
+  "type": "index",
+  "entries": [
+    {
+      "name": "origin.json",
       "type": "file",
       "url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/origin.json",
       "sha256": "51483d2bac6e71342179d31aeff6bfb0c5423aea1b557f5ac2c9c56713c3c68f",
       "size": 297603
     }
-  }
+  ]
 }
 ```
 
-启动器流程（同一段代码递归处理每一层）：
+启动器流程（一个函数递归，不需要按层级写分支）：
 
-```text
-walk(index_url):
-    data  = GET index_url; 校验 sha256
-    index = parse(data)
-    for name, entry in index["entries"]:
-        if entry["type"] == "folder":
-            walk(entry["url"])
+```python
+def walk(index_url, use):
+    raw = get(index_url)
+    index = json.loads(raw)
+    assert index["type"] == "index"
+    for e in index["entries"]:
+        body = get(e["url"])
+        assert sha256(body) == e["sha256"] and len(body) == e["size"]
+        if e["type"] == "index":
+            walk(e["url"], use)     # 拉回来还是索引 → 继续往下
         else:
-            body = GET entry["url"]; 校验 sha256 与 size
+            use(e["name"], body)    # 数据文件
 ```
 
-- `type` 只有 `folder` / `file` 两种，`url` / `sha256` / `size` 在每一层含义完全一致。
+- `type` 只有 `index` / `file`，含义就是「`url` 的内容类型」，不用猜目录还是文件。
+- 每层字段完全一致：`name` / `type` / `url` / `sha256` / `size`。
 - 索引是**确定性**的（没有时间戳），数据不变就不会产生新提交。
 - 哈希算法统一为 SHA-256（小写十六进制）。
 

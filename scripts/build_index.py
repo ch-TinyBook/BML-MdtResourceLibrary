@@ -1,42 +1,57 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""生成统一格式的 index.json，给启动器用 raw 直链 + SHA-256 逐层校验。
+"""生成统一格式的 index.json，给启动器用 raw 直链 + SHA-256 递归校验。
 
 为什么要有这层：启动器不能依赖 GitHub API（限流、被墙、匿名 60 次/小时），
 只能直接 GET raw 地址。于是把「有哪些东西、各自 hash 是多少」预先写成索引。
 
-每一层都是同一个 schema，所以启动器用同一段递归代码就能走完：
+每一层都是同一个 schema，`type` 直接说明「这个 url 拉回来是什么」：
 
     {
       "version": 1,
-      "entries": {
-        "<名字>": {
-          "type": "folder" | "file",
-          "url": "<raw 直链>",
-          "sha256": "<内容的 SHA-256>",
-          "size": <字节数>
+      "type": "index",              // 这份文档本身是索引
+      "entries": [
+        {
+          "name": "mdtCore",
+          "type": "index",          // index = 拉回来还是索引，继续递归
+          "url": ".../mdtCore/index.json",
+          "sha256": "...",
+          "size": 852
+        },
+        {
+          "name": "origin.json",
+          "type": "file",           // file = 拉回来就是数据，直接用
+          "url": ".../mdtCore/origin.json",
+          "sha256": "...",
+          "size": 297603
         }
-      }
+      ]
     }
 
     仓库根 /
-    ├── index.json          # entries: mdtCore / mdtMods …（type=folder，url 指向下一层 index.json）
+    ├── index.json          # entries: mdtCore / mdtMods（type=index）
     ├── mdtCore/
-    │   ├── index.json      # entries: origin.json / mindustryx.json / …（type=file）
+    │   ├── index.json      # entries: origin.json / mindustryx.json …（type=file）
     │   └── *.json
     └── mdtMods/
         ├── index.json
         └── mods.json
 
-启动器流程（可递归复用）：
-    index = GET 某个 index_url
-    校验 sha256
-    for name, entry in index.entries:
-        data = 按需 GET entry.url，校验 sha256
-        if entry.type == "folder": 把 data 当成新的 index 继续递归
-        else: 这就是数据文件
+启动器流程（同一个函数递归处理，不用区分层级）：
 
-索引是确定性的（只有 type / url / sha256 / size），内容不变就不产生 diff。
+    def walk(index_url):
+        raw = GET index_url
+        index = parse(raw)
+        assert index["type"] == "index"
+        for e in index["entries"]:
+            body = GET e["url"]
+            校验 sha256 与 size
+            if e["type"] == "index":
+                walk(e["url"])     # 继续递归
+            else:
+                use(e["name"], body)
+
+索引是确定性的（只有 name / type / url / sha256 / size），内容不变就不产生 diff。
 """
 
 from __future__ import annotations
@@ -87,19 +102,20 @@ def is_data_file(path: Path) -> bool:
 
 
 def build_folder_index(folder, base_url: str) -> dict:
-    """一个文件夹的 index.json：目录内每个数据文件一个 entry。"""
+    """一个文件夹的 index.json：目录内每个数据文件一个 entry（type=file）。"""
     folder = Path(folder)
-    entries = {}
+    entries = []
     for p in sorted(folder.iterdir(), key=lambda x: x.name):
         if not is_data_file(p):
             continue
-        entries[p.name] = {
+        entries.append({
+            "name": p.name,
             "type": "file",
             "url": f"{base_url}/{quote(p.name)}",
             "sha256": sha256_file(p),
             "size": p.stat().st_size,
-        }
-    return {"version": VERSION, "entries": entries}
+        })
+    return {"version": VERSION, "type": "index", "entries": entries}
 
 
 def data_folders(root: Path) -> list[Path]:
@@ -119,17 +135,18 @@ def json_bytes(data: dict) -> bytes:
 
 
 def build_root_index(folders: list[Path], base_url: str, folder_indexes: dict) -> dict:
-    """根 index.json：每个子文件夹一个 entry，指向它在下一层的 index.json。"""
-    entries = {}
+    """根 index.json：每个子文件夹一个 entry（type=index，url 指向下一层 index.json）。"""
+    entries = []
     for d in folders:
         data = json_bytes(folder_indexes[d.name])
-        entries[d.name] = {
-            "type": "folder",
+        entries.append({
+            "name": d.name,
+            "type": "index",
             "url": f"{base_url}/{quote(d.name)}/index.json",
             "sha256": hashlib.sha256(data).hexdigest(),
             "size": len(data),
-        }
-    return {"version": VERSION, "entries": entries}
+        })
+    return {"version": VERSION, "type": "index", "entries": entries}
 
 
 def write_json(path: Path, data: dict) -> None:
