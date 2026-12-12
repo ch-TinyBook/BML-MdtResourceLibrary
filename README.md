@@ -187,7 +187,12 @@ npx wrangler deploy
 
 详见 [cloudflare/README.md](cloudflare/README.md)。它会每 10 分钟触发 `update-mdtcore.yml`、每天 20:00 UTC 触发 `update-mods.yml`。
 
-不想用 Cloudflare 的话，任何支持自定义请求的定时服务（cron-job.org 等）也可以用下面的方式：
+不想用 Cloudflare 的话，任何支持自定义请求的定时服务（cron-job.org 等）也可以用下面的方式；**什么账号都不想注册**的话，用 Windows 计划任务（`tools/`，电脑开着才生效）：
+
+```powershell
+python tools\win_trigger.py --set-token
+powershell -ExecutionPolicy Bypass -File tools\install_win_task.ps1
+```
 
 ```http
 POST https://api.github.com/repos/ch-TinyBook/BML-MdtResourceLibrary/actions/workflows/update-mdtcore.yml/dispatches
