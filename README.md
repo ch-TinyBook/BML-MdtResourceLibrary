@@ -1,8 +1,14 @@
 # BML-MdtResourceLibrary
 
-[BML（BookMindustryLauncher）](https://github.com/ch-BookBanana/BookMdtLauncher) 下载页三个下载源的 **release 元数据镜像库**。
+[BML（BookMindustryLauncher）](https://github.com/ch-BookBanana/BookMdtLauncher) 用的资源镜像库：
 
-GitHub Actions 每 **10 分钟**跑一次，把下面三个仓库的 releases 抓下来、按 BML 的规则分类，写进根目录 `mdtCore/`，有变化就自动提交并推送到 `ch-TinyBook` 账号下的本仓库。
+- **`mdtCore/`** —— 下载页三个下载源的 release 元数据，每 **10 分钟**同步一次（见下表）。
+- **`mdtMods/`** —— mods 首页的 mod 索引（官方 registry 前 500），每天同步一次。
+- 两层 **`index.json`** 给启动器走 raw 直链 + SHA-256 校验，**全程不碰 GitHub API**。
+
+有变化才自动提交并推送到 `ch-TinyBook` 账号下的本仓库。
+
+### mdtCore 数据源
 
 | 来源 | 仓库 | 分类规则 | 输出 |
 | --- | --- | --- | --- |
@@ -109,6 +115,10 @@ GitHub Actions 每 **10 分钟**跑一次，把下面三个仓库的 releases �
     "mdtCore": {
       "index_url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtCore/index.json",
       "sha256": "f82875a02ed5dec1f85cc019a1071f0d748791d2a05ea56a48822eb5350d29e8"
+    },
+    "mdtMods": {
+      "index_url": "https://raw.githubusercontent.com/ch-TinyBook/BML-MdtResourceLibrary/main/mdtMods/index.json",
+      "sha256": "8b8a1bff6e6c936037a28e721f6d2d925722fe8c670b71187280a12b7f6bb6cd"
     }
   }
 }
