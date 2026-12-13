@@ -6,7 +6,7 @@
       "repo": "https://github.com/yuria-shikibe/newhorizonmod",
       "readme": "https://raw.githubusercontent.com/Yuria-Shikibe/NewHorizonMod/main/README.md",
       "version": "1.2 beta",
-      "stars": 657,
+      "stars": 658,
       "MdtModID": "new-horizon"
     },
     {
@@ -58,7 +58,7 @@
       "MdtModID": "time-control"
     },
     {
-      "name": "Saturation Firepower Mod",
+      "name": "S.F. - Tiberia'Sun",
       "repo": "https://github.com/ra2exe/saturation-firepower",
       "readme": "https://raw.githubusercontent.com/RA2EXE/Saturation-Firepower/main/README.md",
       "version": "4.0.6.3",
@@ -154,20 +154,20 @@
       "MdtModID": "prog-mats-java"
     },
     {
+      "name": "Too Many Items",
+      "repo": "https://github.com/eb-wilson/toomanyitems",
+      "readme": "https://raw.githubusercontent.com/EB-wilson/TooManyItems/master/README.md",
+      "version": "3.3",
+      "stars": 80,
+      "MdtModID": "tmi"
+    },
+    {
       "name": "Project: Restoration",
       "repo": "https://github.com/vvseangtvv/project-restoration",
       "readme": "https://raw.githubusercontent.com/VvSeanGTvV/Project-Restoration/master/README.md",
       "version": "0.5.0 Beta",
       "stars": 80,
       "MdtModID": "restored-mind"
-    },
-    {
-      "name": "Too Many Items",
-      "repo": "https://github.com/eb-wilson/toomanyitems",
-      "readme": "https://raw.githubusercontent.com/EB-wilson/TooManyItems/master/README.md",
-      "version": "3.3",
-      "stars": 79,
-      "MdtModID": "tmi"
     },
     {
       "name": "AutoDrill",
@@ -389,7 +389,7 @@
       "name": "Neon / 氖",
       "repo": "https://github.com/determination-wind/neon",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Neon/main/README.md",
-      "version": "200003",
+      "version": "200004",
       "stars": 36,
       "MdtModID": "neon"
     },
@@ -581,7 +581,7 @@
       "name": "Logic Sugar",
       "repo": "https://github.com/determination-wind/logicsugar",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.4.1",
+      "version": "6.4.2",
       "stars": 23,
       "MdtModID": "logicsugar"
     },
@@ -1058,6 +1058,14 @@
       "MdtModID": "astherive"
     },
     {
+      "name": "Your custom battleship",
+      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
+      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
+      "version": "8.4.8",
+      "stars": 12,
+      "MdtModID": "your custom battleship"
+    },
+    {
       "name": "Endfield Industry",
       "repo": "https://github.com/m1cxzfw3q/endfield_industries",
       "readme": "https://raw.githubusercontent.com/m1cxzfw3q/Endfield_Industries/master/README.md",
@@ -1128,14 +1136,6 @@
       "version": "1.0",
       "stars": 11,
       "MdtModID": "thoriumthoriumwalls"
-    },
-    {
-      "name": "Your custom battleship",
-      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
-      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
-      "version": "8.4.8",
-      "stars": 11,
-      "MdtModID": "your custom battleship"
     },
     {
       "name": "Tower Defense: Molten",
@@ -1909,7 +1909,7 @@
       "name": "NeoWex v1.0.39 T",
       "repo": "https://github.com/newxaky/neowex",
       "readme": "https://raw.githubusercontent.com/NewXaky/NeoWex/main/README.md",
-      "version": "v1.0.28",
+      "version": "v1.0.39",
       "stars": 6,
       "MdtModID": "newex"
     },
@@ -3130,6 +3130,14 @@
       "MdtModID": "factorio"
     },
     {
+      "name": "BloodBot AI",
+      "repo": "https://github.com/oscaremoran/bloodbot",
+      "readme": null,
+      "version": "0.1",
+      "stars": 3,
+      "MdtModID": "bloodbot"
+    },
+    {
       "name": "Celeste music pack",
       "repo": "https://github.com/p-enya/celeste-music-pack",
       "readme": "https://raw.githubusercontent.com/P-Enya/celeste-music-pack/main/README.md",
@@ -3381,7 +3389,7 @@
       "name": "星系Galaxy",
       "repo": "https://github.com/anstar263/galaxy",
       "readme": "https://raw.githubusercontent.com/AnStar263/Galaxy/main/README.md",
-      "version": "2.1.10",
+      "version": "2.1.11",
       "stars": 2,
       "MdtModID": "galaxy"
     },
@@ -3992,14 +4000,6 @@
       "version": "0.01",
       "stars": 2,
       "MdtModID": "copperamic"
-    },
-    {
-      "name": "HimicDustry",
-      "repo": "https://github.com/mrdoes/himicdustry",
-      "readme": "https://raw.githubusercontent.com/MrDoes/HimicDustry/main/README.md",
-      "version": "1.0",
-      "stars": 2,
-      "MdtModID": "him"
     }
   ]
 }
