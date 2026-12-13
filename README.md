@@ -87,6 +87,7 @@
 - README 直链通过 `GET /repos/{repo}/readme` 解析（自动处理 `README.md` / `README` / 默认分支）；
   已经拿到过的直接复用，日常只查新增 mod。
 - `MdtModID` 取官方索引的 `internalName`；缺失时退回仓库名小写。
+- 本索引**只用于 mods 首页列表**；启动器的搜索功能是实时查 GitHub，不经过本库。
 
 ## 索引（启动器用）
 
