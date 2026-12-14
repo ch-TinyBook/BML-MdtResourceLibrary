@@ -102,7 +102,7 @@
       "repo": "https://github.com/twcash/aquarion",
       "readme": "https://raw.githubusercontent.com/Twcash/Aquarion/main/README.md",
       "version": "4.5.1",
-      "stars": 136,
+      "stars": 135,
       "MdtModID": "aquarion"
     },
     {
@@ -389,7 +389,7 @@
       "name": "Neon / 氖",
       "repo": "https://github.com/determination-wind/neon",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Neon/main/README.md",
-      "version": "200004",
+      "version": "200005",
       "stars": 36,
       "MdtModID": "neon"
     },
@@ -522,6 +522,14 @@
       "MdtModID": "vanilla extended"
     },
     {
+      "name": "Project Reindustrialization",
+      "repo": "https://github.com/huanxefh/project-reindustrialization",
+      "readme": "https://raw.githubusercontent.com/HuanXefh/Project-Reindustrialization/main/README.md",
+      "version": "101.5.26121101",
+      "stars": 26,
+      "MdtModID": "projreind"
+    },
+    {
       "name": "Project Viscott",
       "repo": "https://github.com/teamviscott/modprojectviscott",
       "readme": "https://raw.githubusercontent.com/TeamViscott/ModProjectViscott/master/README.md",
@@ -544,14 +552,6 @@
       "version": "1.6.2.160.5",
       "stars": 25,
       "MdtModID": "dynamic-shadows"
-    },
-    {
-      "name": "Project Reindustrialization",
-      "repo": "https://github.com/huanxefh/project-reindustrialization",
-      "readme": "https://raw.githubusercontent.com/HuanXefh/Project-Reindustrialization/main/README.md",
-      "version": "101.5.26121101",
-      "stars": 25,
-      "MdtModID": "projreind"
     },
     {
       "name": "MultiCrafter",
@@ -581,7 +581,7 @@
       "name": "Logic Sugar",
       "repo": "https://github.com/determination-wind/logicsugar",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.4.2",
+      "version": "6.4.3",
       "stars": 23,
       "MdtModID": "logicsugar"
     },
@@ -1474,6 +1474,14 @@
       "MdtModID": "nh-scheme-pack"
     },
     {
+      "name": "Seam",
+      "repo": "https://github.com/stabu-dev/seam",
+      "readme": "https://raw.githubusercontent.com/stabu-dev/Seam/master/README.md",
+      "version": "1.0-beta",
+      "stars": 9,
+      "MdtModID": "seam"
+    },
+    {
       "name": "Multi Dimensional",
       "repo": "https://github.com/undefined-1026/mindustry_multidimensionalmod",
       "readme": "https://raw.githubusercontent.com/undefined-1026/Mindustry_MultiDimensionalMod/main/README.md",
@@ -1632,14 +1640,6 @@
       "version": "1.2.2",
       "stars": 8,
       "MdtModID": "nul"
-    },
-    {
-      "name": "Seam",
-      "repo": "https://github.com/stabu-dev/seam",
-      "readme": "https://raw.githubusercontent.com/stabu-dev/Seam/master/README.md",
-      "version": "1.0-beta",
-      "stars": 8,
-      "MdtModID": "seam"
     },
     {
       "name": "FICO Lib (Font Icons)",
@@ -2229,7 +2229,7 @@
       "name": "Anser",
       "repo": "https://github.com/sarakaunciv/anserserpulocheatopsimple",
       "readme": "https://raw.githubusercontent.com/Sarakaunciv/AnserSerpuloCheatOPSimple/main/README.md",
-      "version": "2.30",
+      "version": "2.31",
       "stars": 5,
       "MdtModID": "anser"
     },
@@ -2421,7 +2421,7 @@
       "name": "Mlog Dev Tools",
       "repo": "https://github.com/cardillan/mlogdevtools",
       "readme": "https://raw.githubusercontent.com/cardillan/MlogDevTools/main/README.md",
-      "version": "0.14.4",
+      "version": "0.14.5",
       "stars": 4,
       "MdtModID": "mlog-assertions-8"
     },
@@ -3389,7 +3389,7 @@
       "name": "星系Galaxy",
       "repo": "https://github.com/anstar263/galaxy",
       "readme": "https://raw.githubusercontent.com/AnStar263/Galaxy/main/README.md",
-      "version": "2.1.11",
+      "version": "2.1.12",
       "stars": 2,
       "MdtModID": "galaxy"
     },
@@ -3592,14 +3592,6 @@
       "version": "v1.1.1",
       "stars": 2,
       "MdtModID": "sanabi-ost"
-    },
-    {
-      "name": "Serpulo: Reforged",
-      "repo": "https://github.com/dovintc-off/serpulo-reforged",
-      "readme": "https://raw.githubusercontent.com/dovintc-off/Serpulo-Reforged/main/README.md",
-      "version": "0.5.5-b6",
-      "stars": 2,
-      "MdtModID": "serpulor"
     },
     {
       "name": "Mindustry achievements mod",
@@ -4000,6 +3992,14 @@
       "version": "0.01",
       "stars": 2,
       "MdtModID": "copperamic"
+    },
+    {
+      "name": "HimicDustry",
+      "repo": "https://github.com/mrdoes/himicdustry",
+      "readme": "https://raw.githubusercontent.com/MrDoes/HimicDustry/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "him"
     }
   ]
 }
