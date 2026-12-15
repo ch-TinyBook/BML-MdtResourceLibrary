@@ -6,7 +6,7 @@
       "repo": "https://github.com/yuria-shikibe/newhorizonmod",
       "readme": "https://raw.githubusercontent.com/Yuria-Shikibe/NewHorizonMod/main/README.md",
       "version": "1.2 beta",
-      "stars": 658,
+      "stars": 659,
       "MdtModID": "new-horizon"
     },
     {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/icexuegao/deepspace",
       "readme": "https://raw.githubusercontent.com/Icexuegao/DeepSpace/master/README.md",
       "version": "Alpha-7787",
-      "stars": 104,
+      "stars": 105,
       "MdtModID": "ice"
     },
     {
@@ -389,7 +389,7 @@
       "name": "Neon / 氖",
       "repo": "https://github.com/determination-wind/neon",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Neon/main/README.md",
-      "version": "200005",
+      "version": "200007",
       "stars": 36,
       "MdtModID": "neon"
     },
@@ -398,7 +398,7 @@
       "repo": "https://github.com/typicaldeveloper123/biotic-zlo",
       "readme": "https://raw.githubusercontent.com/TypicalDeveloper123/biotic-zlo/main/README.md",
       "version": "v1.4",
-      "stars": 35,
+      "stars": 36,
       "MdtModID": "corpuscles"
     },
     {
@@ -442,20 +442,20 @@
       "MdtModID": "as"
     },
     {
+      "name": "PatchEditor",
+      "repo": "https://github.com/dustdustry/patcheditor",
+      "readme": "https://raw.githubusercontent.com/Dustdustry/PatchEditor/master/README.md",
+      "version": "1.19",
+      "stars": 30,
+      "MdtModID": "patch-editor"
+    },
+    {
       "name": "Expanded Industries",
       "repo": "https://github.com/wmf-industries/expandedindustries",
       "readme": "https://raw.githubusercontent.com/WMF-Industries/ExpandedIndustries/Mods/README.md",
       "version": "1.8.9",
       "stars": 30,
       "MdtModID": "ei"
-    },
-    {
-      "name": "PatchEditor",
-      "repo": "https://github.com/dustdustry/patcheditor",
-      "readme": "https://raw.githubusercontent.com/Dustdustry/PatchEditor/master/README.md",
-      "version": "1.19",
-      "stars": 29,
-      "MdtModID": "patch-editor"
     },
     {
       "name": "ItemBridgeX",
@@ -581,7 +581,7 @@
       "name": "Logic Sugar",
       "repo": "https://github.com/determination-wind/logicsugar",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.4.3",
+      "version": "6.4.5",
       "stars": 23,
       "MdtModID": "logicsugar"
     },
@@ -722,6 +722,14 @@
       "MdtModID": "wh"
     },
     {
+      "name": "OVX Project Mod",
+      "repo": "https://github.com/ovx-modder/project-ovx-mod",
+      "readme": "https://raw.githubusercontent.com/OVX-modder/Project-OVX-MOD/main/README.md",
+      "version": "0.9",
+      "stars": 20,
+      "MdtModID": "ovx project mod"
+    },
+    {
       "name": "Virtuality",
       "repo": "https://github.com/bttodi/virtuality",
       "readme": null,
@@ -736,14 +744,6 @@
       "version": "0.10",
       "stars": 19,
       "MdtModID": "duoenhanced"
-    },
-    {
-      "name": "OVX Project Mod",
-      "repo": "https://github.com/ovx-modder/project-ovx-mod",
-      "readme": "https://raw.githubusercontent.com/OVX-modder/Project-OVX-MOD/main/README.md",
-      "version": "0.9",
-      "stars": 19,
-      "MdtModID": "ovx project mod"
     },
     {
       "name": "OP Things",
@@ -976,14 +976,6 @@
       "version": "v.0.11",
       "stars": 13,
       "MdtModID": "wastebound"
-    },
-    {
-      "name": "Meridium",
-      "repo": "https://github.com/novanox4/meridium",
-      "readme": "https://raw.githubusercontent.com/Novanox4/Meridium/main/README.md",
-      "version": "0.1",
-      "stars": 13,
-      "MdtModID": "meridium"
     },
     {
       "name": "New Console Hardline",
@@ -1330,6 +1322,14 @@
       "MdtModID": "apolon"
     },
     {
+      "name": "Project B [Alpha] V8 Port",
+      "repo": "https://github.com/plsubfarm61/project_b",
+      "readme": null,
+      "version": "0",
+      "stars": 10,
+      "MdtModID": "project-b"
+    },
+    {
       "name": "Forgotten Depths",
       "repo": "https://github.com/routerxdd/forgotten-depths",
       "readme": "https://raw.githubusercontent.com/RouterXdd/Forgotten-Depths/main/README.md",
@@ -1344,6 +1344,14 @@
       "version": "1.0",
       "stars": 10,
       "MdtModID": "mobileconsole"
+    },
+    {
+      "name": "Seam",
+      "repo": "https://github.com/stabu-dev/seam",
+      "readme": "https://raw.githubusercontent.com/stabu-dev/Seam/master/README.md",
+      "version": "1.0-beta",
+      "stars": 10,
+      "MdtModID": "seam"
     },
     {
       "name": "Spore biomethane",
@@ -1472,14 +1480,6 @@
       "version": "2.1.0",
       "stars": 9,
       "MdtModID": "nh-scheme-pack"
-    },
-    {
-      "name": "Seam",
-      "repo": "https://github.com/stabu-dev/seam",
-      "readme": "https://raw.githubusercontent.com/stabu-dev/Seam/master/README.md",
-      "version": "1.0-beta",
-      "stars": 9,
-      "MdtModID": "seam"
     },
     {
       "name": "Multi Dimensional",
@@ -1906,7 +1906,7 @@
       "MdtModID": "rusted-dunes"
     },
     {
-      "name": "NeoWex v1.0.39 T",
+      "name": "NeoWex v1.0.41 T",
       "repo": "https://github.com/newxaky/neowex",
       "readme": "https://raw.githubusercontent.com/NewXaky/NeoWex/main/README.md",
       "version": "v1.0.39",
@@ -2277,7 +2277,7 @@
       "name": "Uranium",
       "repo": "https://github.com/tirpis/uranium",
       "readme": null,
-      "version": "0.7",
+      "version": "0.8",
       "stars": 5,
       "MdtModID": "uranium"
     },
@@ -2629,7 +2629,7 @@
       "name": "oleksiy's stuff",
       "repo": "https://github.com/oleksiy1409liut/oleksiysstuff",
       "readme": "https://raw.githubusercontent.com/oleksiy1409liut/oleksiysstuff/main/README.md",
-      "version": "0.21",
+      "version": "0.22",
       "stars": 4,
       "MdtModID": "oleksiyresprites"
     },
@@ -3130,6 +3130,14 @@
       "MdtModID": "factorio"
     },
     {
+      "name": "Pollution",
+      "repo": "https://github.com/oleksiy1409liut/pollution",
+      "readme": "https://raw.githubusercontent.com/oleksiy1409liut/pollution/main/README.md",
+      "version": "1.9",
+      "stars": 3,
+      "MdtModID": "pollution"
+    },
+    {
       "name": "BloodBot AI",
       "repo": "https://github.com/oscaremoran/bloodbot",
       "readme": null,
@@ -3144,6 +3152,14 @@
       "version": "1.1.1",
       "stars": 3,
       "MdtModID": "celeste-music-pack"
+    },
+    {
+      "name": "Tuff Mod",
+      "repo": "https://github.com/pancreaticcancer731/tuff-mod",
+      "readme": "https://raw.githubusercontent.com/pancreaticcancer731/tuff-mod/main/README.md",
+      "version": "beta0.1",
+      "stars": 3,
+      "MdtModID": "tuff-mod"
     },
     {
       "name": "BEEPDUSTRY",
@@ -3168,6 +3184,14 @@
       "version": "2.0",
       "stars": 3,
       "MdtModID": "bsweedymusicpack"
+    },
+    {
+      "name": "Zytheron Technology(Java)",
+      "repo": "https://github.com/rocket550/zytheron-technology-java-",
+      "readme": "https://raw.githubusercontent.com/rocket550/Zytheron-Technology-Java/main/.github/README.md",
+      "version": "0.1.9.9",
+      "stars": 3,
+      "MdtModID": "zytheron"
     },
     {
       "name": "Total cringe",
@@ -3256,6 +3280,14 @@
       "version": "2.0",
       "stars": 3,
       "MdtModID": "ethereal-tech"
+    },
+    {
+      "name": "Force Landscape Toggle",
+      "repo": "https://github.com/vkazee/force-landscape",
+      "readme": "https://raw.githubusercontent.com/Vkazee/force-landscape/master/README.md",
+      "version": "1.1",
+      "stars": 3,
+      "MdtModID": "force-landscape-toggle"
     },
     {
       "name": "Ultimate Military Technic Mod",
@@ -3389,7 +3421,7 @@
       "name": "星系Galaxy",
       "repo": "https://github.com/anstar263/galaxy",
       "readme": "https://raw.githubusercontent.com/AnStar263/Galaxy/main/README.md",
-      "version": "2.1.12",
+      "version": "2.1.13",
       "stars": 2,
       "MdtModID": "galaxy"
     },
@@ -3725,7 +3757,7 @@
       "name": "Octopus Defence Library",
       "repo": "https://github.com/hamsterhat/oct-lib",
       "readme": "https://raw.githubusercontent.com/HamsterHat/Oct-Lib/main/README.md",
-      "version": "1.9",
+      "version": "2.0",
       "stars": 2,
       "MdtModID": "octlib"
     },
@@ -3968,38 +4000,6 @@
       "version": "1",
       "stars": 2,
       "MdtModID": "arsenal-expansion-mod"
-    },
-    {
-      "name": "Oblivion Engine",
-      "repo": "https://github.com/moringglory/oblivionenginemod",
-      "readme": "https://raw.githubusercontent.com/moringglory/OblivionEngineMod/main/README.md",
-      "version": "beta_0.1.1.95",
-      "stars": 2,
-      "MdtModID": "oblivion-engine"
-    },
-    {
-      "name": "Statuses+",
-      "repo": "https://github.com/mrdoes-nobody/statuses-plus",
-      "readme": "https://raw.githubusercontent.com/MrDoes-Nobody/Statuses-plus/main/README.md",
-      "version": "1.0",
-      "stars": 2,
-      "MdtModID": "statuses+-"
-    },
-    {
-      "name": "Copper Units",
-      "repo": "https://github.com/mrdoes/copper-units",
-      "readme": "https://raw.githubusercontent.com/MrDoes/Copper-Units/main/README.md",
-      "version": "0.01",
-      "stars": 2,
-      "MdtModID": "copperamic"
-    },
-    {
-      "name": "HimicDustry",
-      "repo": "https://github.com/mrdoes/himicdustry",
-      "readme": "https://raw.githubusercontent.com/MrDoes/HimicDustry/main/README.md",
-      "version": "1.0",
-      "stars": 2,
-      "MdtModID": "him"
     }
   ]
 }
