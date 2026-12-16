@@ -38,7 +38,7 @@
       "repo": "https://github.com/mindustrytool/mindustrytoolmod",
       "readme": "https://raw.githubusercontent.com/MindustryTool/MindustryToolMod/main/README.md",
       "version": "v5.5.32-v8",
-      "stars": 265,
+      "stars": 267,
       "MdtModID": "mindustry-tool"
     },
     {
@@ -46,7 +46,7 @@
       "repo": "https://github.com/xeloboyo/factoriodustry",
       "readme": "https://raw.githubusercontent.com/Xeloboyo/Factoriodustry/master/README.md",
       "version": "0.4.1",
-      "stars": 257,
+      "stars": 256,
       "MdtModID": "xelos-pixel-texturepack"
     },
     {
@@ -70,7 +70,7 @@
       "repo": "https://github.com/slava0135/revision",
       "readme": "https://raw.githubusercontent.com/Slava0135/reVision/master/README.md",
       "version": "14.1",
-      "stars": 153,
+      "stars": 151,
       "MdtModID": "revision"
     },
     {
@@ -154,20 +154,20 @@
       "MdtModID": "prog-mats-java"
     },
     {
-      "name": "Too Many Items",
-      "repo": "https://github.com/eb-wilson/toomanyitems",
-      "readme": "https://raw.githubusercontent.com/EB-wilson/TooManyItems/master/README.md",
-      "version": "3.3",
-      "stars": 80,
-      "MdtModID": "tmi"
-    },
-    {
       "name": "Project: Restoration",
       "repo": "https://github.com/vvseangtvv/project-restoration",
       "readme": "https://raw.githubusercontent.com/VvSeanGTvV/Project-Restoration/master/README.md",
       "version": "0.5.0 Beta",
       "stars": 80,
       "MdtModID": "restored-mind"
+    },
+    {
+      "name": "Too Many Items",
+      "repo": "https://github.com/eb-wilson/toomanyitems",
+      "readme": "https://raw.githubusercontent.com/EB-wilson/TooManyItems/master/README.md",
+      "version": "3.3",
+      "stars": 78,
+      "MdtModID": "tmi"
     },
     {
       "name": "AutoDrill",
@@ -210,20 +210,20 @@
       "MdtModID": "test-utils"
     },
     {
+      "name": "AZIMUTH",
+      "repo": "https://github.com/deercarbonate/azimuth",
+      "readme": "https://raw.githubusercontent.com/DeerCarbonate/Azimuth/main/README.md",
+      "version": "0.52",
+      "stars": 60,
+      "MdtModID": "azimut"
+    },
+    {
       "name": "Foo's Client Installer",
       "repo": "https://github.com/mindustry-antigrief/installer",
       "readme": "https://raw.githubusercontent.com/mindustry-antigrief/installer/master/README.md",
       "version": "1.2.5",
       "stars": 60,
       "MdtModID": "fooinstaller"
-    },
-    {
-      "name": "AZIMUTH",
-      "repo": "https://github.com/deercarbonate/azimuth",
-      "readme": "https://raw.githubusercontent.com/DeerCarbonate/Azimuth/main/README.md",
-      "version": "0.52",
-      "stars": 59,
-      "MdtModID": "azimut"
     },
     {
       "name": "MineDusty",
@@ -402,20 +402,20 @@
       "MdtModID": "corpuscles"
     },
     {
+      "name": "Erekir Liquefied",
+      "repo": "https://github.com/haznobrain/erekir-liquefied",
+      "readme": "https://raw.githubusercontent.com/Haznobrain/Erekir-liquefied/main/README.md",
+      "version": "0.2",
+      "stars": 35,
+      "MdtModID": "erekirliquefied"
+    },
+    {
       "name": "Echo Fleet",
       "repo": "https://github.com/bsp-2/echo-fleet",
       "readme": "https://raw.githubusercontent.com/BSp-2/Echo-fleet/main/README.md",
       "version": "Aetheria",
       "stars": 34,
       "MdtModID": "echo-fleet"
-    },
-    {
-      "name": "Erekir Liquefied",
-      "repo": "https://github.com/haznobrain/erekir-liquefied",
-      "readme": "https://raw.githubusercontent.com/Haznobrain/Erekir-liquefied/main/README.md",
-      "version": "0.2",
-      "stars": 34,
-      "MdtModID": "erekirliquefied"
     },
     {
       "name": "anime units display",
@@ -562,6 +562,14 @@
       "MdtModID": "multicrafter"
     },
     {
+      "name": "Logic Sugar",
+      "repo": "https://github.com/determination-wind/logicsugar",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
+      "version": "6.4.5",
+      "stars": 24,
+      "MdtModID": "logicsugar"
+    },
+    {
       "name": "Cataclysm",
       "repo": "https://github.com/jjthecold/cataclysm-mod",
       "readme": "https://raw.githubusercontent.com/JJTheCold/Cataclysm-Mod/main/README.md",
@@ -576,14 +584,6 @@
       "version": "v0.7",
       "stars": 24,
       "MdtModID": "rospule"
-    },
-    {
-      "name": "Logic Sugar",
-      "repo": "https://github.com/determination-wind/logicsugar",
-      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.4.5",
-      "stars": 23,
-      "MdtModID": "logicsugar"
     },
     {
       "name": "Nyfalis (Olupis)",
@@ -1466,6 +1466,14 @@
       "MdtModID": "admintool"
     },
     {
+      "name": "BetterSave",
+      "repo": "https://github.com/omtso/mindustry-bettersave",
+      "readme": "https://raw.githubusercontent.com/oMTSo/Mindustry-BetterSave/master/readme.md",
+      "version": "0.7.0",
+      "stars": 9,
+      "MdtModID": "bettersave"
+    },
+    {
       "name": "Tharris world",
       "repo": "https://github.com/saightyofficial/tharris-world-old",
       "readme": null,
@@ -2034,6 +2042,14 @@
       "MdtModID": "sword-deities-mod"
     },
     {
+      "name": "Mlog Dev Tools",
+      "repo": "https://github.com/cardillan/mlogdevtools",
+      "readme": "https://raw.githubusercontent.com/cardillan/MlogDevTools/main/README.md",
+      "version": "0.14.5",
+      "stars": 5,
+      "MdtModID": "mlog-assertions-8"
+    },
+    {
       "name": "Floatydustry",
       "repo": "https://github.com/catana791/floatydustry",
       "readme": "https://raw.githubusercontent.com/Catana791/Floatydustry/main/README.md",
@@ -2048,6 +2064,14 @@
       "version": "Alpha 0.70",
       "stars": 5,
       "MdtModID": "iron"
+    },
+    {
+      "name": "Chremistica",
+      "repo": "https://github.com/darkv-p3nt4/chremistica",
+      "readme": "https://raw.githubusercontent.com/DarkV-P3NT4/chremistica/main/README.md",
+      "version": "0.3 WIP",
+      "stars": 5,
+      "MdtModID": "cmtc"
     },
     {
       "name": "More-details更多描述",
@@ -2418,14 +2442,6 @@
       "MdtModID": "cryon"
     },
     {
-      "name": "Mlog Dev Tools",
-      "repo": "https://github.com/cardillan/mlogdevtools",
-      "readme": "https://raw.githubusercontent.com/cardillan/MlogDevTools/main/README.md",
-      "version": "0.14.5",
-      "stars": 4,
-      "MdtModID": "mlog-assertions-8"
-    },
-    {
       "name": "Terarria Content Mod",
       "repo": "https://github.com/cbmshadowgd/terrariacontentmod",
       "readme": "https://raw.githubusercontent.com/CBMShadowGD/terrariacontentmod/main/README.md",
@@ -2464,14 +2480,6 @@
       "version": "2.0",
       "stars": 4,
       "MdtModID": "mindurkacompat"
-    },
-    {
-      "name": "Chremistica",
-      "repo": "https://github.com/darkv-p3nt4/chremistica",
-      "readme": "https://raw.githubusercontent.com/DarkV-P3NT4/chremistica/main/README.md",
-      "version": "0.3 WIP",
-      "stars": 4,
-      "MdtModID": "cmtc"
     },
     {
       "name": "WOTanks",
@@ -2818,6 +2826,14 @@
       "MdtModID": "ultra-pixelate"
     },
     {
+      "name": "VFX+",
+      "repo": "https://github.com/arcyde0078/vfx_plus",
+      "readme": "https://raw.githubusercontent.com/ARCYDE0078/vfx_plus/main/README.md",
+      "version": "1.0",
+      "stars": 3,
+      "MdtModID": "vfx_plus"
+    },
+    {
       "name": "⚠ Test Mod",
       "repo": "https://github.com/axilians/arx-alpha-mod-mindustry",
       "readme": "https://raw.githubusercontent.com/Axilians/ARX-Alpha-Mod-Mindustry/main/README.md",
@@ -3133,7 +3149,7 @@
       "name": "Pollution",
       "repo": "https://github.com/oleksiy1409liut/pollution",
       "readme": "https://raw.githubusercontent.com/oleksiy1409liut/pollution/main/README.md",
-      "version": "1.9",
+      "version": "2.4",
       "stars": 3,
       "MdtModID": "pollution"
     },
@@ -3984,22 +4000,6 @@
       "version": "0.1",
       "stars": 2,
       "MdtModID": "ld"
-    },
-    {
-      "name": "Rubiginosus Legacy",
-      "repo": "https://github.com/mitemi/rubiginosus",
-      "readme": "https://raw.githubusercontent.com/Mitemi/rubiginosus/main/README.md",
-      "version": "1.0.0",
-      "stars": 2,
-      "MdtModID": "rubiginosus"
-    },
-    {
-      "name": "Arsenal Expansion",
-      "repo": "https://github.com/miyuyuuki/arsenal-expansion-mod",
-      "readme": "https://raw.githubusercontent.com/miyuyuuki/arsenal-expansion-mod/main/README.md",
-      "version": "1",
-      "stars": 2,
-      "MdtModID": "arsenal-expansion-mod"
     }
   ]
 }
