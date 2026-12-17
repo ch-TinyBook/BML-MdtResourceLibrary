@@ -1015,6 +1015,37 @@
       }
     },
     "beta": {
+      "2026.12.17.B515": {
+        "class": "beta",
+        "name": "2026.12.17.B515",
+        "title": "2026.12.17.B515",
+        "intro": "",
+        "time": "2026-12-17 14:44:00",
+        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/prerelease-2026.12.17.B515",
+        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.12.17.B515/MindustryX-2026.12.17.B515-Desktop-SDL3.jar",
+        "assets": {
+          "dexed-MindustryX-2026.12.17.B515.loader.jar": {
+            "name": "dexed-MindustryX-2026.12.17.B515.loader.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.12.17.B515/dexed-MindustryX-2026.12.17.B515.loader.jar"
+          },
+          "MindustryX-2026.12.17.B515-Android.apk": {
+            "name": "MindustryX-2026.12.17.B515-Android.apk",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.12.17.B515/MindustryX-2026.12.17.B515-Android.apk"
+          },
+          "MindustryX-2026.12.17.B515-Desktop-SDL3.jar": {
+            "name": "MindustryX-2026.12.17.B515-Desktop-SDL3.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.12.17.B515/MindustryX-2026.12.17.B515-Desktop-SDL3.jar"
+          },
+          "MindustryX-2026.12.17.B515-Desktop.jar": {
+            "name": "MindustryX-2026.12.17.B515-Desktop.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.12.17.B515/MindustryX-2026.12.17.B515-Desktop.jar"
+          },
+          "server-2026.12.17.B515.jar": {
+            "name": "server-2026.12.17.B515.jar",
+            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.12.17.B515/server-2026.12.17.B515.jar"
+          }
+        }
+      },
       "2026.12.13.B514": {
         "class": "beta",
         "name": "2026.12.13.B514",
@@ -1074,37 +1105,6 @@
           "server-2026.11.28.B513.jar": {
             "name": "server-2026.11.28.B513.jar",
             "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.28.B513/server-2026.11.28.B513.jar"
-          }
-        }
-      },
-      "2026.11.19.B512": {
-        "class": "beta",
-        "name": "2026.11.19.B512",
-        "title": "2026.11.19.B512",
-        "intro": "",
-        "time": "2026-11-19 14:42:17",
-        "releaseUrl": "https://github.com/TinyLake/MindustryX/releases/tag/prerelease-2026.11.19.B512",
-        "gameLinear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/MindustryX-2026.11.19.B512-Desktop-SDL3.jar",
-        "assets": {
-          "dexed-MindustryX-2026.11.19.B512.loader.jar": {
-            "name": "dexed-MindustryX-2026.11.19.B512.loader.jar",
-            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/dexed-MindustryX-2026.11.19.B512.loader.jar"
-          },
-          "MindustryX-2026.11.19.B512-Android.apk": {
-            "name": "MindustryX-2026.11.19.B512-Android.apk",
-            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/MindustryX-2026.11.19.B512-Android.apk"
-          },
-          "MindustryX-2026.11.19.B512-Desktop-SDL3.jar": {
-            "name": "MindustryX-2026.11.19.B512-Desktop-SDL3.jar",
-            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/MindustryX-2026.11.19.B512-Desktop-SDL3.jar"
-          },
-          "MindustryX-2026.11.19.B512-Desktop.jar": {
-            "name": "MindustryX-2026.11.19.B512-Desktop.jar",
-            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/MindustryX-2026.11.19.B512-Desktop.jar"
-          },
-          "server-2026.11.19.B512.jar": {
-            "name": "server-2026.11.19.B512.jar",
-            "linear": "https://github.com/TinyLake/MindustryX/releases/download/prerelease-2026.11.19.B512/server-2026.11.19.B512.jar"
           }
         }
       }
