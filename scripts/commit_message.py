@@ -27,7 +27,8 @@ MAX_NAMES = 8
 for _stream in (sys.stdout, sys.stderr):
     if hasattr(_stream, "reconfigure"):
         try:
-            _stream.reconfigure(errors="replace")
+            # 输出必须固定 UTF-8：Windows 控制台默认 GBK，重定向到文件会写坏 commit message
+            _stream.reconfigure(encoding="utf-8", errors="replace")
         except Exception:
             pass
 
