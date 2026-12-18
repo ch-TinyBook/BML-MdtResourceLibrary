@@ -118,7 +118,7 @@
       "repo": "https://github.com/icexuegao/deepspace",
       "readme": "https://raw.githubusercontent.com/Icexuegao/DeepSpace/master/README.md",
       "version": "Alpha-7787",
-      "stars": 105,
+      "stars": 106,
       "MdtModID": "ice"
     },
     {
@@ -378,20 +378,20 @@
       "MdtModID": "v-scheme-pack"
     },
     {
+      "name": "Corpuscles",
+      "repo": "https://github.com/typicaldeveloper123/biotic-zlo",
+      "readme": "https://raw.githubusercontent.com/TypicalDeveloper123/biotic-zlo/main/README.md",
+      "version": "v1.4",
+      "stars": 37,
+      "MdtModID": "corpuscles"
+    },
+    {
       "name": "MindustryCalamity",
       "repo": "https://github.com/undaria/mindustrycalamity",
       "readme": "https://raw.githubusercontent.com/Undaria/MindustryCalamity/main/README.md",
       "version": "v1.1.5",
       "stars": 37,
       "MdtModID": "calamity"
-    },
-    {
-      "name": "Corpuscles",
-      "repo": "https://github.com/typicaldeveloper123/biotic-zlo",
-      "readme": "https://raw.githubusercontent.com/TypicalDeveloper123/biotic-zlo/main/README.md",
-      "version": "v1.4",
-      "stars": 36,
-      "MdtModID": "corpuscles"
     },
     {
       "name": "Neon / 氖",
@@ -466,6 +466,14 @@
       "MdtModID": "item-bridge-x"
     },
     {
+      "name": "Schematic Browser",
+      "repo": "https://github.com/mindustrydesignit/schematic-browser-mod",
+      "readme": "https://raw.githubusercontent.com/MindustryDesignIt/schematic-browser-mod/master/README.md",
+      "version": "1.2",
+      "stars": 28,
+      "MdtModID": "schematic-browser"
+    },
+    {
       "name": "Warbound Industries",
       "repo": "https://github.com/rednzba990/warboundindustriesmod",
       "readme": "https://raw.githubusercontent.com/RednzBA990/WarboundIndustriesMod/main/README.md",
@@ -496,14 +504,6 @@
       "version": "1.3",
       "stars": 27,
       "MdtModID": "hjsonpp"
-    },
-    {
-      "name": "Schematic Browser",
-      "repo": "https://github.com/mindustrydesignit/schematic-browser-mod",
-      "readme": "https://raw.githubusercontent.com/MindustryDesignIt/schematic-browser-mod/master/README.md",
-      "version": "1.2",
-      "stars": 27,
-      "MdtModID": "schematic-browser"
     },
     {
       "name": "Spore Biomechs",
@@ -1434,6 +1434,14 @@
       "MdtModID": "mapgenerator"
     },
     {
+      "name": "Item Liquid Teleport",
+      "repo": "https://github.com/namds666/item-liquid-teleport",
+      "readme": "https://raw.githubusercontent.com/namds666/item-liquid-teleport/main/README.md",
+      "version": "1.4.35",
+      "stars": 9,
+      "MdtModID": "item-liquid-teleport"
+    },
+    {
       "name": "New Crescent",
       "repo": "https://github.com/newcrs/new-crescent",
       "readme": "https://raw.githubusercontent.com/NewCrS/New-Crescent/main/README.md",
@@ -1576,14 +1584,6 @@
       "version": "v4.2.0",
       "stars": 8,
       "MdtModID": "ve-addon-schematics"
-    },
-    {
-      "name": "Item Liquid Teleport",
-      "repo": "https://github.com/namds666/item-liquid-teleport",
-      "readme": "https://raw.githubusercontent.com/namds666/item-liquid-teleport/main/README.md",
-      "version": "1.4.35",
-      "stars": 8,
-      "MdtModID": "item-liquid-teleport"
     },
     {
       "name": "Caverns Rebirth",
@@ -1938,14 +1938,6 @@
       "MdtModID": "snek-mod"
     },
     {
-      "name": "Ukrainian translation",
-      "repo": "https://github.com/prosta4okua/ukrajinisator",
-      "readme": "https://raw.githubusercontent.com/Prosta4okua/Ukrajinisator/main/README.md",
-      "version": "7.0.1",
-      "stars": 6,
-      "MdtModID": "ukrainian-translation-mod"
-    },
-    {
       "name": "逻辑汉化补丁v1.3.2",
       "repo": "https://github.com/redloong9527/logic-chinese-localization",
       "readme": "https://raw.githubusercontent.com/redloong9527/Logic-Chinese-localization/main/README.md",
@@ -2200,6 +2192,14 @@
       "version": "0",
       "stars": 5,
       "MdtModID": "funipowdermod"
+    },
+    {
+      "name": "Ukrainian translation",
+      "repo": "https://github.com/prosta4okua/ukrajinisator",
+      "readme": "https://raw.githubusercontent.com/Prosta4okua/Ukrajinisator/main/README.md",
+      "version": "7.0.1",
+      "stars": 5,
+      "MdtModID": "ukrainian-translation-mod"
     },
     {
       "name": "More buildings",
@@ -2792,6 +2792,14 @@
       "version": "0.2.1",
       "stars": 4,
       "MdtModID": "test-mod"
+    },
+    {
+      "name": "Legacy Launch Pads",
+      "repo": "https://github.com/50275/legacy-launch-pads",
+      "readme": "https://raw.githubusercontent.com/50275/legacy-launch-pads/main/README.md",
+      "version": "2025-08-17",
+      "stars": 3,
+      "MdtModID": "legacy-launch-pads"
     },
     {
       "name": "JS Mod",
@@ -3992,14 +4000,6 @@
       "version": "0.1",
       "stars": 2,
       "MdtModID": "ld"
-    },
-    {
-      "name": "Rubiginosus Legacy",
-      "repo": "https://github.com/mitemi/rubiginosus",
-      "readme": "https://raw.githubusercontent.com/Mitemi/rubiginosus/main/README.md",
-      "version": "1.0.0",
-      "stars": 2,
-      "MdtModID": "rubiginosus"
     }
   ]
 }
