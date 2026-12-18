@@ -172,26 +172,26 @@ def walk(index_url, use):
 
 ## 工作流
 
-两个工作流分开跑，互不影响；都由 `workflow_dispatch` 触发：
+只有一个工作流 [update-mdtcore.yml](.github/workflows/update-mdtcore.yml)，跑完全部流程，
+**每一轮至多产生一个提交**：
 
-| 工作流 | 频率 | 内容 |
-| --- | --- | --- |
-| [update-mdtcore.yml](.github/workflows/update-mdtcore.yml) | 每 10 分钟 | 三个下载源的 releases → `mdtCore/` |
-| [update-mods.yml](.github/workflows/update-mods.yml) | 每天 20:00 UTC | mod 索引前 500 → `mdtMods/` |
+1. 每轮都同步三个下载源的 releases → `mdtCore/`
+2. UTC 20 点那一轮（或手动触发时勾选 `force_mods`）顺带同步 mod 首页索引 → `mdtMods/`
+3. 重建所有 `index.json`
+4. 有变化才一次性提交（数据 + 索引在同一个 commit 里）并推送
 
-两者都会顺带重建所有 `index.json`。触发来源：
+触发来源：
 
 - **Cloudflare Worker 的 Cron Triggers**（部署在 Cloudflare 账号下，不在本仓库）：
-  `*/10 * * * *` 触发 mdtCore，`0 20 * * *` 触发 mods。
-- Actions 页面的 **Run workflow**（手动）。
+  只需 `*/10 * * * *` 一条，每轮调本工作流的 `workflow_dispatch`。
+- Actions 页面的 **Run workflow**（手动，可勾选 `force_mods`）。
 - 推送 `main` 且改动到脚本/工作流本身时也会跑一次。
 
-`update-mdtcore.yml`：
+要点：
 
 - `permissions: contents: write`，用仓库自带的 `GITHUB_TOKEN` 提交，不需要额外 Secret。
-- `concurrency` 保证同一时刻只有一个同步任务。
-- 只有 `mdtCore/` 真的变了才提交。
-- 某个源抓取失败时：**不覆盖该源的旧文件**，其余源照常提交，任务标红提醒。
+- `concurrency` 保证同一时刻只有一个同步任务，不会出现两个 workflow 同时改 `index.json` 的竞态。
+- 某个源抓取失败时：**不覆盖该源的旧文件**，其余部分照常提交，任务标红提醒。
 
 > 为什么不用 GitHub 自带的 `schedule`：新仓库/新账号的 cron 可能迟迟不触发（本仓库实测两小时 0 次），
 > 所以改用外部 Worker 触发。想切回的话，把 `on.schedule` 加回去即可。
