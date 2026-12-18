@@ -73,6 +73,11 @@ jobs:
         if: ${{ always() && steps.fetch_core.outcome != 'cancelled' && steps.fetch_core.outcome != 'skipped' }}
         run: python scripts/build_index.py
 
+      # 从本轮差异生成标题 + 正文（哪个源新增/更新/移除了哪些版本、mods 变了哪些）
+      - name: Generate commit message
+        if: ${{ always() && steps.build_index.outcome == 'success' }}
+        run: python scripts/commit_message.py > "$RUNNER_TEMP/commit_message.txt"
+
       - name: Commit and push
         if: ${{ always() && steps.build_index.outcome == 'success' }}
         run: |
@@ -87,7 +92,7 @@ jobs:
           fi
 
           git add mdtCore mdtMods index.json
-          git commit -m "chore(library): 同步 releases 与索引 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git commit -F "$RUNNER_TEMP/commit_message.txt"
 
           branch="${GITHUB_REF_NAME}"
           for i in 1 2 3; do

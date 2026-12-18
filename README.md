@@ -178,7 +178,7 @@ def walk(index_url, use):
 1. 每轮都同步三个下载源的 releases → `mdtCore/`
 2. UTC 20 点那一轮（或手动触发时勾选 `force_mods`）顺带同步 mod 首页索引 → `mdtMods/`
 3. 重建所有 `index.json`
-4. 有变化才一次性提交（数据 + 索引在同一个 commit 里）并推送
+4. 有变化才一次性提交（数据 + 索引在同一个 commit 里）并推送；commit message 由 [commit_message.py](scripts/commit_message.py) 根据本轮差异生成标题 + 正文（列明各源新增/更新/移除的版本、mods 的变化）。
 
 触发来源：
 
