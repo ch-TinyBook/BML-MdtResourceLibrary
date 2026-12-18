@@ -86,7 +86,7 @@
       "repo": "https://github.com/blackdeluxecat/mi2-utilities-java",
       "readme": "https://raw.githubusercontent.com/BlackDeluxeCat/MI2-Utilities-Java/master/README.md",
       "version": "1.16.2",
-      "stars": 146,
+      "stars": 147,
       "MdtModID": "mi2-utilities-java"
     },
     {
@@ -150,7 +150,7 @@
       "repo": "https://github.com/meepoffaith/prog-mats-java",
       "readme": "https://raw.githubusercontent.com/MEEPofFaith/prog-mats-java/erekir/README.md",
       "version": "30.6",
-      "stars": 91,
+      "stars": 92,
       "MdtModID": "prog-mats-java"
     },
     {
@@ -194,20 +194,20 @@
       "MdtModID": "exoprosopa"
     },
     {
+      "name": "Testing Utilities",
+      "repo": "https://github.com/meepoffaith/testing-utilities-java",
+      "readme": "https://raw.githubusercontent.com/MEEPofFaith/testing-utilities-java/erekir/README.md",
+      "version": "69.1",
+      "stars": 64,
+      "MdtModID": "test-utils"
+    },
+    {
       "name": "Helium",
       "repo": "https://github.com/eb-wilson/helium",
       "readme": "https://raw.githubusercontent.com/EB-wilson/Helium/master/README.md",
       "version": "beta-1.7",
       "stars": 63,
       "MdtModID": "he"
-    },
-    {
-      "name": "Testing Utilities",
-      "repo": "https://github.com/meepoffaith/testing-utilities-java",
-      "readme": "https://raw.githubusercontent.com/MEEPofFaith/testing-utilities-java/erekir/README.md",
-      "version": "69.1",
-      "stars": 63,
-      "MdtModID": "test-utils"
     },
     {
       "name": "AZIMUTH",
@@ -318,7 +318,7 @@
       "repo": "https://github.com/i-hope1/mod-tools",
       "readme": "https://raw.githubusercontent.com/I-hope1/mod-tools/main/README.md",
       "version": "1.7.0",
-      "stars": 43,
+      "stars": 44,
       "MdtModID": "mod-tools"
     },
     {
@@ -658,6 +658,14 @@
       "MdtModID": "esocatalyst"
     },
     {
+      "name": "Upgraded Tiers",
+      "repo": "https://github.com/sputnuc/upgrated-tiers",
+      "readme": null,
+      "version": "2.33",
+      "stars": 22,
+      "MdtModID": "tiered"
+    },
+    {
       "name": "NeXus Mod",
       "repo": "https://github.com/alphajred1/nexus-mod",
       "readme": "https://raw.githubusercontent.com/AlphaJRed1/NeXus-Mod/main/README.md",
@@ -704,14 +712,6 @@
       "version": "0.9",
       "stars": 21,
       "MdtModID": "ovx project mod"
-    },
-    {
-      "name": "Upgraded Tiers",
-      "repo": "https://github.com/sputnuc/upgrated-tiers",
-      "readme": null,
-      "version": "2.33",
-      "stars": 21,
-      "MdtModID": "tiered"
     },
     {
       "name": "Zeridmuth: A New Beginning",
@@ -1074,6 +1074,14 @@
       "MdtModID": "endfield-industry"
     },
     {
+      "name": "Additional Logistics",
+      "repo": "https://github.com/meepoffaith/additional-logistics",
+      "readme": "https://raw.githubusercontent.com/MEEPofFaith/additional-logistics/master/README.md",
+      "version": "v8.3",
+      "stars": 12,
+      "MdtModID": "tranqol"
+    },
+    {
       "name": "Military Technic Mod",
       "repo": "https://github.com/racti2037/real-military-techic-mod",
       "readme": "https://raw.githubusercontent.com/racti2037/Real-Military-Techic-mod/main/README.md",
@@ -1154,14 +1162,6 @@
       "MdtModID": "advdiff"
     },
     {
-      "name": "Additional Logistics",
-      "repo": "https://github.com/meepoffaith/additional-logistics",
-      "readme": "https://raw.githubusercontent.com/MEEPofFaith/additional-logistics/master/README.md",
-      "version": "v8.3",
-      "stars": 11,
-      "MdtModID": "tranqol"
-    },
-    {
       "name": "Combat Dustry",
       "repo": "https://github.com/new-guys5634/mechy-chaos",
       "readme": "https://raw.githubusercontent.com/New-guys5634/Mechy-chaos/main/README.md",
@@ -1181,7 +1181,7 @@
       "name": "ECLIPSE",
       "repo": "https://github.com/palle00/eclipse-build",
       "readme": "https://raw.githubusercontent.com/palle00/ECLIPSE-build/main/README.md",
-      "version": "1.1.1",
+      "version": "1.2.1",
       "stars": 11,
       "MdtModID": "eclipse"
     },
@@ -2626,7 +2626,7 @@
       "MdtModID": "suck_mod"
     },
     {
-      "name": "oleksiy's stuff",
+      "name": "Oleksiy's Stuff",
       "repo": "https://github.com/oleksiy1409liut/oleksiysstuff",
       "readme": "https://raw.githubusercontent.com/oleksiy1409liut/oleksiysstuff/main/README.md",
       "version": "0.22",
@@ -3437,7 +3437,7 @@
       "name": "星系Galaxy",
       "repo": "https://github.com/anstar263/galaxy",
       "readme": "https://raw.githubusercontent.com/AnStar263/Galaxy/main/README.md",
-      "version": "2.1.14",
+      "version": "2.1.15",
       "stars": 2,
       "MdtModID": "galaxy"
     },
