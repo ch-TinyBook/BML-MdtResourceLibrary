@@ -14,7 +14,7 @@
       "repo": "https://github.com/aureusstratus/exogenesis",
       "readme": "https://raw.githubusercontent.com/AureusStratus/ExoGenesis/main/README.md",
       "version": "[blue]1.9.1",
-      "stars": 470,
+      "stars": 471,
       "MdtModID": "exogenesisold"
     },
     {
@@ -30,7 +30,7 @@
       "repo": "https://github.com/catana791/asthosus",
       "readme": "https://raw.githubusercontent.com/Catana791/Asthosus/main/README.md",
       "version": "1.7.5",
-      "stars": 283,
+      "stars": 284,
       "MdtModID": "asthosus"
     },
     {
@@ -366,7 +366,7 @@
       "repo": "https://github.com/fat-bird-owner/gier-revitalized",
       "readme": "https://raw.githubusercontent.com/Fat-Bird-Owner/gier-revitalized/main/README.md",
       "version": "v5 - Gier",
-      "stars": 40,
+      "stars": 41,
       "MdtModID": "gr"
     },
     {
@@ -397,7 +397,7 @@
       "name": "Neon / 氖",
       "repo": "https://github.com/determination-wind/neon",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Neon/main/README.md",
-      "version": "200010",
+      "version": "200011",
       "stars": 35,
       "MdtModID": "neon"
     },
@@ -501,7 +501,7 @@
       "name": "Project Reindustrialization",
       "repo": "https://github.com/huanxefh/project-reindustrialization",
       "readme": "https://raw.githubusercontent.com/HuanXefh/Project-Reindustrialization/main/README.md",
-      "version": "101.5.26121901",
+      "version": "101.6",
       "stars": 27,
       "MdtModID": "projreind"
     },
@@ -557,7 +557,7 @@
       "name": "Logic Sugar",
       "repo": "https://github.com/determination-wind/logicsugar",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.4.8",
+      "version": "6.4.9",
       "stars": 25,
       "MdtModID": "logicsugar"
     },
@@ -957,7 +957,7 @@
       "name": "Lovecraftian Library",
       "repo": "https://github.com/huanxefh/lovecraftian-library-java",
       "readme": "https://raw.githubusercontent.com/HuanXefh/Lovecraftian-Library-Java/master/README.md",
-      "version": "101.5",
+      "version": "101.6",
       "stars": 13,
       "MdtModID": "lovec"
     },
@@ -1008,6 +1008,14 @@
       "version": "v1.2",
       "stars": 13,
       "MdtModID": "tinport-fancy-resprites"
+    },
+    {
+      "name": "Community Musics",
+      "repo": "https://github.com/wantechfan/mindustry-cool-musics",
+      "readme": "https://raw.githubusercontent.com/Wantechfan/mindustry-community-musics/main/README.md",
+      "version": "1.6",
+      "stars": 13,
+      "MdtModID": "comunity-musics"
     },
     {
       "name": "Cursed Bundles",
@@ -1114,14 +1122,6 @@
       "MdtModID": "xilion"
     },
     {
-      "name": "Community Musics",
-      "repo": "https://github.com/wantechfan/mindustry-cool-musics",
-      "readme": "https://raw.githubusercontent.com/Wantechfan/mindustry-community-musics/main/README.md",
-      "version": "1.6",
-      "stars": 12,
-      "MdtModID": "comunity-musics"
-    },
-    {
       "name": "PicToTri",
       "repo": "https://github.com/7003mars/pic2tri",
       "readme": "https://raw.githubusercontent.com/7003Mars/pic2tri/master/README.md",
@@ -1157,7 +1157,7 @@
       "name": "Lovecraftian Laboratory",
       "repo": "https://github.com/huanxefh/lovecraftian-laboratory",
       "readme": "https://raw.githubusercontent.com/HuanXefh/Lovecraftian-Laboratory/main/README.md",
-      "version": "101.5.26121901",
+      "version": "101.6",
       "stars": 11,
       "MdtModID": "loveclab"
     },
@@ -1906,10 +1906,10 @@
       "MdtModID": "rusted-dunes"
     },
     {
-      "name": "NeoWex v1.0.41 T",
+      "name": "NeoWex v1.0.53 T",
       "repo": "https://github.com/newxaky/neowex",
       "readme": "https://raw.githubusercontent.com/NewXaky/NeoWex/main/README.md",
-      "version": "v1.0.39",
+      "version": "v1.0.41",
       "stars": 6,
       "MdtModID": "newex"
     },
@@ -2189,7 +2189,7 @@
       "name": "Pocchi's Stuffs",
       "repo": "https://github.com/pocchidarock/pocchistuffs",
       "readme": "https://raw.githubusercontent.com/pocchidarock/pocchistuffs/main/README.md",
-      "version": "v0.792",
+      "version": "0.8.1",
       "stars": 5,
       "MdtModID": "pocchistuffs"
     },
@@ -3048,6 +3048,14 @@
       "version": "1.03",
       "stars": 3,
       "MdtModID": "mod-for-elder"
+    },
+    {
+      "name": "Axeon; Planet Mod",
+      "repo": "https://github.com/logicswarm/xeoionlogicnest",
+      "readme": "https://raw.githubusercontent.com/LogicSwarm/XeoionLogicNest/main/README.md",
+      "version": "1.5",
+      "stars": 3,
+      "MdtModID": "axeo-mod"
     },
     {
       "name": "Zero-Era:Genesis",
@@ -3936,14 +3944,6 @@
       "version": "0.3.4",
       "stars": 2,
       "MdtModID": "exogenesis-aftershock"
-    },
-    {
-      "name": "Axeon; Planet Mod",
-      "repo": "https://github.com/logicswarm/xeoionlogicnest",
-      "readme": "https://raw.githubusercontent.com/LogicSwarm/XeoionLogicNest/main/README.md",
-      "version": "1.2",
-      "stars": 2,
-      "MdtModID": "axeo-mod"
     },
     {
       "name": "Build Wheel",
