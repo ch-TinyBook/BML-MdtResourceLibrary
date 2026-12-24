@@ -490,14 +490,6 @@
       "MdtModID": "erek"
     },
     {
-      "name": " Mapping Utilities ",
-      "repo": "https://github.com/apszoldat/mindustrymappingutilities",
-      "readme": "https://raw.githubusercontent.com/ApsZoldat/MindustryMappingUtilities/main/README.md",
-      "version": "1.9",
-      "stars": 27,
-      "MdtModID": "mapping-utilities"
-    },
-    {
       "name": "Project Reindustrialization",
       "repo": "https://github.com/huanxefh/project-reindustrialization",
       "readme": "https://raw.githubusercontent.com/HuanXefh/Project-Reindustrialization/main/README.md",
@@ -520,6 +512,14 @@
       "version": "1.6",
       "stars": 27,
       "MdtModID": "sporepod"
+    },
+    {
+      "name": " Mapping Utilities ",
+      "repo": "https://github.com/apszoldat/mindustrymappingutilities",
+      "readme": "https://raw.githubusercontent.com/ApsZoldat/MindustryMappingUtilities/main/README.md",
+      "version": "1.9",
+      "stars": 26,
+      "MdtModID": "mapping-utilities"
     },
     {
       "name": "VanillaExtended",
@@ -565,7 +565,7 @@
       "name": "Logic Sugar",
       "repo": "https://github.com/determination-wind/logicsugar",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.4.10",
+      "version": "6.4.11",
       "stars": 25,
       "MdtModID": "logicsugar"
     },
@@ -818,6 +818,14 @@
       "MdtModID": "@mindustry_schematica"
     },
     {
+      "name": "Your custom battleship",
+      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
+      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
+      "version": "8.4.11",
+      "stars": 15,
+      "MdtModID": "your custom battleship"
+    },
+    {
       "name": "Quantum Realm Mod",
       "repo": "https://github.com/gmugxd/qr-mod",
       "readme": "https://raw.githubusercontent.com/GMugXD/qr-mod/main/README.md",
@@ -888,14 +896,6 @@
       "version": "0.8.76",
       "stars": 14,
       "MdtModID": "mindustrinity"
-    },
-    {
-      "name": "Your custom battleship",
-      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
-      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
-      "version": "8.4.8",
-      "stars": 14,
-      "MdtModID": "your custom battleship"
     },
     {
       "name": "High-level Divisions",
@@ -984,6 +984,14 @@
       "version": "v.0.11",
       "stars": 13,
       "MdtModID": "wastebound"
+    },
+    {
+      "name": "ECLIPSE",
+      "repo": "https://github.com/palle00/eclipse-build",
+      "readme": "https://raw.githubusercontent.com/palle00/ECLIPSE-build/main/README.md",
+      "version": "2.0.1",
+      "stars": 13,
+      "MdtModID": "eclipse"
     },
     {
       "name": "New Console Hardline",
@@ -1082,12 +1090,12 @@
       "MdtModID": "tranqol"
     },
     {
-      "name": "ECLIPSE",
-      "repo": "https://github.com/palle00/eclipse-build",
-      "readme": "https://raw.githubusercontent.com/palle00/ECLIPSE-build/main/README.md",
-      "version": "1.2.7",
+      "name": "Beyond Serpulo",
+      "repo": "https://github.com/oscaremoran/beyondserpulo-mod",
+      "readme": "https://raw.githubusercontent.com/oscaremoran/BeyondSerpulo-Mod/main/README.md",
+      "version": "1.6",
       "stars": 12,
-      "MdtModID": "eclipse"
+      "MdtModID": "xorinal"
     },
     {
       "name": "Military Technic Mod",
@@ -1176,14 +1184,6 @@
       "version": "0.8",
       "stars": 11,
       "MdtModID": "mech"
-    },
-    {
-      "name": "Beyond Serpulo",
-      "repo": "https://github.com/oscaremoran/beyondserpulo-mod",
-      "readme": "https://raw.githubusercontent.com/oscaremoran/BeyondSerpulo-Mod/main/README.md",
-      "version": "1.6",
-      "stars": 11,
-      "MdtModID": "xorinal"
     },
     {
       "name": "钢铁工业",
@@ -2189,7 +2189,7 @@
       "name": "Pocchi's Stuffs",
       "repo": "https://github.com/pocchidarock/pocchistuffs",
       "readme": "https://raw.githubusercontent.com/pocchidarock/pocchistuffs/main/README.md",
-      "version": "v0.8.1.5",
+      "version": "v0.8.1.6",
       "stars": 5,
       "MdtModID": "pocchistuffs"
     },
@@ -3042,6 +3042,14 @@
       "MdtModID": "kernelit-osu-mindustry"
     },
     {
+      "name": "Endless Wars",
+      "repo": "https://github.com/kjeraganderr/endless-wars",
+      "readme": "https://raw.githubusercontent.com/KjeraGanderr/Endless-wars/main/README.md",
+      "version": "0.9.05",
+      "stars": 3,
+      "MdtModID": "endless wars"
+    },
+    {
       "name": "More Erekir!",
       "repo": "https://github.com/krucaaaa/moreerekir",
       "readme": null,
@@ -3434,6 +3442,14 @@
       "MdtModID": "speed-control"
     },
     {
+      "name": "Fenadi",
+      "repo": "https://github.com/akilis81x/fenadi",
+      "readme": "https://raw.githubusercontent.com/Akilis81x/Fenadi/main/README.md",
+      "version": "0.2",
+      "stars": 2,
+      "MdtModID": "fenadi"
+    },
+    {
       "name": "Elemental Mindustry",
       "repo": "https://github.com/alstocras/nucleardustry",
       "readme": null,
@@ -3621,7 +3637,7 @@
       "name": "RA2 Announcer 索菲亚战场播报",
       "repo": "https://github.com/determination-wind/ra2announcer",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Ra2Announcer/master/README.md",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "stars": 2,
       "MdtModID": "ra2-announcer-dev"
     },
@@ -3898,14 +3914,6 @@
       "MdtModID": "kernelit-schemepack"
     },
     {
-      "name": "Endless Wars",
-      "repo": "https://github.com/kjeraganderr/endless-wars",
-      "readme": "https://raw.githubusercontent.com/KjeraGanderr/Endless-wars/main/README.md",
-      "version": "0.9.05",
-      "stars": 2,
-      "MdtModID": "endless wars"
-    },
-    {
       "name": "BLOODDUSTRY",
       "repo": "https://github.com/koctz34/bloodustry",
       "readme": null,
@@ -3992,14 +4000,6 @@
       "version": "1.3",
       "stars": 2,
       "MdtModID": "simpleschemepack"
-    },
-    {
-      "name": "Trieg",
-      "repo": "https://github.com/meleych/trieg-melu",
-      "readme": null,
-      "version": "0.0.7",
-      "stars": 2,
-      "MdtModID": "trieg-melu"
     }
   ]
 }
