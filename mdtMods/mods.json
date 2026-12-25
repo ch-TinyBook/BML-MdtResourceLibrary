@@ -6,7 +6,7 @@
       "repo": "https://github.com/yuria-shikibe/newhorizonmod",
       "readme": "https://raw.githubusercontent.com/Yuria-Shikibe/NewHorizonMod/main/README.md",
       "version": "1.2 beta",
-      "stars": 658,
+      "stars": 659,
       "MdtModID": "new-horizon"
     },
     {
@@ -118,7 +118,7 @@
       "repo": "https://github.com/icexuegao/deepspace",
       "readme": "https://raw.githubusercontent.com/Icexuegao/DeepSpace/master/README.md",
       "version": "Alpha-7787",
-      "stars": 106,
+      "stars": 105,
       "MdtModID": "ice"
     },
     {
@@ -166,7 +166,7 @@
       "repo": "https://github.com/pointifix/autodrill",
       "readme": "https://raw.githubusercontent.com/Pointifix/AutoDrill/master/README.md",
       "version": "1.0",
-      "stars": 78,
+      "stars": 79,
       "MdtModID": "auto-drill"
     },
     {
@@ -530,6 +530,14 @@
       "MdtModID": "vanilla extended"
     },
     {
+      "name": "Logic Sugar",
+      "repo": "https://github.com/determination-wind/logicsugar",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
+      "version": "6.5.0",
+      "stars": 26,
+      "MdtModID": "logicsugar"
+    },
+    {
       "name": "MultiCrafter",
       "repo": "https://github.com/jojofr1/multicrafter",
       "readme": "https://raw.githubusercontent.com/JojoFR1/MultiCrafter/main/README.md",
@@ -560,14 +568,6 @@
       "version": "1.6.2.160.5",
       "stars": 25,
       "MdtModID": "dynamic-shadows"
-    },
-    {
-      "name": "Logic Sugar",
-      "repo": "https://github.com/determination-wind/logicsugar",
-      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.4.11",
-      "stars": 25,
-      "MdtModID": "logicsugar"
     },
     {
       "name": "Cataclysm",
@@ -608,6 +608,14 @@
       "version": "19",
       "stars": 23,
       "MdtModID": "black-hole-renderer"
+    },
+    {
+      "name": "OVX Project Mod",
+      "repo": "https://github.com/ovx-modder/project-ovx-mod",
+      "readme": "https://raw.githubusercontent.com/OVX-modder/Project-OVX-MOD/main/README.md",
+      "version": "0.9",
+      "stars": 23,
+      "MdtModID": "ovx project mod"
     },
     {
       "name": "Bundles",
@@ -656,14 +664,6 @@
       "version": "Lost Track?",
       "stars": 22,
       "MdtModID": "esocatalyst"
-    },
-    {
-      "name": "OVX Project Mod",
-      "repo": "https://github.com/ovx-modder/project-ovx-mod",
-      "readme": "https://raw.githubusercontent.com/OVX-modder/Project-OVX-MOD/main/README.md",
-      "version": "0.9",
-      "stars": 22,
-      "MdtModID": "ovx project mod"
     },
     {
       "name": "Upgraded Tiers",
@@ -786,6 +786,14 @@
       "MdtModID": "qol-control"
     },
     {
+      "name": "Your custom battleship",
+      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
+      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
+      "version": "8.4.11",
+      "stars": 16,
+      "MdtModID": "your custom battleship"
+    },
+    {
       "name": "Hooligan",
       "repo": "https://github.com/jennii94900-tech/mod",
       "readme": "https://raw.githubusercontent.com/jennii94900-tech/Mod/main/README.md",
@@ -816,14 +824,6 @@
       "version": "1.0",
       "stars": 16,
       "MdtModID": "@mindustry_schematica"
-    },
-    {
-      "name": "Your custom battleship",
-      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
-      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
-      "version": "8.4.11",
-      "stars": 15,
-      "MdtModID": "your custom battleship"
     },
     {
       "name": "Quantum Realm Mod",
@@ -989,7 +989,7 @@
       "name": "ECLIPSE",
       "repo": "https://github.com/palle00/eclipse-build",
       "readme": "https://raw.githubusercontent.com/palle00/ECLIPSE-build/main/README.md",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "stars": 13,
       "MdtModID": "eclipse"
     },
@@ -2221,7 +2221,7 @@
       "name": "Mindustry Shaders",
       "repo": "https://github.com/redeagle0705/shinny-dustry",
       "readme": "https://raw.githubusercontent.com/redeagle0705/Shinny-Dustry/main/README.md",
-      "version": "0.2.10",
+      "version": "0.2.11",
       "stars": 5,
       "MdtModID": "mshaders"
     },
@@ -3061,7 +3061,7 @@
       "name": "Axeon; Planet Mod",
       "repo": "https://github.com/logicswarm/xeoionlogicnest",
       "readme": "https://raw.githubusercontent.com/LogicSwarm/XeoionLogicNest/main/README.md",
-      "version": "1.5",
+      "version": "1.6",
       "stars": 3,
       "MdtModID": "axeo-mod"
     },
@@ -3408,6 +3408,14 @@
       "version": "1.6",
       "stars": 3,
       "MdtModID": "beacons-yay"
+    },
+    {
+      "name": "Cores",
+      "repo": "https://github.com/0ideafornamaa2/noyau",
+      "readme": null,
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "cores"
     },
     {
       "name": "{ Erekir MODS }",
@@ -3992,14 +4000,6 @@
       "version": "0.0.0.1",
       "stars": 2,
       "MdtModID": "mainindustry"
-    },
-    {
-      "name": "Simple Scheme Pack",
-      "repo": "https://github.com/matbex/simpleschemepack",
-      "readme": "https://raw.githubusercontent.com/Matbex/simpleschemepack/main/README.md",
-      "version": "1.3",
-      "stars": 2,
-      "MdtModID": "simpleschemepack"
     }
   ]
 }
