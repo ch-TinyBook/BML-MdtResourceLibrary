@@ -2021,7 +2021,7 @@
       "name": "Uranium",
       "repo": "https://github.com/tirpis/uranium",
       "readme": null,
-      "version": "0.8.2",
+      "version": "0.8.3",
       "stars": 5,
       "MdtModID": "uranium"
     },
@@ -2461,7 +2461,7 @@
       "name": "Depthustry",
       "repo": "https://github.com/alexban01/depthustry",
       "readme": "https://raw.githubusercontent.com/alexban01/Depthustry/main/README.md",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "stars": 3,
       "MdtModID": "depthustry"
     },
