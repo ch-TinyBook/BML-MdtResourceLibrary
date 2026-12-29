@@ -6,7 +6,7 @@
       "repo": "https://github.com/yuria-shikibe/newhorizonmod",
       "readme": "https://raw.githubusercontent.com/Yuria-Shikibe/NewHorizonMod/main/README.md",
       "version": "1.2 beta",
-      "stars": 660,
+      "stars": 662,
       "MdtModID": "new-horizon"
     },
     {
@@ -37,7 +37,7 @@
       "name": "Mindustry Tool",
       "repo": "https://github.com/mindustrytool/mindustrytoolmod",
       "readme": "https://raw.githubusercontent.com/MindustryTool/MindustryToolMod/main/README.md",
-      "version": "v5.5.32-v8",
+      "version": "v5.5.37-v8",
       "stars": 267,
       "MdtModID": "mindustry-tool"
     },
@@ -46,7 +46,7 @@
       "repo": "https://github.com/sk7725/timecontrol",
       "readme": "https://raw.githubusercontent.com/sk7725/TimeControl/main/README.md",
       "version": "0.2",
-      "stars": 193,
+      "stars": 192,
       "MdtModID": "time-control"
     },
     {
@@ -178,20 +178,20 @@
       "MdtModID": "ui_lib"
     },
     {
+      "name": "AZIMUTH",
+      "repo": "https://github.com/deercarbonate/azimuth",
+      "readme": "https://raw.githubusercontent.com/DeerCarbonate/Azimuth/main/README.md",
+      "version": "0.52",
+      "stars": 64,
+      "MdtModID": "azimut"
+    },
+    {
       "name": "Testing Utilities",
       "repo": "https://github.com/meepoffaith/testing-utilities-java",
       "readme": "https://raw.githubusercontent.com/MEEPofFaith/testing-utilities-java/erekir/README.md",
       "version": "69.1",
       "stars": 64,
       "MdtModID": "test-utils"
-    },
-    {
-      "name": "AZIMUTH",
-      "repo": "https://github.com/deercarbonate/azimuth",
-      "readme": "https://raw.githubusercontent.com/DeerCarbonate/Azimuth/main/README.md",
-      "version": "0.52",
-      "stars": 63,
-      "MdtModID": "azimut"
     },
     {
       "name": "Helium",
@@ -238,7 +238,7 @@
       "repo": "https://github.com/nullotte/carpe-diem",
       "readme": "https://raw.githubusercontent.com/nullotte/Carpe-Diem/main/README.md",
       "version": "(Beta) Build 15",
-      "stars": 55,
+      "stars": 56,
       "MdtModID": "carpe-diem"
     },
     {
@@ -306,14 +306,6 @@
       "MdtModID": "mod-tools"
     },
     {
-      "name": "Technologium",
-      "repo": "https://github.com/retodera/technologium",
-      "readme": "https://raw.githubusercontent.com/retodera/technologium/main/README.md",
-      "version": "v0.5.1",
-      "stars": 44,
-      "MdtModID": "t"
-    },
-    {
       "name": "Mindustry Overhaul",
       "repo": "https://github.com/koctolom/mindustry-overhaul",
       "readme": "https://raw.githubusercontent.com/KOCTOLOM/Mindustry-overhaul/main/README.md",
@@ -328,6 +320,14 @@
       "version": "2.7",
       "stars": 43,
       "MdtModID": "cheat"
+    },
+    {
+      "name": "Technologium",
+      "repo": "https://github.com/retodera/technologium",
+      "readme": "https://raw.githubusercontent.com/retodera/technologium/main/README.md",
+      "version": "v0.5.1",
+      "stars": 43,
+      "MdtModID": "t"
     },
     {
       "name": "extended UI",
@@ -365,7 +365,7 @@
       "name": "Neon / 氖",
       "repo": "https://github.com/determination-wind/neon",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Neon/main/README.md",
-      "version": "200014",
+      "version": "200016",
       "stars": 35,
       "MdtModID": "neon"
     },
@@ -378,20 +378,20 @@
       "MdtModID": "erekirliquefied"
     },
     {
+      "name": "anime units display",
+      "repo": "https://github.com/aazamitsu/anime-units-display",
+      "readme": "https://raw.githubusercontent.com/aazamitsu/anime-units-display/main/README.md",
+      "version": "1.2",
+      "stars": 34,
+      "MdtModID": "anime-units-display"
+    },
+    {
       "name": "Echo Fleet",
       "repo": "https://github.com/bsp-2/echo-fleet",
       "readme": "https://raw.githubusercontent.com/BSp-2/Echo-fleet/main/README.md",
       "version": "Aetheria",
       "stars": 34,
       "MdtModID": "echo-fleet"
-    },
-    {
-      "name": "anime units display",
-      "repo": "https://github.com/aazamitsu/anime-units-display",
-      "readme": "https://raw.githubusercontent.com/aazamitsu/anime-units-display/main/README.md",
-      "version": "1.2",
-      "stars": 33,
-      "MdtModID": "anime-units-display"
     },
     {
       "name": "Betterustry Mod",
@@ -413,7 +413,7 @@
       "name": "PatchEditor",
       "repo": "https://github.com/dustdustry/patcheditor",
       "readme": "https://raw.githubusercontent.com/Dustdustry/PatchEditor/master/README.md",
-      "version": "1.19",
+      "version": "1.2",
       "stars": 30,
       "MdtModID": "patch-editor"
     },
@@ -426,12 +426,28 @@
       "MdtModID": "ei"
     },
     {
+      "name": "Schematic Browser",
+      "repo": "https://github.com/mindustrydesignit/schematic-browser-mod",
+      "readme": "https://raw.githubusercontent.com/MindustryDesignIt/schematic-browser-mod/master/README.md",
+      "version": "1.2",
+      "stars": 29,
+      "MdtModID": "schematic-browser"
+    },
+    {
       "name": "ItemBridgeX",
       "repo": "https://github.com/dustdustry/itembridgex",
       "readme": "https://raw.githubusercontent.com/Dustdustry/ItemBridgeX/master/README.md",
       "version": "2.6.1",
       "stars": 28,
       "MdtModID": "item-bridge-x"
+    },
+    {
+      "name": "Project Reindustrialization",
+      "repo": "https://github.com/huanxefh/project-reindustrialization",
+      "readme": "https://raw.githubusercontent.com/HuanXefh/Project-Reindustrialization/main/README.md",
+      "version": "101.6",
+      "stars": 28,
+      "MdtModID": "projreind"
     },
     {
       "name": "Warbound Industries",
@@ -458,14 +474,6 @@
       "MdtModID": "mapping-utilities"
     },
     {
-      "name": "Project Reindustrialization",
-      "repo": "https://github.com/huanxefh/project-reindustrialization",
-      "readme": "https://raw.githubusercontent.com/HuanXefh/Project-Reindustrialization/main/README.md",
-      "version": "101.6",
-      "stars": 27,
-      "MdtModID": "projreind"
-    },
-    {
       "name": "hjson++",
       "repo": "https://github.com/itzcraft/hjsonpp",
       "readme": "https://raw.githubusercontent.com/ItzCraft/hjsonpp/master/README.md",
@@ -477,7 +485,7 @@
       "name": "Logic Sugar",
       "repo": "https://github.com/determination-wind/logicsugar",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.6.1",
+      "version": "6.7.2",
       "stars": 26,
       "MdtModID": "logicsugar"
     },
@@ -602,14 +610,6 @@
       "MdtModID": "xanthia-3"
     },
     {
-      "name": "Zeridmuth: A New Beginning",
-      "repo": "https://github.com/xtarsagency/zeridmuth",
-      "readme": "https://raw.githubusercontent.com/XtarsAgency/Zeridmuth/main/README.md",
-      "version": "v1.806ZA",
-      "stars": 21,
-      "MdtModID": "zeridmuth"
-    },
-    {
       "name": "WarHammer",
       "repo": "https://github.com/laomoze/warhammer",
       "readme": "https://raw.githubusercontent.com/laomoze/WarHammer/master/README.md",
@@ -642,6 +642,14 @@
       "MdtModID": "op-things"
     },
     {
+      "name": "Your custom battleship",
+      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
+      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
+      "version": "8.4.11",
+      "stars": 17,
+      "MdtModID": "your custom battleship"
+    },
+    {
       "name": "More Custom Settings",
       "repo": "https://github.com/lu69159/morecustomsettings",
       "readme": "https://raw.githubusercontent.com/lu69159/MoreCustomSettings/main/README.md",
@@ -664,14 +672,6 @@
       "version": "7.12",
       "stars": 17,
       "MdtModID": "qol-control"
-    },
-    {
-      "name": "Your custom battleship",
-      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
-      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
-      "version": "8.4.11",
-      "stars": 16,
-      "MdtModID": "your custom battleship"
     },
     {
       "name": "Hooligan",
@@ -938,14 +938,6 @@
       "MdtModID": "agzam4mod"
     },
     {
-      "name": "Endfield Industry",
-      "repo": "https://github.com/m1cxzfw3q/endfield_industries",
-      "readme": "https://raw.githubusercontent.com/m1cxzfw3q/Endfield_Industries/master/README.md",
-      "version": "0.1",
-      "stars": 12,
-      "MdtModID": "endfield-industry"
-    },
-    {
       "name": "Additional Logistics",
       "repo": "https://github.com/meepoffaith/additional-logistics",
       "readme": "https://raw.githubusercontent.com/MEEPofFaith/additional-logistics/master/README.md",
@@ -1024,6 +1016,14 @@
       "version": "1.0.1",
       "stars": 11,
       "MdtModID": "advdiff"
+    },
+    {
+      "name": "Endfield Industry",
+      "repo": "https://github.com/m1cxzfw3q/endfield_industries",
+      "readme": "https://raw.githubusercontent.com/m1cxzfw3q/Endfield_Industries/master/README.md",
+      "version": "0.1",
+      "stars": 11,
+      "MdtModID": "endfield-industry"
     },
     {
       "name": "Combat Dustry",
@@ -1693,7 +1693,7 @@
       "name": "Oleksiy's Stuff",
       "repo": "https://github.com/oleksiy1409liut/oleksiysstuff",
       "readme": "https://raw.githubusercontent.com/oleksiy1409liut/oleksiysstuff/main/README.md",
-      "version": "0.23",
+      "version": "0.24",
       "stars": 6,
       "MdtModID": "oleksiyresprites"
     },
@@ -1789,7 +1789,7 @@
       "name": "PHIGHTING! SWORD DEITIES",
       "repo": "https://github.com/bluedoves3821/phighting-sword-deities",
       "readme": "https://raw.githubusercontent.com/BlueDoves3821/phighting-sword-deities/main/README.md",
-      "version": "2.17",
+      "version": "2.18",
       "stars": 5,
       "MdtModID": "sword-deities-mod"
     },
@@ -1957,7 +1957,7 @@
       "name": "Mindustry Shaders",
       "repo": "https://github.com/redeagle0705/shinny-dustry",
       "readme": "https://raw.githubusercontent.com/redeagle0705/Shinny-Dustry/main/README.md",
-      "version": "0.2.12",
+      "version": "0.2.14",
       "stars": 5,
       "MdtModID": "mshaders"
     },
@@ -2325,17 +2325,9 @@
       "name": "Virtual Screener",
       "repo": "https://github.com/pavlikx2chok/virtualscreener",
       "readme": "https://raw.githubusercontent.com/Pavlikx2chok/VirtualScreener/master/README.md",
-      "version": "1.2.3",
+      "version": "1.2.5",
       "stars": 4,
       "MdtModID": "virtual-screener"
-    },
-    {
-      "name": "Apolotus",
-      "repo": "https://github.com/r99space99yt/apolotus",
-      "readme": "https://raw.githubusercontent.com/r99space99yt/Apolotus/main/README.md",
-      "version": "3",
-      "stars": 4,
-      "MdtModID": "apolotus"
     },
     {
       "name": "SpaceDustry",
@@ -2365,7 +2357,7 @@
       "name": "Endustry",
       "repo": "https://github.com/sonip362/endustry",
       "readme": "https://raw.githubusercontent.com/sonip362/Endustry/main/README.md",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "stars": 4,
       "MdtModID": "endustry"
     },
@@ -2824,6 +2816,14 @@
       "version": "2.0",
       "stars": 3,
       "MdtModID": "bsweedymusicpack"
+    },
+    {
+      "name": "Apolotus",
+      "repo": "https://github.com/r99space99yt/apolotus",
+      "readme": "https://raw.githubusercontent.com/r99space99yt/Apolotus/main/README.md",
+      "version": "3",
+      "stars": 3,
+      "MdtModID": "apolotus"
     },
     {
       "name": "Zytheron Technology(Java)",
@@ -3389,7 +3389,7 @@
       "name": "Voice chat",
       "repo": "https://github.com/kapebara07/voice-chat",
       "readme": "https://raw.githubusercontent.com/Kapebara07/voice-chat/main/README.md",
-      "version": "1.1",
+      "version": "1.2",
       "stars": 2,
       "MdtModID": "voice chat"
     },
@@ -3533,7 +3533,7 @@
       "name": "Asteroid bases",
       "repo": "https://github.com/msavers089-boop/asteroid-bases",
       "readme": "https://raw.githubusercontent.com/msavers089-boop/Asteroid-bases/main/README.md",
-      "version": "1.83",
+      "version": "1.85",
       "stars": 2,
       "MdtModID": "asteroidbasesmsavers"
     },
@@ -3541,7 +3541,7 @@
       "name": "Erekir Resonator",
       "repo": "https://github.com/msavers089-boop/erekir-resonator",
       "readme": "https://raw.githubusercontent.com/msavers089-boop/Erekir-Resonator/main/README.md",
-      "version": "0.8.1",
+      "version": "1.9",
       "stars": 2,
       "MdtModID": "erekir-resonator-mls29dg"
     },
@@ -3834,6 +3834,14 @@
       "MdtModID": "单位发射台"
     },
     {
+      "name": "Project: Overthrow",
+      "repo": "https://github.com/zeta-gl1tch-eatsuranium/proj-overthrow",
+      "readme": "https://raw.githubusercontent.com/Zeta-Gl1tch-EatsUranium/proj-overthrow/main/README.md",
+      "version": "Alpha 0.0.1",
+      "stars": 2,
+      "MdtModID": "pot"
+    },
+    {
       "name": "lottery mod（抽卡模拟）",
       "repo": "https://github.com/zxcv4826/lotterymodmirror",
       "readme": "https://raw.githubusercontent.com/zxcv4826/LotteryModMirror/main/README.md",
@@ -3992,14 +4000,6 @@
       "version": "v0.1",
       "stars": 1,
       "MdtModID": "forts-tower-mod"
-    },
-    {
-      "name": "Wardustry",
-      "repo": "https://github.com/chax0180/wardustry",
-      "readme": null,
-      "version": "0.0",
-      "stars": 1,
-      "MdtModID": "war"
     }
   ]
 }
