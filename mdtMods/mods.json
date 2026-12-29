@@ -2453,7 +2453,7 @@
       "name": "Depthustry",
       "repo": "https://github.com/alexban01/depthustry",
       "readme": "https://raw.githubusercontent.com/alexban01/Depthustry/main/README.md",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "stars": 3,
       "MdtModID": "depthustry"
     },
@@ -2893,7 +2893,7 @@
       "name": "MindTranslator",
       "repo": "https://github.com/trmuhittin/mindtranslator",
       "readme": "https://raw.githubusercontent.com/TRMuhittin/MindTranslator/main/README.md",
-      "version": "2.4",
+      "version": "2.5",
       "stars": 3,
       "MdtModID": "mindtranslator"
     },
