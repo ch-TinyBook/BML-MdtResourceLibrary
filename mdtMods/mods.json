@@ -182,7 +182,7 @@
       "repo": "https://github.com/deercarbonate/azimuth",
       "readme": "https://raw.githubusercontent.com/DeerCarbonate/Azimuth/main/README.md",
       "version": "0.52",
-      "stars": 64,
+      "stars": 65,
       "MdtModID": "azimut"
     },
     {
@@ -206,7 +206,7 @@
       "repo": "https://github.com/mindustry-antigrief/installer",
       "readme": "https://raw.githubusercontent.com/mindustry-antigrief/installer/master/README.md",
       "version": "1.2.5",
-      "stars": 61,
+      "stars": 62,
       "MdtModID": "fooinstaller"
     },
     {
@@ -362,10 +362,18 @@
       "MdtModID": "corpuscles"
     },
     {
+      "name": "anime units display",
+      "repo": "https://github.com/aazamitsu/anime-units-display",
+      "readme": "https://raw.githubusercontent.com/aazamitsu/anime-units-display/main/README.md",
+      "version": "1.2",
+      "stars": 35,
+      "MdtModID": "anime-units-display"
+    },
+    {
       "name": "Neon / 氖",
       "repo": "https://github.com/determination-wind/neon",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Neon/main/README.md",
-      "version": "200016",
+      "version": "200018",
       "stars": 35,
       "MdtModID": "neon"
     },
@@ -376,14 +384,6 @@
       "version": "0.2",
       "stars": 35,
       "MdtModID": "erekirliquefied"
-    },
-    {
-      "name": "anime units display",
-      "repo": "https://github.com/aazamitsu/anime-units-display",
-      "readme": "https://raw.githubusercontent.com/aazamitsu/anime-units-display/main/README.md",
-      "version": "1.2",
-      "stars": 34,
-      "MdtModID": "anime-units-display"
     },
     {
       "name": "Echo Fleet",
@@ -482,20 +482,20 @@
       "MdtModID": "hjsonpp"
     },
     {
-      "name": "Logic Sugar",
-      "repo": "https://github.com/determination-wind/logicsugar",
-      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.7.2",
-      "stars": 26,
-      "MdtModID": "logicsugar"
-    },
-    {
       "name": "MultiCrafter",
       "repo": "https://github.com/jojofr1/multicrafter",
       "readme": "https://raw.githubusercontent.com/JojoFR1/MultiCrafter/main/README.md",
       "version": "1.5.4",
-      "stars": 26,
+      "stars": 27,
       "MdtModID": "multicrafter"
+    },
+    {
+      "name": "Logic Sugar",
+      "repo": "https://github.com/determination-wind/logicsugar",
+      "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
+      "version": "6.7.3",
+      "stars": 26,
+      "MdtModID": "logicsugar"
     },
     {
       "name": "Project Viscott",
@@ -621,7 +621,7 @@
       "name": "Virtuality",
       "repo": "https://github.com/bttodi/virtuality",
       "readme": null,
-      "version": "v8-misanthrope-fix-2",
+      "version": "v8-entropy",
       "stars": 19,
       "MdtModID": "virtuality"
     },
@@ -634,6 +634,14 @@
       "MdtModID": "duoenhanced"
     },
     {
+      "name": "Your custom battleship",
+      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
+      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
+      "version": "8.4.11",
+      "stars": 18,
+      "MdtModID": "your custom battleship"
+    },
+    {
       "name": "OP Things",
       "repo": "https://github.com/abezinn/op-mod",
       "readme": "https://raw.githubusercontent.com/Abezinn/OP-Mod/1.x/README.md",
@@ -642,18 +650,10 @@
       "MdtModID": "op-things"
     },
     {
-      "name": "Your custom battleship",
-      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
-      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
-      "version": "8.4.11",
-      "stars": 17,
-      "MdtModID": "your custom battleship"
-    },
-    {
       "name": "More Custom Settings",
       "repo": "https://github.com/lu69159/morecustomsettings",
       "readme": "https://raw.githubusercontent.com/lu69159/MoreCustomSettings/main/README.md",
-      "version": "1.13.5",
+      "version": "1.13.6",
       "stars": 17,
       "MdtModID": "mcs"
     },
@@ -1042,6 +1042,14 @@
       "MdtModID": "原版拓展"
     },
     {
+      "name": "Forgotten Depths",
+      "repo": "https://github.com/routerxdd/forgotten-depths",
+      "readme": "https://raw.githubusercontent.com/RouterXdd/Forgotten-Depths/main/README.md",
+      "version": "0.1A",
+      "stars": 11,
+      "MdtModID": "fd"
+    },
+    {
       "name": "Operation: Aziris",
       "repo": "https://github.com/slashkig/astranium-mod",
       "readme": "https://raw.githubusercontent.com/slashkig/Astranium-Mod/main/README.md",
@@ -1162,14 +1170,6 @@
       "MdtModID": "project-b"
     },
     {
-      "name": "Forgotten Depths",
-      "repo": "https://github.com/routerxdd/forgotten-depths",
-      "readme": "https://raw.githubusercontent.com/RouterXdd/Forgotten-Depths/main/README.md",
-      "version": "0.1A",
-      "stars": 10,
-      "MdtModID": "fd"
-    },
-    {
       "name": "Mobile Console",
       "repo": "https://github.com/samielxd/mobileconsole",
       "readme": "https://raw.githubusercontent.com/SamielXD/MobileConsole/main/README.md",
@@ -1192,6 +1192,14 @@
       "version": "0.6.6",
       "stars": 10,
       "MdtModID": "jp"
+    },
+    {
+      "name": "Extended Erekir Campaign",
+      "repo": "https://github.com/a-r-k-n-e-t/extended-erekir-campaign",
+      "readme": "https://raw.githubusercontent.com/A-R-K-N-E-T/Extended-Erekir-Campaign/master/README.md",
+      "version": "[red]1.2 beta",
+      "stars": 9,
+      "MdtModID": "eec"
     },
     {
       "name": "Tantros",
@@ -1328,14 +1336,6 @@
       "version": "REPLACEME",
       "stars": 8,
       "MdtModID": "bridging"
-    },
-    {
-      "name": "Extended Erekir Campaign",
-      "repo": "https://github.com/a-r-k-n-e-t/extended-erekir-campaign",
-      "readme": "https://raw.githubusercontent.com/A-R-K-N-E-T/Extended-Erekir-Campaign/master/README.md",
-      "version": "[red]1.2 beta",
-      "stars": 8,
-      "MdtModID": "eec"
     },
     {
       "name": "Stealth Path / 偷袭小道",
@@ -1650,6 +1650,14 @@
       "MdtModID": "erekir-reworked"
     },
     {
+      "name": "Endless Wars",
+      "repo": "https://github.com/kjeraganderr/endless-wars",
+      "readme": "https://raw.githubusercontent.com/KjeraGanderr/Endless-wars/main/README.md",
+      "version": "0.9.15",
+      "stars": 6,
+      "MdtModID": "endless wars"
+    },
+    {
       "name": "Viridium",
       "repo": "https://github.com/kyokonagaro/viridium",
       "readme": "https://raw.githubusercontent.com/KyokoNagaro/Viridium/main/README.md",
@@ -1858,14 +1866,6 @@
       "MdtModID": "factory-scope"
     },
     {
-      "name": "Endless Wars",
-      "repo": "https://github.com/kjeraganderr/endless-wars",
-      "readme": "https://raw.githubusercontent.com/KjeraGanderr/Endless-wars/main/README.md",
-      "version": "0.9.15",
-      "stars": 5,
-      "MdtModID": "endless wars"
-    },
-    {
       "name": "ERA.Dark",
       "repo": "https://github.com/llliiilii/era.dark",
       "readme": "https://raw.githubusercontent.com/lllIIIlII/ERA.Dark/main/README.md",
@@ -1957,7 +1957,7 @@
       "name": "Mindustry Shaders",
       "repo": "https://github.com/redeagle0705/shinny-dustry",
       "readme": "https://raw.githubusercontent.com/redeagle0705/Shinny-Dustry/main/README.md",
-      "version": "0.2.14",
+      "version": "0.2.15",
       "stars": 5,
       "MdtModID": "mshaders"
     },
@@ -2549,7 +2549,7 @@
       "name": "PinyinSearchSupport / 拼音搜索支持",
       "repo": "https://github.com/determination-wind/pinyinsearchsupport",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/PinyinSearchSupport/main/README.md",
-      "version": "2.3.2",
+      "version": "2.3.3",
       "stars": 3,
       "MdtModID": "pinyinsearchsupport-dev"
     },
@@ -2725,7 +2725,7 @@
       "name": "MomijiLib",
       "repo": "https://github.com/momiji142857/momijilib",
       "readme": "https://raw.githubusercontent.com/Momiji142857/MomijiLib/master/README.md",
-      "version": "1.7.3",
+      "version": "2.0.0",
       "stars": 3,
       "MdtModID": "momiji-lib"
     },
@@ -2893,7 +2893,7 @@
       "name": "MindTranslator",
       "repo": "https://github.com/trmuhittin/mindtranslator",
       "readme": "https://raw.githubusercontent.com/TRMuhittin/MindTranslator/main/README.md",
-      "version": "2.5",
+      "version": "2.5.2",
       "stars": 3,
       "MdtModID": "mindtranslator"
     },
@@ -3109,7 +3109,7 @@
       "name": "Destruction Mod",
       "repo": "https://github.com/condorinavyblue/destruction-mod",
       "readme": null,
-      "version": "0.8.8",
+      "version": "0.9",
       "stars": 2,
       "MdtModID": "destructionmod"
     },
@@ -3490,6 +3490,14 @@
       "MdtModID": "mainindustry"
     },
     {
+      "name": "Mod editor",
+      "repo": "https://github.com/meleych/modding-tools-melu",
+      "readme": "https://raw.githubusercontent.com/Meleych/modding-tools-melu/main/README.md",
+      "version": "Build 5",
+      "stars": 2,
+      "MdtModID": "modding-tools-melu"
+    },
+    {
       "name": "Trieg",
       "repo": "https://github.com/meleych/trieg-melu",
       "readme": null,
@@ -3682,6 +3690,14 @@
       "MdtModID": "anser erekir"
     },
     {
+      "name": "GifToLogic",
+      "repo": "https://github.com/sebmeister2077/giftologic-mod",
+      "readme": "https://raw.githubusercontent.com/sebmeister2077/GifToLogic-Mod/master/README.md",
+      "version": "1.1.1",
+      "stars": 2,
+      "MdtModID": "giftologic"
+    },
+    {
       "name": "Bundles: Elemental Languages",
       "repo": "https://github.com/seraphalim4404/elemental-languages",
       "readme": "https://raw.githubusercontent.com/Seraphalim4404/elemental-languages/main/README.md",
@@ -3866,6 +3882,14 @@
       "MdtModID": "turretautofill-mobile"
     },
     {
+      "name": "Schematic Tidy",
+      "repo": "https://github.com/713712/schematictidy",
+      "readme": "https://raw.githubusercontent.com/713712/SchematicTidy/main/README.md",
+      "version": "1.1",
+      "stars": 1,
+      "MdtModID": "schematic-tidy"
+    },
+    {
       "name": "NiveaMelt",
       "repo": "https://github.com/7amithorn/niveamelt",
       "readme": "https://raw.githubusercontent.com/7amithorn/NiveaMelt/main/README.md",
@@ -3976,30 +4000,6 @@
       "version": "0.2.0",
       "stars": 1,
       "MdtModID": "faster-processors"
-    },
-    {
-      "name": "Tunnel Factory",
-      "repo": "https://github.com/bros2man/tunnel-factory",
-      "readme": "https://raw.githubusercontent.com/Bros2Man/Tunnel-Factory/main/README.md",
-      "version": "15.0",
-      "stars": 1,
-      "MdtModID": "tunnel-digger"
-    },
-    {
-      "name": "New Content Music Pack",
-      "repo": "https://github.com/chaoticans-modding-team/new-content-music",
-      "readme": "https://raw.githubusercontent.com/Chaoticans-modding-team/New-Content-Music/main/README.md",
-      "version": "8x8",
-      "stars": 1,
-      "MdtModID": "newunitsmusic"
-    },
-    {
-      "name": "Forts: Tower Mod",
-      "repo": "https://github.com/charithard/fortstowermod",
-      "readme": "https://raw.githubusercontent.com/charithard/fortsTowerMod/main/README.md",
-      "version": "v0.1",
-      "stars": 1,
-      "MdtModID": "forts-tower-mod"
     }
   ]
 }
