@@ -6,7 +6,7 @@
       "repo": "https://github.com/yuria-shikibe/newhorizonmod",
       "readme": "https://raw.githubusercontent.com/Yuria-Shikibe/NewHorizonMod/main/README.md",
       "version": "1.2 beta",
-      "stars": 662,
+      "stars": 663,
       "MdtModID": "new-horizon"
     },
     {
@@ -14,7 +14,7 @@
       "repo": "https://github.com/aureusstratus/exogenesis",
       "readme": "https://raw.githubusercontent.com/AureusStratus/ExoGenesis/main/README.md",
       "version": "[blue]1.9.1",
-      "stars": 473,
+      "stars": 474,
       "MdtModID": "exogenesisold"
     },
     {
@@ -30,7 +30,7 @@
       "repo": "https://github.com/catana791/asthosus",
       "readme": "https://raw.githubusercontent.com/Catana791/Asthosus/main/README.md",
       "version": "1.7.5",
-      "stars": 286,
+      "stars": 287,
       "MdtModID": "asthosus"
     },
     {
@@ -485,7 +485,7 @@
       "name": "MultiCrafter",
       "repo": "https://github.com/jojofr1/multicrafter",
       "readme": "https://raw.githubusercontent.com/JojoFR1/MultiCrafter/main/README.md",
-      "version": "1.5.4",
+      "version": "1.6.0",
       "stars": 27,
       "MdtModID": "multicrafter"
     },
@@ -802,6 +802,14 @@
       "MdtModID": "meld2"
     },
     {
+      "name": "Cursed Bundles",
+      "repo": "https://github.com/wantechfan/mindustry-cursed-bundles",
+      "readme": "https://raw.githubusercontent.com/Wantechfan/mindustry-cursed-bundles/main/README.md",
+      "version": "1.13",
+      "stars": 14,
+      "MdtModID": "cursed-bundles"
+    },
+    {
       "name": "Schematic Parse",
       "repo": "https://github.com/blackdeluxecat/schematicparse",
       "readme": "https://raw.githubusercontent.com/BlackDeluxeCat/SchematicParse/master/README.md",
@@ -896,14 +904,6 @@
       "version": "1.6",
       "stars": 13,
       "MdtModID": "comunity-musics"
-    },
-    {
-      "name": "Cursed Bundles",
-      "repo": "https://github.com/wantechfan/mindustry-cursed-bundles",
-      "readme": "https://raw.githubusercontent.com/Wantechfan/mindustry-cursed-bundles/main/README.md",
-      "version": "1.13",
-      "stars": 13,
-      "MdtModID": "cursed-bundles"
     },
     {
       "name": "Kill Reward Mod",
@@ -2141,7 +2141,7 @@
       "name": "Cryon'Sun",
       "repo": "https://github.com/bowen-h0/mindustry-mod-cryon",
       "readme": "https://raw.githubusercontent.com/bowen-H0/mindustry-MOD-Cryon/master/README.md",
-      "version": "28.0.0",
+      "version": "40.0.0",
       "stars": 4,
       "MdtModID": "cryon"
     },
@@ -2893,7 +2893,7 @@
       "name": "MindTranslator",
       "repo": "https://github.com/trmuhittin/mindtranslator",
       "readme": "https://raw.githubusercontent.com/TRMuhittin/MindTranslator/main/README.md",
-      "version": "2.5.2",
+      "version": "2.5.4",
       "stars": 3,
       "MdtModID": "mindtranslator"
     },
