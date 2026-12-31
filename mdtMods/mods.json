@@ -2045,7 +2045,7 @@
       "name": "MindTranslator",
       "repo": "https://github.com/trmuhittin/mindtranslator",
       "readme": "https://raw.githubusercontent.com/TRMuhittin/MindTranslator/main/README.md",
-      "version": "2.5.4",
+      "version": "2.6.0",
       "stars": 5,
       "MdtModID": "mindtranslator"
     },
@@ -2453,7 +2453,7 @@
       "name": "Depthustry",
       "repo": "https://github.com/alexban01/depthustry",
       "readme": "https://raw.githubusercontent.com/alexban01/Depthustry/main/README.md",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "stars": 3,
       "MdtModID": "depthustry"
     },
@@ -3453,7 +3453,7 @@
       "name": "Achievements Tab",
       "repo": "https://github.com/lainoy/achievements_tab",
       "readme": "https://raw.githubusercontent.com/lainoy/Achievements_tab/main/README.md",
-      "version": "1.3",
+      "version": "1.3.3",
       "stars": 2,
       "MdtModID": "achievements-tab"
     },
@@ -3496,6 +3496,14 @@
       "version": "1",
       "stars": 2,
       "MdtModID": "inversedustry"
+    },
+    {
+      "name": "Mindustry Coach [WIP]",
+      "repo": "https://github.com/lethyle/mindustry-coach",
+      "readme": "https://raw.githubusercontent.com/Lethyle/Mindustry-Coach/master/README.md",
+      "version": "1.0.0.beta.1",
+      "stars": 2,
+      "MdtModID": "mindustry-coach"
     },
     {
       "name": "Exogenesis: Aftershock",
@@ -3992,14 +4000,6 @@
       "version": "1.0",
       "stars": 1,
       "MdtModID": "unit-spawm"
-    },
-    {
-      "name": "Water Reflections Mod",
-      "repo": "https://github.com/b-919/water-reflections",
-      "readme": "https://raw.githubusercontent.com/b-919/Water-Reflections/main/README.md",
-      "version": "2.1.1",
-      "stars": 1,
-      "MdtModID": "b919-waterreflection"
     }
   ]
 }
