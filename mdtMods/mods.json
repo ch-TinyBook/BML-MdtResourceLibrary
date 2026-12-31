@@ -6,7 +6,7 @@
       "repo": "https://github.com/yuria-shikibe/newhorizonmod",
       "readme": "https://raw.githubusercontent.com/Yuria-Shikibe/NewHorizonMod/main/README.md",
       "version": "1.2 beta",
-      "stars": 663,
+      "stars": 665,
       "MdtModID": "new-horizon"
     },
     {
@@ -14,7 +14,7 @@
       "repo": "https://github.com/aureusstratus/exogenesis",
       "readme": "https://raw.githubusercontent.com/AureusStratus/ExoGenesis/main/README.md",
       "version": "[blue]1.9.1",
-      "stars": 474,
+      "stars": 475,
       "MdtModID": "exogenesisold"
     },
     {
@@ -22,7 +22,7 @@
       "repo": "https://github.com/sk7725/betamindy",
       "readme": "https://raw.githubusercontent.com/sk7725/BetaMindy/v8-beta/README.md",
       "version": "2.0-159",
-      "stars": 379,
+      "stars": 380,
       "MdtModID": "betamindy"
     },
     {
@@ -30,15 +30,15 @@
       "repo": "https://github.com/catana791/asthosus",
       "readme": "https://raw.githubusercontent.com/Catana791/Asthosus/main/README.md",
       "version": "1.7.5",
-      "stars": 287,
+      "stars": 288,
       "MdtModID": "asthosus"
     },
     {
       "name": "Mindustry Tool",
       "repo": "https://github.com/mindustrytool/mindustrytoolmod",
       "readme": "https://raw.githubusercontent.com/MindustryTool/MindustryToolMod/main/README.md",
-      "version": "v5.5.37-v8",
-      "stars": 267,
+      "version": "v5.6.0-v8",
+      "stars": 268,
       "MdtModID": "mindustry-tool"
     },
     {
@@ -182,7 +182,7 @@
       "repo": "https://github.com/deercarbonate/azimuth",
       "readme": "https://raw.githubusercontent.com/DeerCarbonate/Azimuth/main/README.md",
       "version": "0.52",
-      "stars": 65,
+      "stars": 66,
       "MdtModID": "azimut"
     },
     {
@@ -626,20 +626,20 @@
       "MdtModID": "virtuality"
     },
     {
+      "name": "Your custom battleship",
+      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
+      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
+      "version": "8.4.11",
+      "stars": 19,
+      "MdtModID": "your custom battleship"
+    },
+    {
       "name": "DuoEnhanced",
       "repo": "https://github.com/gwapowo/duoenhanced",
       "readme": "https://raw.githubusercontent.com/Gwapowo/DuoEnhanced/master/README.md",
       "version": "0.10",
       "stars": 19,
       "MdtModID": "duoenhanced"
-    },
-    {
-      "name": "Your custom battleship",
-      "repo": "https://github.com/d2709b/ycb-your-custom-battleship",
-      "readme": "https://raw.githubusercontent.com/d2709b/YCB-your-custom-battleship/main/README.md",
-      "version": "8.4.11",
-      "stars": 18,
-      "MdtModID": "your custom battleship"
     },
     {
       "name": "OP Things",
@@ -714,6 +714,14 @@
       "MdtModID": "camod"
     },
     {
+      "name": "[ Better Vanilla ]",
+      "repo": "https://github.com/hao-1337/mindustry-better-vanilla",
+      "readme": "https://raw.githubusercontent.com/Hao-1337/mindustry-better-vanilla/master/README.md",
+      "version": "1.10.2",
+      "stars": 15,
+      "MdtModID": "hao1337-mod"
+    },
+    {
       "name": "Hallucinogen",
       "repo": "https://github.com/meepoffaith/hallucinogen",
       "readme": "https://raw.githubusercontent.com/MEEPofFaith/hallucinogen/master/README.md",
@@ -776,14 +784,6 @@
       "version": "v0.8.2",
       "stars": 14,
       "MdtModID": "hld"
-    },
-    {
-      "name": "[ Better Vanilla ]",
-      "repo": "https://github.com/hao-1337/mindustry-better-vanilla",
-      "readme": "https://raw.githubusercontent.com/Hao-1337/mindustry-better-vanilla/master/README.md",
-      "version": "1.10.2",
-      "stars": 14,
-      "MdtModID": "hao1337-mod"
     },
     {
       "name": "Etigei Exile",
@@ -1514,6 +1514,14 @@
       "MdtModID": "revengeance"
     },
     {
+      "name": "Erekir Reworked",
+      "repo": "https://github.com/gh-doot/erekir-reworked",
+      "readme": "https://raw.githubusercontent.com/gh-doot/erekir-reworked/main/README.md",
+      "version": "1.0",
+      "stars": 7,
+      "MdtModID": "erekir-reworked"
+    },
+    {
       "name": "Endfield Industry Lib终末地工业Lib",
       "repo": "https://github.com/hollow-yk/endfield_industry_lib",
       "readme": "https://raw.githubusercontent.com/Hollow-YK/Endfield_Industry_Lib/master/README.md",
@@ -1642,14 +1650,6 @@
       "MdtModID": "cmtc"
     },
     {
-      "name": "Erekir Reworked",
-      "repo": "https://github.com/gh-doot/erekir-reworked",
-      "readme": "https://raw.githubusercontent.com/gh-doot/erekir-reworked/main/README.md",
-      "version": "1.0",
-      "stars": 6,
-      "MdtModID": "erekir-reworked"
-    },
-    {
       "name": "Endless Wars",
       "repo": "https://github.com/kjeraganderr/endless-wars",
       "readme": "https://raw.githubusercontent.com/KjeraGanderr/Endless-wars/main/README.md",
@@ -1682,7 +1682,7 @@
       "MdtModID": "rusted-dunes"
     },
     {
-      "name": "NeoWex v1.0.58 T",
+      "name": "NeoWex v1.0.63 T",
       "repo": "https://github.com/newxaky/neowex",
       "readme": "https://raw.githubusercontent.com/NewXaky/NeoWex/main/README.md",
       "version": "v1.0.58",
@@ -1818,6 +1818,14 @@
       "MdtModID": "iron"
     },
     {
+      "name": "Campaign Server Side",
+      "repo": "https://github.com/colorgarden/campaignserverside",
+      "readme": "https://raw.githubusercontent.com/colorgarden/CampaignServerSide/main/README.md",
+      "version": "1.0.0",
+      "stars": 5,
+      "MdtModID": "campaign server side"
+    },
+    {
       "name": "More-details更多描述",
       "repo": "https://github.com/determination-wind/more-details",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/More-details/main/README.md",
@@ -1925,7 +1933,7 @@
       "name": "Erekir: Unknown Signal",
       "repo": "https://github.com/pil1234567890987654321-prog/erekir-unknown-signal",
       "readme": "https://raw.githubusercontent.com/pil1234567890987654321-prog/Erekir-Unknown-Signal/main/README.md",
-      "version": "v1.1",
+      "version": "v1.2",
       "stars": 5,
       "MdtModID": "erekir-lost-sectors"
     },
@@ -2032,6 +2040,14 @@
       "version": "1.9.1",
       "stars": 5,
       "MdtModID": "mod-engine"
+    },
+    {
+      "name": "MindTranslator",
+      "repo": "https://github.com/trmuhittin/mindtranslator",
+      "readme": "https://raw.githubusercontent.com/TRMuhittin/MindTranslator/main/README.md",
+      "version": "2.5.4",
+      "stars": 5,
+      "MdtModID": "mindtranslator"
     },
     {
       "name": "floralia",
@@ -2162,14 +2178,6 @@
       "MdtModID": "tt-contentpack"
     },
     {
-      "name": "Campaign Server Side",
-      "repo": "https://github.com/colorgarden/campaignserverside",
-      "readme": "https://raw.githubusercontent.com/colorgarden/CampaignServerSide/main/README.md",
-      "version": "1.0.0",
-      "stars": 4,
-      "MdtModID": "campaign server side"
-    },
-    {
       "name": "MindurkaCompat",
       "repo": "https://github.com/darkdustry-coders/mindurkacompat",
       "readme": "https://raw.githubusercontent.com/Darkdustry-Coders/MindurkaCompat/master/README.md",
@@ -2298,14 +2306,6 @@
       "MdtModID": "time-factor 2"
     },
     {
-      "name": "Neo-Dustry",
-      "repo": "https://github.com/nikitapos/neo-dustry",
-      "readme": "https://raw.githubusercontent.com/NikitaPos/neo-dustry/main/README.md",
-      "version": "v1.3.1",
-      "stars": 4,
-      "MdtModID": "neo-dustry"
-    },
-    {
       "name": "创世神核心加载系统前置",
       "repo": "https://github.com/no9527dada/ctcoresystem",
       "readme": null,
@@ -2357,7 +2357,7 @@
       "name": "Endustry",
       "repo": "https://github.com/sonip362/endustry",
       "readme": "https://raw.githubusercontent.com/sonip362/Endustry/main/README.md",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "stars": 4,
       "MdtModID": "endustry"
     },
@@ -2698,6 +2698,14 @@
       "MdtModID": "logic-extend"
     },
     {
+      "name": "Mod editor",
+      "repo": "https://github.com/meleych/modding-tools-melu",
+      "readme": "https://raw.githubusercontent.com/Meleych/modding-tools-melu/main/README.md",
+      "version": "Build 5",
+      "stars": 3,
+      "MdtModID": "modding-tools-melu"
+    },
+    {
       "name": "NuclearPowerLeak",
       "repo": "https://github.com/middleegg/nuclearpowerleak",
       "readme": "https://raw.githubusercontent.com/middleegg/NuclearPowerLeak/master/README.md",
@@ -2842,6 +2850,14 @@
       "MdtModID": "cringe"
     },
     {
+      "name": "Dimension",
+      "repo": "https://github.com/sadnexz/dimension",
+      "readme": "https://raw.githubusercontent.com/SadNexZ/Dimension/main/README.md",
+      "version": "beta 1.0",
+      "stars": 3,
+      "MdtModID": "dimension-view"
+    },
+    {
       "name": "Autocrafter",
       "repo": "https://github.com/sap5fir/autocrafter",
       "readme": null,
@@ -2874,6 +2890,14 @@
       "MdtModID": "rosamachina"
     },
     {
+      "name": "Erekir-092",
+      "repo": "https://github.com/skyeboxuwu/erekir-092",
+      "readme": "https://raw.githubusercontent.com/skyeboxuwu/Erekir-092/main/README.md",
+      "version": "0.2",
+      "stars": 3,
+      "MdtModID": "erekir092"
+    },
+    {
       "name": "Moddy Mod",
       "repo": "https://github.com/somenamemindustry/mody",
       "readme": "https://raw.githubusercontent.com/SomeNameMindustry/Mody/main/README.md",
@@ -2888,14 +2912,6 @@
       "version": "made for 157 (v8)",
       "stars": 3,
       "MdtModID": "more-team-regions"
-    },
-    {
-      "name": "MindTranslator",
-      "repo": "https://github.com/trmuhittin/mindtranslator",
-      "readme": "https://raw.githubusercontent.com/TRMuhittin/MindTranslator/main/README.md",
-      "version": "2.5.4",
-      "stars": 3,
-      "MdtModID": "mindtranslator"
     },
     {
       "name": "Force Landscape Toggle",
@@ -2960,6 +2976,14 @@
       "version": "4.3.9",
       "stars": 3,
       "MdtModID": "kotlin-runtime"
+    },
+    {
+      "name": "Project: Overthrow",
+      "repo": "https://github.com/zeta-gl1tch-eatsuranium/proj-overthrow",
+      "readme": "https://raw.githubusercontent.com/Zeta-Gl1tch-EatsUranium/proj-overthrow/main/README.md",
+      "version": "Alpha 0.0.1",
+      "stars": 3,
+      "MdtModID": "pot"
     },
     {
       "name": "Holy Light",
@@ -3426,6 +3450,30 @@
       "MdtModID": "kernelit-schemepack"
     },
     {
+      "name": "Achievements Tab",
+      "repo": "https://github.com/lainoy/achievements_tab",
+      "readme": "https://raw.githubusercontent.com/lainoy/Achievements_tab/main/README.md",
+      "version": "1.3",
+      "stars": 2,
+      "MdtModID": "achievements-tab"
+    },
+    {
+      "name": "Erekir Fracture",
+      "repo": "https://github.com/lainoy/erekir_fracture",
+      "readme": "https://raw.githubusercontent.com/lainoy/Erekir_fracture/main/README.md",
+      "version": "1.1",
+      "stars": 2,
+      "MdtModID": "erekir-fracture"
+    },
+    {
+      "name": "Erekir Processor",
+      "repo": "https://github.com/lainoy/erekir_processor",
+      "readme": "https://raw.githubusercontent.com/lainoy/Erekir_processor/main/README.md",
+      "version": "1.0",
+      "stars": 2,
+      "MdtModID": "advanced-processor"
+    },
+    {
       "name": "AttaraX Mod-Pack",
       "repo": "https://github.com/lamamega/attarax-modpack",
       "readme": null,
@@ -3490,14 +3538,6 @@
       "MdtModID": "mainindustry"
     },
     {
-      "name": "Mod editor",
-      "repo": "https://github.com/meleych/modding-tools-melu",
-      "readme": "https://raw.githubusercontent.com/Meleych/modding-tools-melu/main/README.md",
-      "version": "Build 5",
-      "stars": 2,
-      "MdtModID": "modding-tools-melu"
-    },
-    {
       "name": "Trieg",
       "repo": "https://github.com/meleych/trieg-melu",
       "readme": null,
@@ -3549,7 +3589,7 @@
       "name": "Erekir Resonator",
       "repo": "https://github.com/msavers089-boop/erekir-resonator",
       "readme": "https://raw.githubusercontent.com/msavers089-boop/Erekir-Resonator/main/README.md",
-      "version": "1.9",
+      "version": "2.2",
       "stars": 2,
       "MdtModID": "erekir-resonator-mls29dg"
     },
@@ -3658,14 +3698,6 @@
       "MdtModID": "modustrybridge"
     },
     {
-      "name": "Dimension",
-      "repo": "https://github.com/sadnexz/dimension",
-      "readme": "https://raw.githubusercontent.com/SadNexZ/Dimension/main/README.md",
-      "version": "beta 1.0",
-      "stars": 2,
-      "MdtModID": "dimension-view"
-    },
-    {
       "name": "EXTIRPATION BETA (English)",
       "repo": "https://github.com/sagittarius1819/extirpationmod",
       "readme": "https://raw.githubusercontent.com/Sagittarius1819/extirpationmod/main/README.md",
@@ -3706,14 +3738,6 @@
       "MdtModID": "elemental-languages"
     },
     {
-      "name": "Erekir-092",
-      "repo": "https://github.com/skyeboxuwu/erekir-092",
-      "readme": "https://raw.githubusercontent.com/skyeboxuwu/Erekir-092/main/README.md",
-      "version": "0.2",
-      "stars": 2,
-      "MdtModID": "erekir092"
-    },
-    {
       "name": "NOVA-",
       "repo": "https://github.com/sock-devourer/nova-",
       "readme": null,
@@ -3733,7 +3757,7 @@
       "name": "NewHorizon Texture Pack",
       "repo": "https://github.com/t555-837/nh-newhorizon-texture-pack",
       "readme": "https://raw.githubusercontent.com/T555-837/NH-NewHorizon-Texture-Pack/main/README.md",
-      "version": "1.2",
+      "version": "1.3",
       "stars": 2,
       "MdtModID": "new-horizon-texture-pack"
     },
@@ -3744,6 +3768,14 @@
       "version": "0.1.1 alpha",
       "stars": 2,
       "MdtModID": "caelum-ardens"
+    },
+    {
+      "name": "EXOPROSOPA НА РУССКОМ",
+      "repo": "https://github.com/tirpis/exoprosopa-on-russian",
+      "readme": null,
+      "version": "0.1",
+      "stars": 2,
+      "MdtModID": "exoprosopa на русском"
     },
     {
       "name": " A New Hope.",
@@ -3802,6 +3834,14 @@
       "MdtModID": "advanced-canvas-plus-img-to-canvas-schematic"
     },
     {
+      "name": "ЧИЧТЫ",
+      "repo": "https://github.com/welloty/chichti",
+      "readme": "https://raw.githubusercontent.com/Welloty/chichti/main/README.md",
+      "version": "1.8",
+      "stars": 2,
+      "MdtModID": "chichts-menu"
+    },
+    {
       "name": "Jarate-Mod",
       "repo": "https://github.com/westycj/jarate-mod",
       "readme": "https://raw.githubusercontent.com/Westycj/Jarate-Mod/main/README.md",
@@ -3848,14 +3888,6 @@
       "version": "formal-01",
       "stars": 2,
       "MdtModID": "单位发射台"
-    },
-    {
-      "name": "Project: Overthrow",
-      "repo": "https://github.com/zeta-gl1tch-eatsuranium/proj-overthrow",
-      "readme": "https://raw.githubusercontent.com/Zeta-Gl1tch-EatsUranium/proj-overthrow/main/README.md",
-      "version": "Alpha 0.0.1",
-      "stars": 2,
-      "MdtModID": "pot"
     },
     {
       "name": "lottery mod（抽卡模拟）",
@@ -3968,38 +4000,6 @@
       "version": "2.1.1",
       "stars": 1,
       "MdtModID": "b919-waterreflection"
-    },
-    {
-      "name": "Farborne Dynamics",
-      "repo": "https://github.com/beonicwulf/dynamics",
-      "readme": "https://raw.githubusercontent.com/Beonicwulf/dynamics/master/README.md",
-      "version": "Alpha-1.3",
-      "stars": 1,
-      "MdtModID": "dy"
-    },
-    {
-      "name": "冰工厂",
-      "repo": "https://github.com/bldyy/bingc",
-      "readme": "https://raw.githubusercontent.com/bldyy/bingc/master/README.md",
-      "version": "1.0",
-      "stars": 1,
-      "MdtModID": "ice factory"
-    },
-    {
-      "name": "PHIGHTING! THE BLACKROCK DIVISION",
-      "repo": "https://github.com/bluedoves3821/phighting-the-blackrock-division",
-      "readme": "https://raw.githubusercontent.com/BlueDoves3821/phighting-the-blackrock-division/main/README.md",
-      "version": "Alpha 0.26",
-      "stars": 1,
-      "MdtModID": "phighting-the-blackrock-division"
-    },
-    {
-      "name": "Faster Processors",
-      "repo": "https://github.com/bndlett/faster-processors",
-      "readme": "https://raw.githubusercontent.com/BnDLett/faster-processors/master/README.md",
-      "version": "0.2.0",
-      "stars": 1,
-      "MdtModID": "faster-processors"
     }
   ]
 }
