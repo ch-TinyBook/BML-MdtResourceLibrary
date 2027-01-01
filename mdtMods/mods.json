@@ -6,7 +6,7 @@
       "repo": "https://github.com/yuria-shikibe/newhorizonmod",
       "readme": "https://raw.githubusercontent.com/Yuria-Shikibe/NewHorizonMod/main/README.md",
       "version": "1.2 beta",
-      "stars": 665,
+      "stars": 668,
       "MdtModID": "new-horizon"
     },
     {
@@ -14,7 +14,7 @@
       "repo": "https://github.com/aureusstratus/exogenesis",
       "readme": "https://raw.githubusercontent.com/AureusStratus/ExoGenesis/main/README.md",
       "version": "[blue]1.9.1",
-      "stars": 475,
+      "stars": 476,
       "MdtModID": "exogenesisold"
     },
     {
@@ -37,7 +37,7 @@
       "name": "Mindustry Tool",
       "repo": "https://github.com/mindustrytool/mindustrytoolmod",
       "readme": "https://raw.githubusercontent.com/MindustryTool/MindustryToolMod/main/README.md",
-      "version": "v5.6.0-v8",
+      "version": "v5.6.19-v8",
       "stars": 268,
       "MdtModID": "mindustry-tool"
     },
@@ -94,7 +94,7 @@
       "repo": "https://github.com/twcash/aquarion",
       "readme": "https://raw.githubusercontent.com/Twcash/Aquarion/main/README.md",
       "version": "4.5.1",
-      "stars": 136,
+      "stars": 137,
       "MdtModID": "aquarion"
     },
     {
@@ -102,7 +102,7 @@
       "repo": "https://github.com/icexuegao/deepspace",
       "readme": "https://raw.githubusercontent.com/Icexuegao/DeepSpace/master/README.md",
       "version": "Alpha-7787",
-      "stars": 106,
+      "stars": 105,
       "MdtModID": "ice"
     },
     {
@@ -218,6 +218,14 @@
       "MdtModID": "minedusty"
     },
     {
+      "name": "Carpe Diem",
+      "repo": "https://github.com/nullotte/carpe-diem",
+      "readme": "https://raw.githubusercontent.com/nullotte/Carpe-Diem/main/README.md",
+      "version": "(Beta) Build 15",
+      "stars": 57,
+      "MdtModID": "carpe-diem"
+    },
+    {
       "name": "Psammos Mod",
       "repo": "https://github.com/andromeda-galaxy29/psammos-mod",
       "readme": "https://raw.githubusercontent.com/Andromeda-Galaxy29/Psammos-Mod/main/README.md",
@@ -232,14 +240,6 @@
       "version": "2.1.3.6",
       "stars": 56,
       "MdtModID": "ve"
-    },
-    {
-      "name": "Carpe Diem",
-      "repo": "https://github.com/nullotte/carpe-diem",
-      "readme": "https://raw.githubusercontent.com/nullotte/Carpe-Diem/main/README.md",
-      "version": "(Beta) Build 15",
-      "stars": 56,
-      "MdtModID": "carpe-diem"
     },
     {
       "name": "Steam Works",
@@ -373,7 +373,7 @@
       "name": "Neon / 氖",
       "repo": "https://github.com/determination-wind/neon",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/Neon/main/README.md",
-      "version": "200018",
+      "version": "200019",
       "stars": 35,
       "MdtModID": "neon"
     },
@@ -445,7 +445,7 @@
       "name": "Project Reindustrialization",
       "repo": "https://github.com/huanxefh/project-reindustrialization",
       "readme": "https://raw.githubusercontent.com/HuanXefh/Project-Reindustrialization/main/README.md",
-      "version": "101.6",
+      "version": "101.6.27010101",
       "stars": 28,
       "MdtModID": "projreind"
     },
@@ -493,7 +493,7 @@
       "name": "Logic Sugar",
       "repo": "https://github.com/determination-wind/logicsugar",
       "readme": "https://raw.githubusercontent.com/DeterMination-Wind/LogicSugar/main/README.md",
-      "version": "6.7.3",
+      "version": "6.7.4",
       "stars": 26,
       "MdtModID": "logicsugar"
     },
@@ -522,20 +522,20 @@
       "MdtModID": "dynamic-shadows"
     },
     {
+      "name": "OVX Project Mod",
+      "repo": "https://github.com/ovx-modder/project-ovx-mod",
+      "readme": "https://raw.githubusercontent.com/OVX-modder/Project-OVX-MOD/main/README.md",
+      "version": "0.9",
+      "stars": 25,
+      "MdtModID": "ovx project mod"
+    },
+    {
       "name": "Cataclysm",
       "repo": "https://github.com/jjthecold/cataclysm-mod",
       "readme": "https://raw.githubusercontent.com/JJTheCold/Cataclysm-Mod/main/README.md",
       "version": "0",
       "stars": 24,
       "MdtModID": "cataclysm"
-    },
-    {
-      "name": "OVX Project Mod",
-      "repo": "https://github.com/ovx-modder/project-ovx-mod",
-      "readme": "https://raw.githubusercontent.com/OVX-modder/Project-OVX-MOD/main/README.md",
-      "version": "0.9",
-      "stars": 24,
-      "MdtModID": "ovx project mod"
     },
     {
       "name": "「Rospule」",
@@ -565,7 +565,7 @@
       "name": "原版瘤液拓展",
       "repo": "https://github.com/430230562/vanilla-neoplasm-extend",
       "readme": "https://raw.githubusercontent.com/430230562/vanilla-neoplasm-extend/main/README.md",
-      "version": "0.51",
+      "version": "0.6",
       "stars": 22,
       "MdtModID": "vne"
     },
@@ -869,7 +869,7 @@
       "name": "ECLIPSE",
       "repo": "https://github.com/palle00/eclipse-build",
       "readme": "https://raw.githubusercontent.com/palle00/ECLIPSE-build/main/README.md",
-      "version": "2.1.0",
+      "version": "2.1.2",
       "stars": 13,
       "MdtModID": "eclipse"
     },
@@ -1005,7 +1005,7 @@
       "name": "Lovecraftian Laboratory",
       "repo": "https://github.com/huanxefh/lovecraftian-laboratory",
       "readme": "https://raw.githubusercontent.com/HuanXefh/Lovecraftian-Laboratory/main/README.md",
-      "version": "101.6",
+      "version": "101.6.27010101",
       "stars": 11,
       "MdtModID": "loveclab"
     },
@@ -2517,7 +2517,7 @@
       "name": "Mobile Tools",
       "repo": "https://github.com/dark-matter-yt/mobile-tools",
       "readme": "https://raw.githubusercontent.com/Dark-Matter-yt/mobile-tools/main/README.md",
-      "version": "3.3.0",
+      "version": "3.3.1",
       "stars": 3,
       "MdtModID": "mobile-tools"
     },
@@ -2674,6 +2674,14 @@
       "MdtModID": "mod-for-elder"
     },
     {
+      "name": "Mindustry Coach [WIP]",
+      "repo": "https://github.com/lethyle/mindustry-coach",
+      "readme": "https://raw.githubusercontent.com/Lethyle/Mindustry-Coach/master/README.md",
+      "version": "1.0.0-beta.2",
+      "stars": 3,
+      "MdtModID": "mindustry-coach"
+    },
+    {
       "name": "Zero-Era:Genesis",
       "repo": "https://github.com/lynia671/zero-era_genesis",
       "readme": "https://raw.githubusercontent.com/Lynia671/Zero-Era_Genesis/Zero_Era-Genesis/README.md",
@@ -2701,7 +2709,7 @@
       "name": "Mod editor",
       "repo": "https://github.com/meleych/modding-tools-melu",
       "readme": "https://raw.githubusercontent.com/Meleych/modding-tools-melu/main/README.md",
-      "version": "Build 5",
+      "version": "Build 6",
       "stars": 3,
       "MdtModID": "modding-tools-melu"
     },
@@ -2914,6 +2922,14 @@
       "MdtModID": "more-team-regions"
     },
     {
+      "name": "E星工厂-Eactorio",
+      "repo": "https://github.com/teku-191/eactorio",
+      "readme": "https://raw.githubusercontent.com/teku-191/Eactorio/main/README.md",
+      "version": "EI0.8.6",
+      "stars": 3,
+      "MdtModID": "ei-core"
+    },
+    {
       "name": "Force Landscape Toggle",
       "repo": "https://github.com/vkazee/force-landscape",
       "readme": "https://raw.githubusercontent.com/Vkazee/force-landscape/master/README.md",
@@ -3010,6 +3026,14 @@
       "MdtModID": "erekir-mods"
     },
     {
+      "name": "Minecraftdustry",
+      "repo": "https://github.com/accollide/minecraftdustryjson",
+      "readme": "https://raw.githubusercontent.com/Accollide/MinecraftdustryJson/main/README.md",
+      "version": "0.1",
+      "stars": 2,
+      "MdtModID": "minecraftdustry"
+    },
+    {
       "name": "Fenadi",
       "repo": "https://github.com/akilis81x/fenadi",
       "readme": "https://raw.githubusercontent.com/Akilis81x/Fenadi/main/README.md",
@@ -3037,7 +3061,7 @@
       "name": "星系Galaxy",
       "repo": "https://github.com/anstar263/galaxy",
       "readme": "https://raw.githubusercontent.com/AnStar263/Galaxy/main/README.md",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "stars": 2,
       "MdtModID": "galaxy"
     },
@@ -3498,14 +3522,6 @@
       "MdtModID": "inversedustry"
     },
     {
-      "name": "Mindustry Coach [WIP]",
-      "repo": "https://github.com/lethyle/mindustry-coach",
-      "readme": "https://raw.githubusercontent.com/Lethyle/Mindustry-Coach/master/README.md",
-      "version": "1.0.0.beta.1",
-      "stars": 2,
-      "MdtModID": "mindustry-coach"
-    },
-    {
       "name": "Exogenesis: Aftershock",
       "repo": "https://github.com/loewenkrieger/exogenesis-aftershock-mod",
       "readme": "https://raw.githubusercontent.com/Loewenkrieger/Exogenesis-Aftershock-Mod/main/README.md",
@@ -3549,7 +3565,7 @@
       "name": "Trieg",
       "repo": "https://github.com/meleych/trieg-melu",
       "readme": null,
-      "version": "0.0.7",
+      "version": "0.0.8, build 18, act 1",
       "stars": 2,
       "MdtModID": "trieg-melu"
     },
@@ -3597,7 +3613,7 @@
       "name": "Erekir Resonator",
       "repo": "https://github.com/msavers089-boop/erekir-resonator",
       "readme": "https://raw.githubusercontent.com/msavers089-boop/Erekir-Resonator/main/README.md",
-      "version": "2.2",
+      "version": "2.4",
       "stars": 2,
       "MdtModID": "erekir-resonator-mls29dg"
     },
@@ -3728,6 +3744,14 @@
       "version": "2.30",
       "stars": 2,
       "MdtModID": "anser erekir"
+    },
+    {
+      "name": "奇点 · Singularity",
+      "repo": "https://github.com/sayed1145/singularity",
+      "readme": "https://raw.githubusercontent.com/sayed1145/Singularity/main/README.md",
+      "version": "8.8-Release",
+      "stars": 2,
+      "MdtModID": "blackhole"
     },
     {
       "name": "GifToLogic",
@@ -3976,30 +4000,6 @@
       "version": "1.0",
       "stars": 1,
       "MdtModID": "custom-unit-portraits"
-    },
-    {
-      "name": "Argon Resources",
-      "repo": "https://github.com/argon1321/argon-resources",
-      "readme": null,
-      "version": "0.1",
-      "stars": 1,
-      "MdtModID": "argon-resources"
-    },
-    {
-      "name": "Colored Phase Conveyors",
-      "repo": "https://github.com/arsenyachka/coloredphaseconveyor",
-      "readme": "https://raw.githubusercontent.com/ArSeNyaChka/ColoredPhaseConveyor/master/README.md",
-      "version": "1.0",
-      "stars": 1,
-      "MdtModID": "colored-phase-conveyors"
-    },
-    {
-      "name": "Unit Spawn",
-      "repo": "https://github.com/atrignis/mindustry-unitspawn",
-      "readme": "https://raw.githubusercontent.com/atrignis/Mindustry-UnitSpawn/main/README.md",
-      "version": "1.0",
-      "stars": 1,
-      "MdtModID": "unit-spawm"
     }
   ]
 }
