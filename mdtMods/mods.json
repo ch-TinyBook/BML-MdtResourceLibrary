@@ -1178,6 +1178,14 @@
       "MdtModID": "mobileconsole"
     },
     {
+      "name": "New Horizon schematics pack",
+      "repo": "https://github.com/silinveredno/newhorizonmod-schematics",
+      "readme": "https://raw.githubusercontent.com/SilinVeredno/NewHorizonMod-Schematics/main/README.md",
+      "version": "2.1.0",
+      "stars": 10,
+      "MdtModID": "nh-scheme-pack"
+    },
+    {
       "name": "Seam",
       "repo": "https://github.com/stabu-dev/seam",
       "readme": "https://raw.githubusercontent.com/stabu-dev/Seam/master/README.md",
@@ -1304,14 +1312,6 @@
       "version": "1.0.0",
       "stars": 9,
       "MdtModID": "tharrismod"
-    },
-    {
-      "name": "New Horizon schematics pack",
-      "repo": "https://github.com/silinveredno/newhorizonmod-schematics",
-      "readme": "https://raw.githubusercontent.com/SilinVeredno/NewHorizonMod-Schematics/main/README.md",
-      "version": "2.1.0",
-      "stars": 9,
-      "MdtModID": "nh-scheme-pack"
     },
     {
       "name": "FICO Lib (Font Icons)",
@@ -3666,6 +3666,14 @@
       "MdtModID": "gamepad-support-mindustry-mod"
     },
     {
+      "name": "Too Many Schem · 蓝图库增强",
+      "repo": "https://github.com/omega-233/too-many-schem",
+      "readme": "https://raw.githubusercontent.com/oMega-233/Too-Many-Schem/main/README.md",
+      "version": "1.1",
+      "stars": 2,
+      "MdtModID": "schematic-library"
+    },
+    {
       "name": "Cloud Save Sync",
       "repo": "https://github.com/onex01/mindustry-cloud-save",
       "readme": "https://raw.githubusercontent.com/onex01/mindustry-cloud-save/main/README.md",
@@ -3992,14 +4000,6 @@
       "version": "2.0",
       "stars": 1,
       "MdtModID": "unlock-tech-tree-mod"
-    },
-    {
-      "name": "Custom Unit Portraits",
-      "repo": "https://github.com/arcyde0078/custom-unit-portraits",
-      "readme": "https://raw.githubusercontent.com/ARCYDE0078/custom-unit-portraits/main/README.md",
-      "version": "1.0",
-      "stars": 1,
-      "MdtModID": "custom-unit-portraits"
     }
   ]
 }
